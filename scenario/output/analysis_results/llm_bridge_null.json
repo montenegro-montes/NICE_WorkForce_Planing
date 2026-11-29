@@ -1,0 +1,10 @@
+{
+  "draws": 1000,
+  "seed": 7,
+  "observed_top10_overlap": 10,
+  "observed_top5_overlap": 4,
+  "null_top10_mean": 6.953,
+  "p_null_top10_ge_observed": 0.004,
+  "null_top5_mean": 3.363,
+  "p_null_top5_ge_observed": 0.444
+}

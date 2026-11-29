@@ -1,0 +1,26 @@
+selection_order,role_id,role_name,category,mapped_job,salary_model,confidence,annual_cost,new_tasks,new_techniques,marginal_coverage_gain_pct,gain_per_100k,cumulative_cost,objective_coverage_after_pct
+1,OG-WRL-014,Systems Security Management,OG,IT Security Manager,direct,High,211200.0,14,39,20.502219574232054,9.707490328708358,211200.0,40.34924114267724
+2,PD-WRL-001,Defensive Cybersecurity,PD,Cyber Defense Analyst / SOC Analyst,direct,High,127680.0,13,6,9.368056925596626,7.337137316413398,338880.0,49.71729806827387
+3,PD-WRL-002,Digital Forensics,PD,Digital Forensics Examiner,direct,High,151040.0,13,0,6.673249272954074,4.418199995335059,489920.0,56.39054734122794
+4,OG-WRL-012,Security Control Assessment,OG,GRC / Compliance Analyst,mapped,Medium,140800.0,9,0,4.978759009292901,3.5360504327364355,630720.0,61.369306350520844
+5,DD-WRL-003,Secure Software Development,DD,Software Developer (Secure Coding),direct,High,163800.0,9,0,4.3385813466919245,2.6487065608619806,794520.0,65.70788769721277
+6,OG-WRL-008,Privacy Compliance,OG,Privacy Officer,direct,High,151040.0,9,0,3.4662256275274927,2.2949057385642826,945560.0,69.17411332474026
+7,PD-WRL-005,Insider Threat Analysis,PD,Insider Threat Analyst,direct,High,102400.0,7,0,3.394483351246862,3.3149251477020134,1047960.0,72.56859667598712
+8,DD-WRL-009,Operational Technology (OT) Cybersecurity Engineering,DD,Security Engineer (Blue Team),estimated,Medium,183540.0,6,0,2.812449032239414,1.532335748196259,1231500.0,75.38104570822654
+9,PD-WRL-006,Threat Analysis,PD,Threat Intelligence Analyst,mapped,High,171450.0,5,0,2.8112630788074,1.6396985003251094,1402950.0,78.19230878703394
+10,OG-WRL-003,Cybersecurity Workforce Management,OG,Cybersecurity Workforce Developer / Trainer,mapped,High,115200.0,5,0,2.6768392104667527,2.3236451479746116,1518150.0,80.86914799750069
+11,IO-WRL-005,Systems Administration,IO,Systems Administrator (Security),direct,High,115000.0,5,0,2.368981512228416,2.0599839236768833,1633150.0,83.2381295097291
+12,DD-WRL-008,Technology Research and Development,DD,AI Security Engineer,estimated,Medium,234900.0,5,0,2.114602407417692,0.9002138814038707,1868050.0,85.3527319171468
+13,IO-WRL-006,Systems Security Analysis,IO,Systems Security Analyst,direct,High,130000.0,4,0,2.076715148442972,1.5974731911099782,1998050.0,87.42944706558977
+14,PD-WRL-007,Vulnerability Analysis,PD,Vulnerability Analyst,direct,High,156940.0,3,0,1.5328685299463416,0.9767226519347149,2154990.0,88.96231559553611
+15,DD-WRL-007,Systems Testing and Evaluation,DD,Software and Quality Assurance Engineer / Tester,mapped,Medium,163800.0,3,0,1.4584539052655856,0.8903869995516396,2318790.0,90.4207695008017
+16,IN-WRL-002,Digital Evidence Analysis,IN,Digital Forensics Examiner,mapped,High,151040.0,3,0,1.4388777672811557,0.9526468268545787,2469830.0,91.85964726808285
+17,OG-WRL-001,Communications Security (COMSEC) Management,OG,Communications Security Manager,direct,High,89600.0,3,0,1.3869171942465215,1.547898654292993,2559430.0,93.24656446232937
+18,PD-WRL-003,Incident Response,PD,Incident Responder,direct,High,156940.0,3,0,1.362059610311519,0.8678855679313873,2716370.0,94.6086240726409
+19,PD-WRL-004,Infrastructure Support,PD,Systems Engineer (Security),mapped,Medium,160000.0,2,0,1.139622184603013,0.7122638653768831,2876370.0,95.7482462572439
+20,DD-WRL-001,Cybersecurity Architecture,DD,Security Architect,direct,High,222750.0,2,0,0.9838037163488593,0.44166272338893797,3099120.0,96.73204997359277
+21,OG-WRL-017,Cybersecurity Supply Chain Risk Management,OG,GRC / Compliance Analyst,estimated,Medium,140800.0,2,0,0.9428487911633141,0.6696369255421265,3239920.0,97.67489876475608
+22,IO-WRL-004,Network Operations,IO,Network Operations Specialist,direct,High,128000.0,2,0,0.7709487943710371,0.6023037456023728,3367920.0,98.44584755912712
+23,IN-WRL-001,Cybercrime Investigation,IN,Cyber Crime Investigator,direct,High,134400.0,1,0,0.6274484290973703,0.4668515097450672,3502320.0,99.07329598822449
+24,IO-WRL-007,Technical Support,IO,Technical Support Specialist,direct,High,75000.0,1,0,0.5163799370112088,0.6885065826816117,3577320.0,99.5896759252357
+25,OG-WRL-011,Secure Project Management,OG,Cybersecurity Manager,mapped,Medium,184800.0,1,0,0.4103240747643042,0.2220368369936711,3762120.0,100.0

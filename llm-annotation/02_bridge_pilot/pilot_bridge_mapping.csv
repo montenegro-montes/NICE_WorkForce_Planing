@@ -1,0 +1,130 @@
+attack_id,nice_task_id,label,nice_task_description,method
+T1112,T0397,DIRECTLY_RELEVANT,Perform Windows registry analysis,bridge(mitigations+detections)+LLM judgment
+T1112,T1487,DIRECTLY_RELEVANT,Perform file and registry monitoring on running systems,bridge(mitigations+detections)+LLM judgment
+T1112,T1228,CONTEXT_DEPENDENT,Maintain baseline system security,bridge(mitigations+detections)+LLM judgment
+T1112,T1578,CONTEXT_DEPENDENT,Monitor system and server configurations,bridge(mitigations+detections)+LLM judgment
+T1112,T1548,CONTEXT_DEPENDENT,Determine adequacy of access controls,bridge(mitigations+detections)+LLM judgment
+T1112,T1130,CONTEXT_DEPENDENT,Develop group policies and access control lists,bridge(mitigations+detections)+LLM judgment
+T1112,T1350,CONTEXT_DEPENDENT,Perform continuous monitoring of system activity,bridge(mitigations+detections)+LLM judgment
+T1112,T1301,CONTEXT_DEPENDENT,Report forensic artifacts indicative of a particular operating system,bridge(mitigations+detections)+LLM judgment
+T1112,T1370,CONTEXT_DEPENDENT,Collect intrusion artifacts,bridge(mitigations+detections)+LLM judgment
+T1112,T1347,CONTEXT_DEPENDENT,Detect cybersecurity attacks and intrusions,bridge(mitigations+detections)+LLM judgment
+T1112,T1076,CONTEXT_DEPENDENT,Implement system cybersecurity policies,bridge(mitigations+detections)+LLM judgment
+T1543.003,T1487,DIRECTLY_RELEVANT,Perform file and registry monitoring on running systems,bridge(mitigations+detections)+LLM judgment
+T1543.003,T1578,DIRECTLY_RELEVANT,Monitor system and server configurations,bridge(mitigations+detections)+LLM judgment
+T1543.003,T1347,DIRECTLY_RELEVANT,Detect cybersecurity attacks and intrusions,bridge(mitigations+detections)+LLM judgment
+T1543.003,T0397,CONTEXT_DEPENDENT,Perform Windows registry analysis,bridge(mitigations+detections)+LLM judgment
+T1543.003,T1228,CONTEXT_DEPENDENT,Maintain baseline system security,bridge(mitigations+detections)+LLM judgment
+T1543.003,T1569,CONTEXT_DEPENDENT,Administer system and network user accounts,bridge(mitigations+detections)+LLM judgment
+T1543.003,T1570,CONTEXT_DEPENDENT,Establish system and network rights processes and procedures,bridge(mitigations+detections)+LLM judgment
+T1543.003,T1548,CONTEXT_DEPENDENT,Determine adequacy of access controls,bridge(mitigations+detections)+LLM judgment
+T1543.003,T1350,CONTEXT_DEPENDENT,Perform continuous monitoring of system activity,bridge(mitigations+detections)+LLM judgment
+T1543.003,T0182,CONTEXT_DEPENDENT,"Perform tier 1, 2, and 3 malware analysis",bridge(mitigations+detections)+LLM judgment
+T1543.003,T1370,CONTEXT_DEPENDENT,Collect intrusion artifacts,bridge(mitigations+detections)+LLM judgment
+T1543.003,T1130,CONTEXT_DEPENDENT,Develop group policies and access control lists,bridge(mitigations+detections)+LLM judgment
+T1543.003,T1076,CONTEXT_DEPENDENT,Implement system cybersecurity policies,bridge(mitigations+detections)+LLM judgment
+T1543.003,T1075,CONTEXT_DEPENDENT,Implement application cybersecurity policies,bridge(mitigations+detections)+LLM judgment
+T1543.003,T1555,CONTEXT_DEPENDENT,Implement cyber defense tools,bridge(mitigations+detections)+LLM judgment
+T1057,T1350,CONTEXT_DEPENDENT,Perform continuous monitoring of system activity,bridge(mitigations+detections)+LLM judgment
+T1057,T1347,CONTEXT_DEPENDENT,Detect cybersecurity attacks and intrusions,bridge(mitigations+detections)+LLM judgment
+T1057,T1348,CONTEXT_DEPENDENT,Distinguish between benign and potentially malicious cybersecurity attacks and intrusions,bridge(mitigations+detections)+LLM judgment
+T1057,T1387,CONTEXT_DEPENDENT,Validate intrusion detection system alerts,bridge(mitigations+detections)+LLM judgment
+T1057,T2013,CONTEXT_DEPENDENT,Look for indicators of intrusions,bridge(mitigations+detections)+LLM judgment
+T1057,T1102,CONTEXT_DEPENDENT,Identify intrusions,bridge(mitigations+detections)+LLM judgment
+T1057,T0182,CONTEXT_DEPENDENT,"Perform tier 1, 2, and 3 malware analysis",bridge(mitigations+detections)+LLM judgment
+T1057,T1053,CONTEXT_DEPENDENT,Identify and characterize intrusion activities against a victim or target,bridge(mitigations+detections)+LLM judgment
+T1057,T0845,CONTEXT_DEPENDENT,Identify cyber threat tactics and methodologies,bridge(mitigations+detections)+LLM judgment
+T1057,T1767,CONTEXT_DEPENDENT,Monitor threat activities,bridge(mitigations+detections)+LLM judgment
+T1027,T1516,DIRECTLY_RELEVANT,Detect concealed data,bridge(mitigations+detections)+LLM judgment
+T1027,T0167,DIRECTLY_RELEVANT,Perform file signature analysis,bridge(mitigations+detections)+LLM judgment
+T1027,T0182,DIRECTLY_RELEVANT,"Perform tier 1, 2, and 3 malware analysis",bridge(mitigations+detections)+LLM judgment
+T1027,T1121,CONTEXT_DEPENDENT,Decrypt seized data,bridge(mitigations+detections)+LLM judgment
+T1027,T2019,CONTEXT_DEPENDENT,Process data into readable format,bridge(mitigations+detections)+LLM judgment
+T1027,T1035,CONTEXT_DEPENDENT,Determine how threat activity groups employ encryption to support their operations,bridge(mitigations+detections)+LLM judgment
+T1027,T1388,CONTEXT_DEPENDENT,Isolate malware,bridge(mitigations+detections)+LLM judgment
+T1027,T0172,CONTEXT_DEPENDENT,"Perform real-time forensic analysis (e.g., using Helix in conjunction with LiveView)",bridge(mitigations+detections)+LLM judgment
+T1027,T0179,CONTEXT_DEPENDENT,Perform static media analysis,bridge(mitigations+detections)+LLM judgment
+T1027,T1370,CONTEXT_DEPENDENT,Collect intrusion artifacts,bridge(mitigations+detections)+LLM judgment
+T1055,T0182,DIRECTLY_RELEVANT,"Perform tier 1, 2, and 3 malware analysis",bridge(mitigations+detections)+LLM judgment
+T1055,T1388,DIRECTLY_RELEVANT,Isolate malware,bridge(mitigations+detections)+LLM judgment
+T1055,T1347,DIRECTLY_RELEVANT,Detect cybersecurity attacks and intrusions,bridge(mitigations+detections)+LLM judgment
+T1055,T0172,CONTEXT_DEPENDENT,"Perform real-time forensic analysis (e.g., using Helix in conjunction with LiveView)",bridge(mitigations+detections)+LLM judgment
+T1055,T1487,CONTEXT_DEPENDENT,Perform file and registry monitoring on running systems,bridge(mitigations+detections)+LLM judgment
+T1055,T1350,CONTEXT_DEPENDENT,Perform continuous monitoring of system activity,bridge(mitigations+detections)+LLM judgment
+T1055,T1391,CONTEXT_DEPENDENT,Reconstruct malicious attacks,bridge(mitigations+detections)+LLM judgment
+T1055,T1370,CONTEXT_DEPENDENT,Collect intrusion artifacts,bridge(mitigations+detections)+LLM judgment
+T1055,T1348,CONTEXT_DEPENDENT,Distinguish between benign and potentially malicious cybersecurity attacks and intrusions,bridge(mitigations+detections)+LLM judgment
+T1055,T1569,CONTEXT_DEPENDENT,Administer system and network user accounts,bridge(mitigations+detections)+LLM judgment
+T1055,T1557,CONTEXT_DEPENDENT,Implement security measures for systems and system components,bridge(mitigations+detections)+LLM judgment
+T1055,T1555,CONTEXT_DEPENDENT,Implement cyber defense tools,bridge(mitigations+detections)+LLM judgment
+T1070.004,T2021,DIRECTLY_RELEVANT,Recover deleted or overwritten data files,bridge(mitigations+detections)+LLM judgment
+T1070.004,T1607,DIRECTLY_RELEVANT,Recover information from forensic data sources,bridge(mitigations+detections)+LLM judgment
+T1070.004,T1487,DIRECTLY_RELEVANT,Perform file and registry monitoring on running systems,bridge(mitigations+detections)+LLM judgment
+T1070.004,T1510,CONTEXT_DEPENDENT,Preserve digital evidence,bridge(mitigations+detections)+LLM judgment
+T1070.004,T1542,CONTEXT_DEPENDENT,Document original condition of digital evidence,bridge(mitigations+detections)+LLM judgment
+T1070.004,T0173,CONTEXT_DEPENDENT,Perform timeline analysis,bridge(mitigations+detections)+LLM judgment
+T1070.004,T0172,CONTEXT_DEPENDENT,"Perform real-time forensic analysis (e.g., using Helix in conjunction with LiveView)",bridge(mitigations+detections)+LLM judgment
+T1070.004,T1301,CONTEXT_DEPENDENT,Report forensic artifacts indicative of a particular operating system,bridge(mitigations+detections)+LLM judgment
+T1070.004,T1350,CONTEXT_DEPENDENT,Perform continuous monitoring of system activity,bridge(mitigations+detections)+LLM judgment
+T1070.004,T1370,CONTEXT_DEPENDENT,Collect intrusion artifacts,bridge(mitigations+detections)+LLM judgment
+T1070.004,T1391,CONTEXT_DEPENDENT,Reconstruct malicious attacks,bridge(mitigations+detections)+LLM judgment
+T1070.004,T1120,CONTEXT_DEPENDENT,Create forensically sound duplicates of evidence,bridge(mitigations+detections)+LLM judgment
+T1071.001,T1322,DIRECTLY_RELEVANT,Capture network traffic associated with malicious activities,bridge(mitigations+detections)+LLM judgment
+T1071.001,T1323,DIRECTLY_RELEVANT,Analyze network traffic associated with malicious activities,bridge(mitigations+detections)+LLM judgment
+T1071.001,T1386,DIRECTLY_RELEVANT,Analyze network traffic anomalies,bridge(mitigations+detections)+LLM judgment
+T1071.001,T1084,DIRECTLY_RELEVANT,Identify anomalous network activity,bridge(mitigations+detections)+LLM judgment
+T1071.001,T1347,DIRECTLY_RELEVANT,Detect cybersecurity attacks and intrusions,bridge(mitigations+detections)+LLM judgment
+T1071.001,T1387,CONTEXT_DEPENDENT,Validate intrusion detection system alerts,bridge(mitigations+detections)+LLM judgment
+T1071.001,T1299,CONTEXT_DEPENDENT,Determine causes of network alerts,bridge(mitigations+detections)+LLM judgment
+T1071.001,T1085,CONTEXT_DEPENDENT,Identify potential threats to network resources,bridge(mitigations+detections)+LLM judgment
+T1071.001,T1192,CONTEXT_DEPENDENT,Conduct analysis of computer network attacks,bridge(mitigations+detections)+LLM judgment
+T1071.001,T0299,CONTEXT_DEPENDENT,Identify network mapping and operating system (OS) fingerprinting activities,bridge(mitigations+detections)+LLM judgment
+T1071.001,T1515,CONTEXT_DEPENDENT,Manage network access control lists on specialized cyber defense systems,bridge(mitigations+detections)+LLM judgment
+T1071.001,T1050,CONTEXT_DEPENDENT,Improve network security practices,bridge(mitigations+detections)+LLM judgment
+T1071.001,T1555,CONTEXT_DEPENDENT,Implement cyber defense tools,bridge(mitigations+detections)+LLM judgment
+T1071.001,T1561,CONTEXT_DEPENDENT,Implement dedicated cyber defense systems,bridge(mitigations+detections)+LLM judgment
+T1071.001,T1111,CONTEXT_DEPENDENT,Administer rule and signature updates for specialized cyber defense applications,bridge(mitigations+detections)+LLM judgment
+T1071.001,T1406,CONTEXT_DEPENDENT,Construct cyber defense network tool signatures,bridge(mitigations+detections)+LLM judgment
+T1071.001,T1992,CONTEXT_DEPENDENT,Interpret network activity for intelligence value,bridge(mitigations+detections)+LLM judgment
+T1071.001,T1993,CONTEXT_DEPENDENT,Monitor network activity for vulnerabilities,bridge(mitigations+detections)+LLM judgment
+T1105,T1322,DIRECTLY_RELEVANT,Capture network traffic associated with malicious activities,bridge(mitigations+detections)+LLM judgment
+T1105,T1323,DIRECTLY_RELEVANT,Analyze network traffic associated with malicious activities,bridge(mitigations+detections)+LLM judgment
+T1105,T1386,DIRECTLY_RELEVANT,Analyze network traffic anomalies,bridge(mitigations+detections)+LLM judgment
+T1105,T1084,DIRECTLY_RELEVANT,Identify anomalous network activity,bridge(mitigations+detections)+LLM judgment
+T1105,T1347,CONTEXT_DEPENDENT,Detect cybersecurity attacks and intrusions,bridge(mitigations+detections)+LLM judgment
+T1105,T1387,CONTEXT_DEPENDENT,Validate intrusion detection system alerts,bridge(mitigations+detections)+LLM judgment
+T1105,T1112,CONTEXT_DEPENDENT,Validate network alerts,bridge(mitigations+detections)+LLM judgment
+T1105,T1515,CONTEXT_DEPENDENT,Manage network access control lists on specialized cyber defense systems,bridge(mitigations+detections)+LLM judgment
+T1105,T1050,CONTEXT_DEPENDENT,Improve network security practices,bridge(mitigations+detections)+LLM judgment
+T1105,T1111,CONTEXT_DEPENDENT,Administer rule and signature updates for specialized cyber defense applications,bridge(mitigations+detections)+LLM judgment
+T1105,T1406,CONTEXT_DEPENDENT,Construct cyber defense network tool signatures,bridge(mitigations+detections)+LLM judgment
+T1105,T1370,CONTEXT_DEPENDENT,Collect intrusion artifacts,bridge(mitigations+detections)+LLM judgment
+T1105,T0182,CONTEXT_DEPENDENT,"Perform tier 1, 2, and 3 malware analysis",bridge(mitigations+detections)+LLM judgment
+T1105,T1388,CONTEXT_DEPENDENT,Isolate malware,bridge(mitigations+detections)+LLM judgment
+T1105,T1555,CONTEXT_DEPENDENT,Implement cyber defense tools,bridge(mitigations+detections)+LLM judgment
+T1566.001,T1348,DIRECTLY_RELEVANT,Distinguish between benign and potentially malicious cybersecurity attacks and intrusions,bridge(mitigations+detections)+LLM judgment
+T1566.001,T0182,DIRECTLY_RELEVANT,"Perform tier 1, 2, and 3 malware analysis",bridge(mitigations+detections)+LLM judgment
+T1566.001,T1347,CONTEXT_DEPENDENT,Detect cybersecurity attacks and intrusions,bridge(mitigations+detections)+LLM judgment
+T1566.001,T1250,CONTEXT_DEPENDENT,Perform cyber defense incident triage,bridge(mitigations+detections)+LLM judgment
+T1566.001,T1109,CONTEXT_DEPENDENT,Resolve cyber defense incidents,bridge(mitigations+detections)+LLM judgment
+T1566.001,T1371,CONTEXT_DEPENDENT,Mitigate potential cyber defense incidents,bridge(mitigations+detections)+LLM judgment
+T1566.001,T1388,CONTEXT_DEPENDENT,Isolate malware,bridge(mitigations+detections)+LLM judgment
+T1566.001,T1389,CONTEXT_DEPENDENT,Remove malware,bridge(mitigations+detections)+LLM judgment
+T1566.001,T1111,CONTEXT_DEPENDENT,Administer rule and signature updates for specialized cyber defense applications,bridge(mitigations+detections)+LLM judgment
+T1566.001,T1406,CONTEXT_DEPENDENT,Construct cyber defense network tool signatures,bridge(mitigations+detections)+LLM judgment
+T1566.001,T1334,CONTEXT_DEPENDENT,Produce cybersecurity instructional materials,bridge(mitigations+detections)+LLM judgment
+T1566.001,T1241,CONTEXT_DEPENDENT,Document cybersecurity incidents,bridge(mitigations+detections)+LLM judgment
+T1566.001,T1260,CONTEXT_DEPENDENT,Perform real-time cyber defense incident handling,bridge(mitigations+detections)+LLM judgment
+T1204.002,T0182,DIRECTLY_RELEVANT,"Perform tier 1, 2, and 3 malware analysis",bridge(mitigations+detections)+LLM judgment
+T1204.002,T1388,DIRECTLY_RELEVANT,Isolate malware,bridge(mitigations+detections)+LLM judgment
+T1204.002,T1381,DIRECTLY_RELEVANT,Scan digital media for viruses,bridge(mitigations+detections)+LLM judgment
+T1204.002,T1347,CONTEXT_DEPENDENT,Detect cybersecurity attacks and intrusions,bridge(mitigations+detections)+LLM judgment
+T1204.002,T1348,CONTEXT_DEPENDENT,Distinguish between benign and potentially malicious cybersecurity attacks and intrusions,bridge(mitigations+detections)+LLM judgment
+T1204.002,T1389,CONTEXT_DEPENDENT,Remove malware,bridge(mitigations+detections)+LLM judgment
+T1204.002,T1250,CONTEXT_DEPENDENT,Perform cyber defense incident triage,bridge(mitigations+detections)+LLM judgment
+T1204.002,T1371,CONTEXT_DEPENDENT,Mitigate potential cyber defense incidents,bridge(mitigations+detections)+LLM judgment
+T1204.002,T1555,CONTEXT_DEPENDENT,Implement cyber defense tools,bridge(mitigations+detections)+LLM judgment
+T1204.002,T1334,CONTEXT_DEPENDENT,Produce cybersecurity instructional materials,bridge(mitigations+detections)+LLM judgment
+T1204.002,T1260,CONTEXT_DEPENDENT,Perform real-time cyber defense incident handling,bridge(mitigations+detections)+LLM judgment
+T1204.002,T1109,CONTEXT_DEPENDENT,Resolve cyber defense incidents,bridge(mitigations+detections)+LLM judgment
+T1204.002,T1076,CONTEXT_DEPENDENT,Implement system cybersecurity policies,bridge(mitigations+detections)+LLM judgment

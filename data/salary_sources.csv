@@ -1,0 +1,4 @@
+source_id,name,organization,year,type,url,description
+S1,NICCS Cybersecurity Career Profiles,CISA/NICCS,2025,direct/mapped,https://niccs.cisa.gov/audience/cybersecurity-students,User-provided career profiles with average salaries.
+S2,NICE-O*NET Crosswalk and O*NET Occupations,ETO-CSET / O*NET,2025,mapped,https://eto.tech/dataset-docs/nice-onet-crosswalk/,User-provided crosswalk between NICE Work Roles and O*NET occupations.
+S3,Authors' cybersecurity salary-range estimates,José A Montenegro Montes and Ruben Rios,2026,author-estimate,,Original min/average/max salary estimates compiled by both project authors for this study; no external table is redistributed.

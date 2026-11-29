@@ -1,18 +1,24 @@
-# Environments and generated Python files
-.venv/
-venv/
-__pycache__/
-*.py[cod]
-.pytest_cache/
-# Credentials and local application state
+# Local credentials and generated annotation artifacts
 .env
 .env.*
 !.env.example
 .streamlit/secrets.toml
 **/.streamlit/secrets.toml
+**/.venv/
+**/venv/
+**/__pycache__/
+*.py[cod]
+**/.pytest_cache/
 data/company_state.json
 *.sqlite*
-# Local editor and operating-system metadata
+web-annotation/exports/
+web-annotation/release/
+web-annotation/*.sqlite*
 .DS_Store
 .vscode/
 .idea/
+.publication/
+latex/
+web-annotation/
+**/*_NO_ENVIAR*
+zenodo_draft/

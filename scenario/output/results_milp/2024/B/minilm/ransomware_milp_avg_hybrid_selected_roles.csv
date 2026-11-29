@@ -1,0 +1,24 @@
+selection_order,role_id,role_name,category,mapped_job,salary_model,confidence,annual_cost,new_tasks,new_techniques,marginal_coverage_gain_pct,gain_per_100k,cumulative_cost,objective_coverage_after_pct
+1,OG-WRL-014,Systems Security Management,OG,IT Security Manager,direct,High,211200.0,11,22,20.619248927428636,9.762901954274922,211200.0,36.1939733142749
+2,PD-WRL-001,Defensive Cybersecurity,PD,Cyber Defense Analyst / SOC Analyst,direct,High,127680.0,9,6,9.75993565106392,7.644059877086403,338880.0,45.95390896533882
+3,IN-WRL-002,Digital Evidence Analysis,IN,Digital Forensics Examiner,mapped,High,151040.0,12,1,7.171646296809065,4.748176838459392,489920.0,53.125555262147884
+4,OG-WRL-008,Privacy Compliance,OG,Privacy Officer,direct,High,151040.0,10,0,5.348266299182455,3.5409602086748246,640960.0,58.47382156133034
+5,OG-WRL-012,Security Control Assessment,OG,GRC / Compliance Analyst,mapped,Medium,140800.0,9,0,5.345029608635741,3.7961858015878844,781760.0,63.81885116996608
+6,PD-WRL-005,Insider Threat Analysis,PD,Insider Threat Analyst,direct,High,102400.0,10,0,4.922276663006798,4.806910803717576,884160.0,68.74112783297288
+7,PD-WRL-006,Threat Analysis,PD,Threat Intelligence Analyst,mapped,High,171450.0,6,0,4.050577900272501,2.362541790768446,1055610.0,72.79170573324538
+8,DD-WRL-003,Secure Software Development,DD,Software Developer (Secure Coding),direct,High,163800.0,6,0,3.6433535855902903,2.2242695882724606,1219410.0,76.43505931883567
+9,DD-WRL-009,Operational Technology (OT) Cybersecurity Engineering,DD,Security Engineer (Blue Team),estimated,Medium,183540.0,5,0,3.2110963694541823,1.7495349076245954,1402950.0,79.64615568828985
+10,IN-WRL-001,Cybercrime Investigation,IN,Cyber Crime Investigator,direct,High,134400.0,4,0,2.4727193225347435,1.8398209245050172,1537350.0,82.1188750108246
+11,OG-WRL-002,Cybersecurity Policy and Planning,OG,Cybersecurity Policy Analyst,direct,High,136500.0,3,0,2.206992641406771,1.6168444259390264,1673850.0,84.32586765223137
+12,IO-WRL-006,Systems Security Analysis,IO,Systems Security Analyst,direct,High,130000.0,4,0,2.138928593955967,1.645329687658436,1803850.0,86.46479624618733
+13,PD-WRL-003,Incident Response,PD,Incident Responder,direct,High,156940.0,4,0,2.034288072407776,1.2962202576830482,1960790.0,88.49908431859511
+14,OG-WRL-001,Communications Security (COMSEC) Management,OG,Communications Security Manager,direct,High,89600.0,3,0,1.8012089346557332,2.0102778288568453,2050390.0,90.30029325325084
+15,PD-WRL-007,Vulnerability Analysis,PD,Vulnerability Analyst,direct,High,156940.0,3,0,1.7491412479994608,1.114528640244336,2207330.0,92.0494345012503
+16,DD-WRL-008,Technology Research and Development,DD,AI Security Engineer,estimated,Medium,234900.0,3,0,1.6280740541967873,0.6930924028083386,2442230.0,93.67750855544709
+17,IO-WRL-005,Systems Administration,IO,Systems Administrator (Security),direct,High,115000.0,3,0,1.5276992288604845,1.3284341120525953,2557230.0,95.20520778430758
+18,PD-WRL-002,Digital Forensics,PD,Digital Forensics Examiner,direct,High,151040.0,3,0,1.4944342820854786,0.9894294770163391,2708270.0,96.69964206639305
+19,IO-WRL-004,Network Operations,IO,Network Operations Specialist,direct,High,128000.0,2,0,0.8732703350228661,0.6822424492366141,2836270.0,97.57291240141592
+20,DD-WRL-002,Enterprise Architecture,DD,Enterprise Architect,direct,High,156000.0,1,0,0.6575159108330269,0.4214845582262993,2992270.0,98.23042831224895
+21,DD-WRL-007,Systems Testing and Evaluation,DD,Software and Quality Assurance Engineer / Tester,mapped,Medium,163800.0,1,0,0.642398882152392,0.39218490973894504,3156070.0,98.87282719440134
+22,OG-WRL-017,Cybersecurity Supply Chain Risk Management,OG,GRC / Compliance Analyst,estimated,Medium,140800.0,1,0,0.6147092751630652,0.43658329201922247,3296870.0,99.4875364695644
+23,PD-WRL-004,Infrastructure Support,PD,Systems Engineer (Security),mapped,Medium,160000.0,1,0,0.5124635304355962,0.32028970652224764,3456870.0,100.0

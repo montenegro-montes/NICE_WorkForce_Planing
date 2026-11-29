@@ -1,0 +1,4 @@
+point,budget,additional_budget,total_budget,initial_workforce,initial_workforce_cost,coverage_pct
+technique_full,800000.0,480000.0,800000.0,DD-WRL-004;DD-WRL-006,320000.0,100.0
+saturation,1750000.0,1430000.0,1750000.0,DD-WRL-004;DD-WRL-006,320000.0,81.73302680217725
+hybrid_full,4000000.0,3680000.0,4000000.0,DD-WRL-004;DD-WRL-006,320000.0,100.0

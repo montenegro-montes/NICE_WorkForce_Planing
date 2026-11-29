@@ -1,0 +1,6 @@
+scenario,name,description,formula
+MINIMUM,Minimum salary,Uses the minimum salary plus overhead.,min_salary*(1+overhead)
+AVERAGE,Average salary,Uses the average salary plus overhead.,avg_salary*(1+overhead)
+MAXIMUM,Maximum salary,Uses the maximum salary plus overhead.,max_salary*(1+overhead)
+PERT,PERT expected value,Uses the PERT expected salary plus overhead.,((min_salary+4*avg_salary+max_salary)/6)*(1+overhead)
+MONTE_CARLO,Monte Carlo triangular,Samples a triangular distribution with mode=avg_salary and adds overhead.,"triangular(min_salary,max_salary,avg_salary)*(1+overhead)"

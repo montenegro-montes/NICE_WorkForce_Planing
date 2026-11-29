@@ -1,0 +1,6 @@
+Tarea: etiquetado ciego. El fichero judge_sample.csv tiene 300 filas (150 "role", 150 "task").
+Para cada fila rellena la columna "label" con UNA de: yes / context / no, segun la pregunta de la columna "question".
+- kind=role: ¿las personas de ese rol de trabajo NICE participarian directamente en detectar, investigar, responder, recuperar o mitigar esa tecnica ATT&CK?
+- kind=task: ¿esa tarea NICE es algo que un defensor hace para tratar esa tecnica ATT&CK?
+yes = si, de forma especifica; context = solo en algunas situaciones; no = no.
+No sabes cuales pares fueron propuestos por modelos; juzga solo por el contenido. Devuelve el mismo CSV con las columnas id y label rellenas (un fichero por juez).

@@ -1,0 +1,248 @@
+TASK COMMAND:
+python scenario/2-MapThreat/scenario_tasks.py --input scenario/data/enisa_attack_mapping_2024.csv --output scenario/output/all_models/2024/tasks/scenario_tasks_2024_A_attack_bert.csv --model attack-bert --mitre-json scenario/data/enterprise-attack.json --top-k-tasks 10 --min-score 0.25 --technique-weight 1.0 --tactic-weight 0.0 --mitigation-weight 0.0
+
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  task_id                                   task_description
+0   T0006  Advocate organization's official position in l...
+1   T0020            Develop content for cyber defense tools
+2   T0067  Develop architectures or system components con...
+3   T0068   Develop data standards, policies, and procedures
+4   T0077             Develop secure code and error handling
+NICE Tasks in JSON              : 962
+NICE Tasks eligible for mapping : 830
+NICE Tasks excluded (no roles)  : 132
+
+Input : scenario/data/enisa_attack_mapping_2024.csv
+Output: scenario/output/all_models/2024/tasks/scenario_tasks_2024_A_attack_bert.csv
+Model : basel/ATTACK-BERT
+MITRE ATT&CK collection:  
+Techniques indexed from JSON: 846
+ENISA techniques matched in JSON: 139 / 151
+Warning: ATT&CK IDs not found in the supplied JSON: T1404, T1409, T1418, T1422, T1429, T1512, T1624.001, T1636.001, T1636.002, T1636.003, T1644, T1645
+ATT&CK techniques: 151
+NICE Tasks: 830
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 42403.30it/s]
+
+Batches:   0%|          | 0/26 [00:00<?, ?it/s]
+Batches:   4%|▍         | 1/26 [00:00<00:03,  7.00it/s]
+Batches:   8%|▊         | 2/26 [00:00<00:04,  5.15it/s]
+Batches:  12%|█▏        | 3/26 [00:00<00:03,  6.36it/s]
+Batches:  15%|█▌        | 4/26 [00:00<00:03,  6.95it/s]
+Batches:  19%|█▉        | 5/26 [00:00<00:02,  7.51it/s]
+Batches:  23%|██▎       | 6/26 [00:00<00:02,  7.72it/s]
+Batches:  27%|██▋       | 7/26 [00:00<00:02,  8.14it/s]
+Batches:  35%|███▍      | 9/26 [00:01<00:01,  9.94it/s]
+Batches:  42%|████▏     | 11/26 [00:01<00:01,  9.93it/s]
+Batches:  50%|█████     | 13/26 [00:01<00:01, 10.28it/s]
+Batches:  58%|█████▊    | 15/26 [00:01<00:01, 10.29it/s]
+Batches:  65%|██████▌   | 17/26 [00:01<00:00, 11.34it/s]
+Batches:  73%|███████▎  | 19/26 [00:02<00:00, 11.14it/s]
+Batches:  81%|████████  | 21/26 [00:02<00:00, 11.46it/s]
+Batches:  88%|████████▊ | 23/26 [00:02<00:00, 12.69it/s]
+Batches:  96%|█████████▌| 25/26 [00:02<00:00, 11.86it/s]
+Batches: 100%|██████████| 26/26 [00:02<00:00, 10.07it/s]
+T1133: 23 candidates above threshold; keeping 10.
+T1190: 266 candidates above threshold; keeping 10.
+T1199: 168 candidates above threshold; keeping 10.
+T1566: 167 candidates above threshold; keeping 10.
+T1047: 131 candidates above threshold; keeping 10.
+T1106: 191 candidates above threshold; keeping 10.
+T1133: 23 candidates above threshold; keeping 10.
+T1136: 39 candidates above threshold; keeping 10.
+T1197: 122 candidates above threshold; keeping 10.
+T1554: 205 candidates above threshold; keeping 10.
+T1055: 61 candidates above threshold; keeping 10.
+T1068: 192 candidates above threshold; keeping 10.
+T1134: 28 candidates above threshold; keeping 10.
+T1027: 89 candidates above threshold; keeping 10.
+T1036: 141 candidates above threshold; keeping 10.
+T1055: 61 candidates above threshold; keeping 10.
+T1112: 63 candidates above threshold; keeping 10.
+T1134: 28 candidates above threshold; keeping 10.
+T1140: 67 candidates above threshold; keeping 10.
+T1197: 122 candidates above threshold; keeping 10.
+T1480: 426 candidates above threshold; keeping 10.
+T1497: 311 candidates above threshold; keeping 10.
+T1620: 60 candidates above threshold; keeping 10.
+T1539: 2 candidates above threshold; keeping 2.
+T1555: 3 candidates above threshold; keeping 3.
+T1012: 238 candidates above threshold; keeping 10.
+T1033: 42 candidates above threshold; keeping 10.
+T1057: 122 candidates above threshold; keeping 10.
+T1069: 116 candidates above threshold; keeping 10.
+T1087: 50 candidates above threshold; keeping 10.
+T1124: 26 candidates above threshold; keeping 10.
+T1135: 58 candidates above threshold; keeping 10.
+T1217: 22 candidates above threshold; keeping 10.
+T1497: 311 candidates above threshold; keeping 10.
+T1518: 340 candidates above threshold; keeping 10.
+T1614: 11 candidates above threshold; keeping 10.
+T1080: 61 candidates above threshold; keeping 10.
+T1210: 285 candidates above threshold; keeping 10.
+T1039: 97 candidates above threshold; keeping 10.
+T1113: 20 candidates above threshold; keeping 10.
+T1213: 280 candidates above threshold; keeping 10.
+T1530: 122 candidates above threshold; keeping 10.
+T1560: 94 candidates above threshold; keeping 10.
+T1071: 58 candidates above threshold; keeping 10.
+T1072: 206 candidates above threshold; keeping 10.
+T1090: 32 candidates above threshold; keeping 10.
+T1095: 65 candidates above threshold; keeping 10.
+T1102: 173 candidates above threshold; keeping 10.
+T1568: 77 candidates above threshold; keeping 10.
+T1041: 64 candidates above threshold; keeping 10.
+T1485: 66 candidates above threshold; keeping 10.
+T1489: 83 candidates above threshold; keeping 10.
+T1499: 155 candidates above threshold; keeping 10.
+T1409: 126 candidates above threshold; keeping 10.
+T1429: 5 candidates above threshold; keeping 5.
+T1512: 19 candidates above threshold; keeping 10.
+T1636.001: 90 candidates above threshold; keeping 10.
+T1636.002: 143 candidates above threshold; keeping 10.
+T1636.003: 197 candidates above threshold; keeping 10.
+T1624.001: 101 candidates above threshold; keeping 10.
+T1645: 284 candidates above threshold; keeping 10.
+T1404: 238 candidates above threshold; keeping 10.
+T1418: 517 candidates above threshold; keeping 10.
+T1422: 214 candidates above threshold; keeping 10.
+T1644: 51 candidates above threshold; keeping 10.
+T1589: 257 candidates above threshold; keeping 10.
+T1590: 295 candidates above threshold; keeping 10.
+T1591: 317 candidates above threshold; keeping 10.
+T1592: 348 candidates above threshold; keeping 10.
+T1593: 351 candidates above threshold; keeping 10.
+T1594: 379 candidates above threshold; keeping 10.
+T1595: 507 candidates above threshold; keeping 10.
+T1596: 413 candidates above threshold; keeping 10.
+T1597: 376 candidates above threshold; keeping 10.
+T1598: 206 candidates above threshold; keeping 10.
+T1583: 188 candidates above threshold; keeping 10.
+T1584: 301 candidates above threshold; keeping 10.
+T1585: 132 candidates above threshold; keeping 10.
+T1586: 107 candidates above threshold; keeping 10.
+T1587: 534 candidates above threshold; keeping 10.
+T1588: 451 candidates above threshold; keeping 10.
+T1608: 453 candidates above threshold; keeping 10.
+T1078: 69 candidates above threshold; keeping 10.
+T1133: 23 candidates above threshold; keeping 10.
+T1199: 168 candidates above threshold; keeping 10.
+T1566: 167 candidates above threshold; keeping 10.
+T1204: 305 candidates above threshold; keeping 10.
+T1197: 122 candidates above threshold; keeping 10.
+T1197: 122 candidates above threshold; keeping 10.
+T1599: 64 candidates above threshold; keeping 10.
+T1005: 122 candidates above threshold; keeping 10.
+T1025: 80 candidates above threshold; keeping 10.
+T1039: 97 candidates above threshold; keeping 10.
+T1074: 97 candidates above threshold; keeping 10.
+T1560: 94 candidates above threshold; keeping 10.
+T1011: 77 candidates above threshold; keeping 10.
+T1020: 83 candidates above threshold; keeping 10.
+T1029: 104 candidates above threshold; keeping 10.
+T1041: 64 candidates above threshold; keeping 10.
+T1048: 81 candidates above threshold; keeping 10.
+T1052: 61 candidates above threshold; keeping 10.
+T1537: 60 candidates above threshold; keeping 10.
+T1567: 88 candidates above threshold; keeping 10.
+T1583: 188 candidates above threshold; keeping 10.
+T1584: 301 candidates above threshold; keeping 10.
+T1553: 225 candidates above threshold; keeping 10.
+T1485: 66 candidates above threshold; keeping 10.
+T1489: 83 candidates above threshold; keeping 10.
+T1498: 93 candidates above threshold; keeping 10.
+T1499: 155 candidates above threshold; keeping 10.
+T1189: 100 candidates above threshold; keeping 10.
+T1046: 127 candidates above threshold; keeping 10.
+T1557: 78 candidates above threshold; keeping 10.
+T1498: 93 candidates above threshold; keeping 10.
+T1589: 257 candidates above threshold; keeping 10.
+T1590: 295 candidates above threshold; keeping 10.
+T1591: 317 candidates above threshold; keeping 10.
+T1592: 348 candidates above threshold; keeping 10.
+T1593: 351 candidates above threshold; keeping 10.
+T1594: 379 candidates above threshold; keeping 10.
+T1596: 413 candidates above threshold; keeping 10.
+T1597: 376 candidates above threshold; keeping 10.
+T1598: 206 candidates above threshold; keeping 10.
+T1585: 132 candidates above threshold; keeping 10.
+T1586: 107 candidates above threshold; keeping 10.
+T1566: 167 candidates above threshold; keeping 10.
+T1203: 444 candidates above threshold; keeping 10.
+T1204: 305 candidates above threshold; keeping 10.
+T1036: 141 candidates above threshold; keeping 10.
+T1491: 55 candidates above threshold; keeping 10.
+T1565: 269 candidates above threshold; keeping 10.
+T1589: 257 candidates above threshold; keeping 10.
+T1590: 295 candidates above threshold; keeping 10.
+T1591: 317 candidates above threshold; keeping 10.
+T1592: 348 candidates above threshold; keeping 10.
+T1593: 351 candidates above threshold; keeping 10.
+T1594: 379 candidates above threshold; keeping 10.
+T1595: 507 candidates above threshold; keeping 10.
+T1596: 413 candidates above threshold; keeping 10.
+T1597: 376 candidates above threshold; keeping 10.
+T1598: 206 candidates above threshold; keeping 10.
+T1583: 188 candidates above threshold; keeping 10.
+T1584: 301 candidates above threshold; keeping 10.
+T1585: 132 candidates above threshold; keeping 10.
+T1586: 107 candidates above threshold; keeping 10.
+T1587: 534 candidates above threshold; keeping 10.
+T1588: 451 candidates above threshold; keeping 10.
+T1608: 453 candidates above threshold; keeping 10.
+T1195: 244 candidates above threshold; keeping 10.
+T1199: 168 candidates above threshold; keeping 10.
+T1200: 69 candidates above threshold; keeping 10.
+No unmapped ATT&CK techniques. Unmapped CSV not generated.
+Generated mappings CSV: scenario/output/all_models/2024/tasks/scenario_tasks_2024_A_attack_bert.csv
+Unmapped ATT&CK techniques: 0
+
+============================================================
+MITRE ATT&CK -> NICE TASK GENERATION STATISTICS
+============================================================
+Top-k per ATT&CK technique  : 10
+Minimum similarity          : 0.2500
+Scenarios processed         : 8
+ATT&CK mappings processed   : 145
+Eligible NICE tasks         : 830
+Final candidate rows        : 1430
+Unique selected NICE tasks  : 362
+ATT&CK mappings with result : 145
+ATT&CK mappings with no task: 0
+
+Per-scenario statistics:
+                                  scenario_id                                   scenario_name  candidate_rows  unique_tasks  attack_techniques
+                            DATA_EXFILTRATION                               Data Exfiltration             150            54                 15
+    INFORMATION_MANIPULATION_AND_INTERFERENCE       Information Manipulation and Interference             170            88                 17
+                                      MALWARE                                         Malware             115           102                 12
+                                   RANSOMWARE                                      Ransomware             465           247                 48
+                           SOCIAL_ENGINEERING                              Social Engineering             220           112                 22
+                         SUPPLY_CHAIN_ATTACKS                            Supply Chain Attacks             200           107                 20
+            THREATS_AGAINST_AVAILABILITY_DDOS             Threats Against Availability (DDoS)              70            45                  7
+THREATS_AGAINST_AVAILABILITY_INTERNET_THREATS Threats Against Availability - Internet Threats              40            37                  4
+============================================================
+scenario_name
+Data Exfiltration                                  150
+Information Manipulation and Interference          170
+Malware                                            115
+Ransomware                                         465
+Social Engineering                                 220
+Supply Chain Attacks                               200
+Threats Against Availability (DDoS)                 70
+Threats Against Availability - Internet Threats     40
+dtype: int64
+
+ROLE COMMAND:
+python scenario/2-MapThreat/map_to_roles.py --input scenario/output/all_models/2024/tasks/scenario_tasks_2024_A_attack_bert.csv --output scenario/output/all_models/2024/roles/enisa_roles_2024_A_attack_bert.csv --nice-json scenario/data/v2-2-0_nf_components.json --score-column similarity_score --model attack-bert
+
+Input                 : scenario/output/all_models/2024/tasks/scenario_tasks_2024_A_attack_bert.csv
+NICE JSON             : scenario/data/v2-2-0_nf_components.json
+Score column          : similarity_score
+Role summary output   : scenario/output/all_models/2024/roles/enisa_roles_2024_A_attack_bert.csv
+Role details output   : scenario/output/all_models/2024/roles/enisa_roles_2024_A_attack_bert_details.csv
+Task-role relations   : 1467
+Mapped detail rows    : 2458
+Summary rows          : 260
+Unique Work Roles     : 42
+Tasks without roles   : 0

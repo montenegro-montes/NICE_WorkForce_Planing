@@ -1,0 +1,25 @@
+selection_order,role_id,role_name,category,mapped_job,salary_model,confidence,annual_cost,new_tasks,new_techniques,marginal_coverage_gain_pct,gain_per_100k,cumulative_cost,objective_coverage_after_pct
+1,PD-WRL-001,Defensive Cybersecurity,PD,Cyber Defense Analyst / SOC Analyst,direct,High,127680.0,8,22,19.272053169056655,15.094026604837605,127680.0,36.60182380811086
+2,OG-WRL-012,Security Control Assessment,OG,GRC / Compliance Analyst,mapped,Medium,140800.0,11,3,8.544738411200449,6.068706257954864,268480.0,45.146562219311306
+3,PD-WRL-005,Insider Threat Analysis,PD,Insider Threat Analyst,direct,High,102400.0,10,1,5.559832644871221,5.429524067257052,370880.0,50.70639486418253
+4,PD-WRL-002,Digital Forensics,PD,Digital Forensics Examiner,direct,High,151040.0,12,0,6.72437579390256,4.452049651683368,521920.0,57.43077065808509
+5,OG-WRL-008,Privacy Compliance,OG,Privacy Officer,direct,High,151040.0,11,0,5.844999127528062,3.869835227441779,672960.0,63.27576978561315
+6,OG-WRL-001,Communications Security (COMSEC) Management,OG,Communications Security Manager,direct,High,89600.0,4,1,3.07137380021706,3.4278725448851115,762560.0,66.34714358583021
+7,DD-WRL-005,Software Security Assessment,DD,Secure Software Assessor,direct,High,128000.0,7,0,4.06611327017761,3.176650992326258,890560.0,70.41325685600782
+8,OG-WRL-014,Systems Security Management,OG,IT Security Manager,direct,High,211200.0,8,0,5.081614322370754,2.4060673874861527,1101760.0,75.49487117837857
+9,OG-WRL-003,Cybersecurity Workforce Management,OG,Cybersecurity Workforce Developer / Trainer,mapped,High,115200.0,4,0,2.685825131963057,2.3314454270512646,1216960.0,78.18069631034163
+10,DD-WRL-009,Operational Technology (OT) Cybersecurity Engineering,DD,Security Engineer (Blue Team),estimated,Medium,183540.0,6,0,3.552330491835619,1.9354530303125308,1400500.0,81.73302680217725
+11,PD-WRL-006,Threat Analysis,PD,Threat Intelligence Analyst,mapped,High,171450.0,4,0,3.0601625022548973,1.7848716840215206,1571950.0,84.79318930443215
+12,IO-WRL-005,Systems Administration,IO,Systems Administrator (Security),direct,High,115000.0,4,0,1.8977296698624997,1.650199712923913,1686950.0,86.69091897429465
+13,IN-WRL-001,Cybercrime Investigation,IN,Cyber Crime Investigator,direct,High,134400.0,3,0,1.8390582771051385,1.3683469323698947,1821350.0,88.52997725139979
+14,PD-WRL-003,Incident Response,PD,Incident Responder,direct,High,156940.0,4,0,2.0179431695096355,1.2858055113480538,1978290.0,90.54792042090942
+15,IO-WRL-006,Systems Security Analysis,IO,Systems Security Analyst,direct,High,130000.0,3,0,1.6212404969578813,1.2471080745829857,2108290.0,92.1691609178673
+16,PD-WRL-007,Vulnerability Analysis,PD,Vulnerability Analyst,direct,High,156940.0,3,0,1.688280115225254,1.0757487671882593,2265230.0,93.85744103309256
+17,IO-WRL-004,Network Operations,IO,Network Operations Specialist,direct,High,128000.0,2,0,0.8523957060978518,0.6659341453889467,2393230.0,94.70983673919041
+18,IN-WRL-002,Digital Evidence Analysis,IN,Digital Forensics Examiner,mapped,High,151040.0,2,0,1.0044872666003357,0.6650471839250104,2544270.0,95.71432400579074
+19,DD-WRL-008,Technology Research and Development,DD,AI Security Engineer,estimated,Medium,234900.0,2,0,1.2733212018187174,0.5420694771471765,2779170.0,96.98764520760946
+20,OG-WRL-017,Cybersecurity Supply Chain Risk Management,OG,GRC / Compliance Analyst,estimated,Medium,140800.0,1,0,0.609416960908149,0.4328245460995377,2919970.0,97.59706216851761
+21,DD-WRL-002,Enterprise Architecture,DD,Enterprise Architect,direct,High,156000.0,1,0,0.6482935601385122,0.41557279496058475,3075970.0,98.24535572865612
+22,DD-WRL-007,Systems Testing and Evaluation,DD,Software and Quality Assurance Engineer / Tester,mapped,Medium,163800.0,1,0,0.6491941763369056,0.39633344098712187,3239770.0,98.89454990499303
+23,PD-WRL-004,Infrastructure Support,PD,Systems Engineer (Security),mapped,Medium,160000.0,1,0,0.6017617232218839,0.37610107701367745,3399770.0,99.49631162821491
+24,DD-WRL-003,Secure Software Development,DD,Software Developer (Secure Coding),direct,High,163800.0,1,0,0.5036883717850884,0.3075020584768549,3563570.0,100.0

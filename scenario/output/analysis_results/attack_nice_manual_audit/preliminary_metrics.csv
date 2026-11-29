@@ -1,0 +1,4 @@
+audit_type,metric,value,n_cases,definition
+Codex-assisted exploratory audit,P@1,0.28,50,Fraction of techniques whose rank-1 Task is Codex-prelabelled RELEVANT
+Codex-assisted exploratory audit,Hit@5,0.66,50,Fraction of techniques with at least one Codex-prelabelled RELEVANT Task in ranks 1-5
+Codex-assisted exploratory audit,MRR@10,0.45940476190476187,50,Mean reciprocal rank of the first Codex-prelabelled RELEVANT Task within ranks 1-10; zero if none

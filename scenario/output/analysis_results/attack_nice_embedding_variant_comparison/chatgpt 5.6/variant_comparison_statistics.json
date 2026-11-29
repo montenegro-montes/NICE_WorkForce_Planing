@@ -1,0 +1,1794 @@
+{
+  "dataset": {
+    "unique_pairs": 1048,
+    "techniques": 50,
+    "configurations": 6,
+    "candidates_per_configuration": 500,
+    "global_labels": {
+      "UNCERTAIN": 415,
+      "NOT_RELEVANT": 298,
+      "RELEVANT": 335
+    },
+    "blinded_labels_sha256": "53feb53eeea5c6552a89a57c3014b630d01e3cb3cbcaee668dea986ba37502d9",
+    "join_key": [
+      "attack_id",
+      "nice_task_id"
+    ],
+    "expert_fields_empty": true
+  },
+  "audit": {
+    "model": "GPT-5.6 Sol (interface label)",
+    "reasoning_effort": "Very high (interface setting)",
+    "date": "2026-08-21",
+    "protocol": "blinded_semantic_audit_v1",
+    "strict_positive_labels": [
+      "RELEVANT"
+    ],
+    "inclusive_positive_labels": [
+      "RELEVANT",
+      "UNCERTAIN"
+    ]
+  },
+  "metrics": [
+    {
+      "embedding": "ATTACK-BERT",
+      "variant": "A",
+      "criterion": "strict",
+      "techniques": 50,
+      "candidates": 500,
+      "relevant_pairs": 188,
+      "uncertain_pairs": 161,
+      "not_relevant_pairs": 151,
+      "positive_pairs": 188,
+      "p_at_1": 0.58,
+      "p_at_3": 0.5066666666666667,
+      "p_at_5": 0.448,
+      "p_at_10": 0.376,
+      "hit_at_5": 0.84,
+      "hit_at_10": 0.88,
+      "mrr_at_10": 0.6948333333333333,
+      "techniques_without_positive": 6
+    },
+    {
+      "embedding": "ATTACK-BERT",
+      "variant": "A",
+      "criterion": "inclusive",
+      "techniques": 50,
+      "candidates": 500,
+      "relevant_pairs": 188,
+      "uncertain_pairs": 161,
+      "not_relevant_pairs": 151,
+      "positive_pairs": 349,
+      "p_at_1": 0.8,
+      "p_at_3": 0.7266666666666667,
+      "p_at_5": 0.708,
+      "p_at_10": 0.698,
+      "hit_at_5": 0.92,
+      "hit_at_10": 1.0,
+      "mrr_at_10": 0.8656904761904762,
+      "techniques_without_positive": 0
+    },
+    {
+      "embedding": "ATTACK-BERT",
+      "variant": "B",
+      "criterion": "strict",
+      "techniques": 50,
+      "candidates": 500,
+      "relevant_pairs": 184,
+      "uncertain_pairs": 162,
+      "not_relevant_pairs": 154,
+      "positive_pairs": 184,
+      "p_at_1": 0.56,
+      "p_at_3": 0.5,
+      "p_at_5": 0.456,
+      "p_at_10": 0.368,
+      "hit_at_5": 0.84,
+      "hit_at_10": 0.88,
+      "mrr_at_10": 0.6824126984126984,
+      "techniques_without_positive": 6
+    },
+    {
+      "embedding": "ATTACK-BERT",
+      "variant": "B",
+      "criterion": "inclusive",
+      "techniques": 50,
+      "candidates": 500,
+      "relevant_pairs": 184,
+      "uncertain_pairs": 162,
+      "not_relevant_pairs": 154,
+      "positive_pairs": 346,
+      "p_at_1": 0.8,
+      "p_at_3": 0.7333333333333333,
+      "p_at_5": 0.708,
+      "p_at_10": 0.692,
+      "hit_at_5": 0.92,
+      "hit_at_10": 1.0,
+      "mrr_at_10": 0.8660714285714286,
+      "techniques_without_positive": 0
+    },
+    {
+      "embedding": "ATTACK-BERT",
+      "variant": "C",
+      "criterion": "strict",
+      "techniques": 50,
+      "candidates": 500,
+      "relevant_pairs": 188,
+      "uncertain_pairs": 160,
+      "not_relevant_pairs": 152,
+      "positive_pairs": 188,
+      "p_at_1": 0.58,
+      "p_at_3": 0.5133333333333333,
+      "p_at_5": 0.464,
+      "p_at_10": 0.376,
+      "hit_at_5": 0.84,
+      "hit_at_10": 0.86,
+      "mrr_at_10": 0.6906666666666667,
+      "techniques_without_positive": 7
+    },
+    {
+      "embedding": "ATTACK-BERT",
+      "variant": "C",
+      "criterion": "inclusive",
+      "techniques": 50,
+      "candidates": 500,
+      "relevant_pairs": 188,
+      "uncertain_pairs": 160,
+      "not_relevant_pairs": 152,
+      "positive_pairs": 348,
+      "p_at_1": 0.82,
+      "p_at_3": 0.7333333333333333,
+      "p_at_5": 0.74,
+      "p_at_10": 0.696,
+      "hit_at_5": 0.92,
+      "hit_at_10": 1.0,
+      "mrr_at_10": 0.8762698412698413,
+      "techniques_without_positive": 0
+    },
+    {
+      "embedding": "MiniLM",
+      "variant": "A",
+      "criterion": "strict",
+      "techniques": 50,
+      "candidates": 500,
+      "relevant_pairs": 158,
+      "uncertain_pairs": 226,
+      "not_relevant_pairs": 116,
+      "positive_pairs": 158,
+      "p_at_1": 0.5,
+      "p_at_3": 0.41333333333333333,
+      "p_at_5": 0.348,
+      "p_at_10": 0.316,
+      "hit_at_5": 0.88,
+      "hit_at_10": 0.98,
+      "mrr_at_10": 0.6601904761904762,
+      "techniques_without_positive": 1
+    },
+    {
+      "embedding": "MiniLM",
+      "variant": "A",
+      "criterion": "inclusive",
+      "techniques": 50,
+      "candidates": 500,
+      "relevant_pairs": 158,
+      "uncertain_pairs": 226,
+      "not_relevant_pairs": 116,
+      "positive_pairs": 384,
+      "p_at_1": 0.76,
+      "p_at_3": 0.7866666666666666,
+      "p_at_5": 0.78,
+      "p_at_10": 0.768,
+      "hit_at_5": 1.0,
+      "hit_at_10": 1.0,
+      "mrr_at_10": 0.8506666666666667,
+      "techniques_without_positive": 0
+    },
+    {
+      "embedding": "MiniLM",
+      "variant": "B",
+      "criterion": "strict",
+      "techniques": 50,
+      "candidates": 500,
+      "relevant_pairs": 148,
+      "uncertain_pairs": 223,
+      "not_relevant_pairs": 129,
+      "positive_pairs": 148,
+      "p_at_1": 0.46,
+      "p_at_3": 0.36666666666666664,
+      "p_at_5": 0.308,
+      "p_at_10": 0.296,
+      "hit_at_5": 0.82,
+      "hit_at_10": 1.0,
+      "mrr_at_10": 0.6261587301587301,
+      "techniques_without_positive": 0
+    },
+    {
+      "embedding": "MiniLM",
+      "variant": "B",
+      "criterion": "inclusive",
+      "techniques": 50,
+      "candidates": 500,
+      "relevant_pairs": 148,
+      "uncertain_pairs": 223,
+      "not_relevant_pairs": 129,
+      "positive_pairs": 371,
+      "p_at_1": 0.78,
+      "p_at_3": 0.7466666666666667,
+      "p_at_5": 0.772,
+      "p_at_10": 0.742,
+      "hit_at_5": 0.98,
+      "hit_at_10": 1.0,
+      "mrr_at_10": 0.8558333333333334,
+      "techniques_without_positive": 0
+    },
+    {
+      "embedding": "MiniLM",
+      "variant": "C",
+      "criterion": "strict",
+      "techniques": 50,
+      "candidates": 500,
+      "relevant_pairs": 145,
+      "uncertain_pairs": 235,
+      "not_relevant_pairs": 120,
+      "positive_pairs": 145,
+      "p_at_1": 0.5,
+      "p_at_3": 0.36666666666666664,
+      "p_at_5": 0.316,
+      "p_at_10": 0.29,
+      "hit_at_5": 0.82,
+      "hit_at_10": 0.96,
+      "mrr_at_10": 0.6441587301587302,
+      "techniques_without_positive": 2
+    },
+    {
+      "embedding": "MiniLM",
+      "variant": "C",
+      "criterion": "inclusive",
+      "techniques": 50,
+      "candidates": 500,
+      "relevant_pairs": 145,
+      "uncertain_pairs": 235,
+      "not_relevant_pairs": 120,
+      "positive_pairs": 380,
+      "p_at_1": 0.8,
+      "p_at_3": 0.7733333333333333,
+      "p_at_5": 0.764,
+      "p_at_10": 0.76,
+      "hit_at_5": 0.98,
+      "hit_at_10": 1.0,
+      "mrr_at_10": 0.8738888888888888,
+      "techniques_without_positive": 0
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "left": "ATTACK-BERT A",
+      "right": "MiniLM A",
+      "criterion": "strict",
+      "delta_p_at_1": 0.07999999999999996,
+      "delta_hit_at_10": -0.09999999999999998,
+      "mcnemar_p_at_1": {
+        "both_positive": 18,
+        "left_only": 11,
+        "right_only": 7,
+        "neither_positive": 14,
+        "p_value": 0.480682373046875,
+        "holm_p_value": 0.90899658203125
+      },
+      "mcnemar_hit_at_10": {
+        "both_positive": 43,
+        "left_only": 1,
+        "right_only": 6,
+        "neither_positive": 0,
+        "p_value": 0.125,
+        "holm_p_value": 0.25
+      },
+      "p_at_10": {
+        "delta": 0.06,
+        "ci_95_low": -0.011999999999999995,
+        "ci_95_high": 0.128,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 42
+      },
+      "mrr_at_10": {
+        "delta": 0.03464285714285715,
+        "ci_95_low": -0.09536130952380951,
+        "ci_95_high": 0.1605041666666663,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 43
+      },
+      "signed_rank_p_at_10": {
+        "statistic": 281.0,
+        "p_value": 0.03280836388471322,
+        "holm_p_value": 0.06561672776942644
+      },
+      "signed_rank_mrr_at_10": {
+        "statistic": 190.0,
+        "p_value": 0.5513400560465926,
+        "holm_p_value": 1.0
+      },
+      "strict_relevant_count_head_to_head": {
+        "left_wins": 30,
+        "right_wins": 12,
+        "ties": 8
+      }
+    },
+    {
+      "left": "ATTACK-BERT B",
+      "right": "MiniLM B",
+      "criterion": "strict",
+      "delta_p_at_1": 0.10000000000000003,
+      "delta_hit_at_10": -0.12,
+      "mcnemar_p_at_1": {
+        "both_positive": 18,
+        "left_only": 10,
+        "right_only": 5,
+        "neither_positive": 17,
+        "p_value": 0.30175781249999994,
+        "holm_p_value": 0.9052734374999998
+      },
+      "mcnemar_hit_at_10": {
+        "both_positive": 44,
+        "left_only": 0,
+        "right_only": 6,
+        "neither_positive": 0,
+        "p_value": 0.03125,
+        "holm_p_value": 0.09375
+      },
+      "p_at_10": {
+        "delta": 0.07200000000000001,
+        "ci_95_low": 0.0,
+        "ci_95_high": 0.142,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 44
+      },
+      "mrr_at_10": {
+        "delta": 0.05625396825396826,
+        "ci_95_low": -0.06839166666666666,
+        "ci_95_high": 0.17939801587301576,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 45
+      },
+      "signed_rank_p_at_10": {
+        "statistic": 254.5,
+        "p_value": 0.03638237875202106,
+        "holm_p_value": 0.06561672776942644
+      },
+      "signed_rank_mrr_at_10": {
+        "statistic": 153.5,
+        "p_value": 0.3931236140838056,
+        "holm_p_value": 1.0
+      },
+      "strict_relevant_count_head_to_head": {
+        "left_wins": 29,
+        "right_wins": 11,
+        "ties": 10
+      }
+    },
+    {
+      "left": "ATTACK-BERT C",
+      "right": "MiniLM C",
+      "criterion": "strict",
+      "delta_p_at_1": 0.07999999999999996,
+      "delta_hit_at_10": -0.09999999999999998,
+      "mcnemar_p_at_1": {
+        "both_positive": 19,
+        "left_only": 10,
+        "right_only": 6,
+        "neither_positive": 15,
+        "p_value": 0.454498291015625,
+        "holm_p_value": 0.90899658203125
+      },
+      "mcnemar_hit_at_10": {
+        "both_positive": 42,
+        "left_only": 1,
+        "right_only": 6,
+        "neither_positive": 1,
+        "p_value": 0.125,
+        "holm_p_value": 0.25
+      },
+      "p_at_10": {
+        "delta": 0.08599999999999998,
+        "ci_95_low": 0.011999999999999993,
+        "ci_95_high": 0.16,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 46
+      },
+      "mrr_at_10": {
+        "delta": 0.04650793650793652,
+        "ci_95_low": -0.08143055555555555,
+        "ci_95_high": 0.17614563492063467,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 47
+      },
+      "signed_rank_p_at_10": {
+        "statistic": 249.0,
+        "p_value": 0.018518558416193116,
+        "holm_p_value": 0.05555567524857935
+      },
+      "signed_rank_mrr_at_10": {
+        "statistic": 139.5,
+        "p_value": 0.5352695537319598,
+        "holm_p_value": 1.0
+      },
+      "strict_relevant_count_head_to_head": {
+        "left_wins": 29,
+        "right_wins": 12,
+        "ties": 9
+      }
+    },
+    {
+      "left": "ATTACK-BERT A",
+      "right": "ATTACK-BERT B",
+      "criterion": "strict",
+      "delta_p_at_1": 0.019999999999999907,
+      "delta_hit_at_10": 0.0,
+      "mcnemar_p_at_1": {
+        "both_positive": 28,
+        "left_only": 1,
+        "right_only": 0,
+        "neither_positive": 21,
+        "p_value": 1.0,
+        "holm_p_value": 1.0
+      },
+      "mcnemar_hit_at_10": {
+        "both_positive": 44,
+        "left_only": 0,
+        "right_only": 0,
+        "neither_positive": 6,
+        "p_value": 1.0,
+        "holm_p_value": 1.0
+      },
+      "p_at_10": {
+        "delta": 0.008,
+        "ci_95_low": -0.0019999999999999996,
+        "ci_95_high": 0.018000000000000002,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 48
+      },
+      "mrr_at_10": {
+        "delta": 0.012420634920634919,
+        "ci_95_low": 0.0002777777777777779,
+        "ci_95_high": 0.034367063492063324,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 49
+      },
+      "signed_rank_p_at_10": {
+        "statistic": 7.0,
+        "p_value": 0.10718964926742061,
+        "holm_p_value": 0.32156894780226186
+      },
+      "signed_rank_mrr_at_10": {
+        "statistic": 0.0,
+        "p_value": 0.06788915486182899,
+        "holm_p_value": 0.20366746458548696
+      },
+      "strict_relevant_count_head_to_head": {
+        "left_wins": 6,
+        "right_wins": 2,
+        "ties": 42
+      }
+    },
+    {
+      "left": "ATTACK-BERT A",
+      "right": "ATTACK-BERT C",
+      "criterion": "strict",
+      "delta_p_at_1": 0.0,
+      "delta_hit_at_10": 0.020000000000000018,
+      "mcnemar_p_at_1": {
+        "both_positive": 28,
+        "left_only": 1,
+        "right_only": 1,
+        "neither_positive": 20,
+        "p_value": 1.0,
+        "holm_p_value": 1.0
+      },
+      "mcnemar_hit_at_10": {
+        "both_positive": 43,
+        "left_only": 1,
+        "right_only": 0,
+        "neither_positive": 6,
+        "p_value": 1.0,
+        "holm_p_value": 1.0
+      },
+      "p_at_10": {
+        "delta": 1.1102230246251566e-18,
+        "ci_95_low": -0.016,
+        "ci_95_high": 0.015999999999999997,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 50
+      },
+      "mrr_at_10": {
+        "delta": 0.004166666666666665,
+        "ci_95_low": -0.025833333333333333,
+        "ci_95_high": 0.032520833333331514,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 51
+      },
+      "signed_rank_p_at_10": {
+        "statistic": 40.5,
+        "p_value": 0.7230920853474523,
+        "holm_p_value": 0.9434044598471525
+      },
+      "signed_rank_mrr_at_10": {
+        "statistic": 3.5,
+        "p_value": 0.5807121621890252,
+        "holm_p_value": 1.0
+      },
+      "strict_relevant_count_head_to_head": {
+        "left_wins": 7,
+        "right_wins": 6,
+        "ties": 37
+      }
+    },
+    {
+      "left": "ATTACK-BERT B",
+      "right": "ATTACK-BERT C",
+      "criterion": "strict",
+      "delta_p_at_1": -0.019999999999999907,
+      "delta_hit_at_10": 0.020000000000000018,
+      "mcnemar_p_at_1": {
+        "both_positive": 27,
+        "left_only": 1,
+        "right_only": 2,
+        "neither_positive": 20,
+        "p_value": 1.0,
+        "holm_p_value": 1.0
+      },
+      "mcnemar_hit_at_10": {
+        "both_positive": 43,
+        "left_only": 1,
+        "right_only": 0,
+        "neither_positive": 6,
+        "p_value": 1.0,
+        "holm_p_value": 1.0
+      },
+      "p_at_10": {
+        "delta": -0.007999999999999998,
+        "ci_95_low": -0.022000000000000002,
+        "ci_95_high": 0.004000000000000005,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 52
+      },
+      "mrr_at_10": {
+        "delta": -0.008253968253968253,
+        "ci_95_low": -0.043809523809523805,
+        "ci_95_high": 0.02396825396825397,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 53
+      },
+      "signed_rank_p_at_10": {
+        "statistic": 16.5,
+        "p_value": 0.47170222992357624,
+        "holm_p_value": 0.9434044598471525
+      },
+      "signed_rank_mrr_at_10": {
+        "statistic": 6.0,
+        "p_value": 0.6802795473344503,
+        "holm_p_value": 1.0
+      },
+      "strict_relevant_count_head_to_head": {
+        "left_wins": 3,
+        "right_wins": 6,
+        "ties": 41
+      }
+    },
+    {
+      "left": "MiniLM A",
+      "right": "MiniLM B",
+      "criterion": "strict",
+      "delta_p_at_1": 0.03999999999999998,
+      "delta_hit_at_10": -0.020000000000000018,
+      "mcnemar_p_at_1": {
+        "both_positive": 22,
+        "left_only": 3,
+        "right_only": 1,
+        "neither_positive": 24,
+        "p_value": 0.625,
+        "holm_p_value": 1.0
+      },
+      "mcnemar_hit_at_10": {
+        "both_positive": 49,
+        "left_only": 0,
+        "right_only": 1,
+        "neither_positive": 0,
+        "p_value": 1.0,
+        "holm_p_value": 1.0
+      },
+      "p_at_10": {
+        "delta": 0.019999999999999997,
+        "ci_95_low": -0.0020000000000000005,
+        "ci_95_high": 0.044000000000000004,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 54
+      },
+      "mrr_at_10": {
+        "delta": 0.03403174603174604,
+        "ci_95_low": -0.00680238095238095,
+        "ci_95_high": 0.07766686507936506,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 55
+      },
+      "signed_rank_p_at_10": {
+        "statistic": 61.0,
+        "p_value": 0.27785777850415405,
+        "holm_p_value": 0.8335733355124622
+      },
+      "signed_rank_mrr_at_10": {
+        "statistic": 22.0,
+        "p_value": 0.09938236317579369,
+        "holm_p_value": 0.29814708952738106
+      },
+      "strict_relevant_count_head_to_head": {
+        "left_wins": 12,
+        "right_wins": 6,
+        "ties": 32
+      }
+    },
+    {
+      "left": "MiniLM A",
+      "right": "MiniLM C",
+      "criterion": "strict",
+      "delta_p_at_1": 0.0,
+      "delta_hit_at_10": 0.020000000000000018,
+      "mcnemar_p_at_1": {
+        "both_positive": 23,
+        "left_only": 2,
+        "right_only": 2,
+        "neither_positive": 23,
+        "p_value": 1.0,
+        "holm_p_value": 1.0
+      },
+      "mcnemar_hit_at_10": {
+        "both_positive": 47,
+        "left_only": 2,
+        "right_only": 1,
+        "neither_positive": 0,
+        "p_value": 1.0,
+        "holm_p_value": 1.0
+      },
+      "p_at_10": {
+        "delta": 0.025999999999999995,
+        "ci_95_low": -8.881784197001253e-18,
+        "ci_95_high": 0.055999999999999994,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 56
+      },
+      "mrr_at_10": {
+        "delta": 0.01603174603174603,
+        "ci_95_low": -0.04000238095238095,
+        "ci_95_high": 0.07312718253968252,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 57
+      },
+      "signed_rank_p_at_10": {
+        "statistic": 98.5,
+        "p_value": 0.35511964395534,
+        "holm_p_value": 0.8335733355124622
+      },
+      "signed_rank_mrr_at_10": {
+        "statistic": 55.0,
+        "p_value": 0.5011612096926531,
+        "holm_p_value": 1.0
+      },
+      "strict_relevant_count_head_to_head": {
+        "left_wins": 14,
+        "right_wins": 8,
+        "ties": 28
+      }
+    },
+    {
+      "left": "MiniLM B",
+      "right": "MiniLM C",
+      "criterion": "strict",
+      "delta_p_at_1": -0.03999999999999998,
+      "delta_hit_at_10": 0.040000000000000036,
+      "mcnemar_p_at_1": {
+        "both_positive": 23,
+        "left_only": 0,
+        "right_only": 2,
+        "neither_positive": 25,
+        "p_value": 0.5,
+        "holm_p_value": 1.0
+      },
+      "mcnemar_hit_at_10": {
+        "both_positive": 48,
+        "left_only": 2,
+        "right_only": 0,
+        "neither_positive": 0,
+        "p_value": 0.5,
+        "holm_p_value": 1.0
+      },
+      "p_at_10": {
+        "delta": 0.005999999999999997,
+        "ci_95_low": -0.010000000000000002,
+        "ci_95_high": 0.022,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 58
+      },
+      "mrr_at_10": {
+        "delta": -0.018000000000000002,
+        "ci_95_low": -0.05889007936507937,
+        "ci_95_high": 0.01364345238095233,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 59
+      },
+      "signed_rank_p_at_10": {
+        "statistic": 70.0,
+        "p_value": 0.7537942961602817,
+        "holm_p_value": 0.8335733355124622
+      },
+      "signed_rank_mrr_at_10": {
+        "statistic": 23.5,
+        "p_value": 0.6832863296571666,
+        "holm_p_value": 1.0
+      },
+      "strict_relevant_count_head_to_head": {
+        "left_wins": 10,
+        "right_wins": 7,
+        "ties": 33
+      }
+    },
+    {
+      "left": "ATTACK-BERT A",
+      "right": "MiniLM A",
+      "criterion": "inclusive",
+      "delta_p_at_1": 0.040000000000000036,
+      "delta_hit_at_10": 0.0,
+      "mcnemar_p_at_1": {
+        "both_positive": 31,
+        "left_only": 9,
+        "right_only": 7,
+        "neither_positive": 3,
+        "p_value": 0.803619384765625,
+        "holm_p_value": 1.0
+      },
+      "mcnemar_hit_at_10": {
+        "both_positive": 50,
+        "left_only": 0,
+        "right_only": 0,
+        "neither_positive": 0,
+        "p_value": 1.0,
+        "holm_p_value": 1.0
+      },
+      "p_at_10": {
+        "delta": -0.07,
+        "ci_95_low": -0.16,
+        "ci_95_high": 0.011999999999999985,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 60
+      },
+      "mrr_at_10": {
+        "delta": 0.015023809523809528,
+        "ci_95_low": -0.08633333333333333,
+        "ci_95_high": 0.11505119047619018,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 61
+      },
+      "signed_rank_p_at_10": {
+        "statistic": 342.0,
+        "p_value": 0.24928054280382272,
+        "holm_p_value": 0.7197283343623357
+      },
+      "signed_rank_mrr_at_10": {
+        "statistic": 85.0,
+        "p_value": 0.6846100965622486,
+        "holm_p_value": 1.0
+      },
+      "strict_relevant_count_head_to_head": {
+        "left_wins": 30,
+        "right_wins": 12,
+        "ties": 8
+      }
+    },
+    {
+      "left": "ATTACK-BERT B",
+      "right": "MiniLM B",
+      "criterion": "inclusive",
+      "delta_p_at_1": 0.020000000000000018,
+      "delta_hit_at_10": 0.0,
+      "mcnemar_p_at_1": {
+        "both_positive": 32,
+        "left_only": 8,
+        "right_only": 7,
+        "neither_positive": 3,
+        "p_value": 1.0,
+        "holm_p_value": 1.0
+      },
+      "mcnemar_hit_at_10": {
+        "both_positive": 50,
+        "left_only": 0,
+        "right_only": 0,
+        "neither_positive": 0,
+        "p_value": 1.0,
+        "holm_p_value": 1.0
+      },
+      "p_at_10": {
+        "delta": -0.05,
+        "ci_95_low": -0.136,
+        "ci_95_high": 0.031999999999999994,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 62
+      },
+      "mrr_at_10": {
+        "delta": 0.010238095238095242,
+        "ci_95_low": -0.0930952380952381,
+        "ci_95_high": 0.1136904761904762,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 63
+      },
+      "signed_rank_p_at_10": {
+        "statistic": 393.5,
+        "p_value": 0.46675004125750996,
+        "holm_p_value": 0.7197283343623357
+      },
+      "signed_rank_mrr_at_10": {
+        "statistic": 78.0,
+        "p_value": 0.7425320114507434,
+        "holm_p_value": 1.0
+      },
+      "strict_relevant_count_head_to_head": {
+        "left_wins": 29,
+        "right_wins": 11,
+        "ties": 10
+      }
+    },
+    {
+      "left": "ATTACK-BERT C",
+      "right": "MiniLM C",
+      "criterion": "inclusive",
+      "delta_p_at_1": 0.019999999999999907,
+      "delta_hit_at_10": 0.0,
+      "mcnemar_p_at_1": {
+        "both_positive": 33,
+        "left_only": 8,
+        "right_only": 7,
+        "neither_positive": 2,
+        "p_value": 1.0,
+        "holm_p_value": 1.0
+      },
+      "mcnemar_hit_at_10": {
+        "both_positive": 50,
+        "left_only": 0,
+        "right_only": 0,
+        "neither_positive": 0,
+        "p_value": 1.0,
+        "holm_p_value": 1.0
+      },
+      "p_at_10": {
+        "delta": -0.06399999999999999,
+        "ci_95_low": -0.14800000000000002,
+        "ci_95_high": 0.018,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 64
+      },
+      "mrr_at_10": {
+        "delta": 0.0023809523809523838,
+        "ci_95_low": -0.09809722222222222,
+        "ci_95_high": 0.10563492063492064,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 65
+      },
+      "signed_rank_p_at_10": {
+        "statistic": 306.0,
+        "p_value": 0.23990944478744525,
+        "holm_p_value": 0.7197283343623357
+      },
+      "signed_rank_mrr_at_10": {
+        "statistic": 72.5,
+        "p_value": 0.8485111811041217,
+        "holm_p_value": 1.0
+      },
+      "strict_relevant_count_head_to_head": {
+        "left_wins": 29,
+        "right_wins": 12,
+        "ties": 9
+      }
+    },
+    {
+      "left": "ATTACK-BERT A",
+      "right": "ATTACK-BERT B",
+      "criterion": "inclusive",
+      "delta_p_at_1": 0.0,
+      "delta_hit_at_10": 0.0,
+      "mcnemar_p_at_1": {
+        "both_positive": 40,
+        "left_only": 0,
+        "right_only": 0,
+        "neither_positive": 10,
+        "p_value": 1.0,
+        "holm_p_value": 1.0
+      },
+      "mcnemar_hit_at_10": {
+        "both_positive": 50,
+        "left_only": 0,
+        "right_only": 0,
+        "neither_positive": 0,
+        "p_value": 1.0,
+        "holm_p_value": 1.0
+      },
+      "p_at_10": {
+        "delta": 0.0060000000000000045,
+        "ci_95_low": -0.007999999999999997,
+        "ci_95_high": 0.020000000000000007,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 66
+      },
+      "mrr_at_10": {
+        "delta": -0.0003809523809523807,
+        "ci_95_low": -0.0019523809523809515,
+        "ci_95_high": 0.0010714285714285715,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 67
+      },
+      "signed_rank_p_at_10": {
+        "statistic": 30.0,
+        "p_value": 0.25986335172649777,
+        "holm_p_value": 0.7795900551794933
+      },
+      "signed_rank_mrr_at_10": {
+        "statistic": 2.0,
+        "p_value": 0.5929800980174267,
+        "holm_p_value": 1.0
+      },
+      "strict_relevant_count_head_to_head": {
+        "left_wins": 6,
+        "right_wins": 2,
+        "ties": 42
+      }
+    },
+    {
+      "left": "ATTACK-BERT A",
+      "right": "ATTACK-BERT C",
+      "criterion": "inclusive",
+      "delta_p_at_1": -0.019999999999999907,
+      "delta_hit_at_10": 0.0,
+      "mcnemar_p_at_1": {
+        "both_positive": 40,
+        "left_only": 0,
+        "right_only": 1,
+        "neither_positive": 9,
+        "p_value": 1.0,
+        "holm_p_value": 1.0
+      },
+      "mcnemar_hit_at_10": {
+        "both_positive": 50,
+        "left_only": 0,
+        "right_only": 0,
+        "neither_positive": 0,
+        "p_value": 1.0,
+        "holm_p_value": 1.0
+      },
+      "p_at_10": {
+        "delta": 0.002,
+        "ci_95_low": -0.015999999999999997,
+        "ci_95_high": 0.019999999999999993,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 68
+      },
+      "mrr_at_10": {
+        "delta": -0.010579365079365079,
+        "ci_95_low": -0.03242857142857143,
+        "ci_95_high": 0.0018650793650793651,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 69
+      },
+      "signed_rank_p_at_10": {
+        "statistic": 43.0,
+        "p_value": 0.8587192739226003,
+        "holm_p_value": 0.8587192739226003
+      },
+      "signed_rank_mrr_at_10": {
+        "statistic": 4.0,
+        "p_value": 0.34523107177184,
+        "holm_p_value": 1.0
+      },
+      "strict_relevant_count_head_to_head": {
+        "left_wins": 7,
+        "right_wins": 6,
+        "ties": 37
+      }
+    },
+    {
+      "left": "ATTACK-BERT B",
+      "right": "ATTACK-BERT C",
+      "criterion": "inclusive",
+      "delta_p_at_1": -0.019999999999999907,
+      "delta_hit_at_10": 0.0,
+      "mcnemar_p_at_1": {
+        "both_positive": 40,
+        "left_only": 0,
+        "right_only": 1,
+        "neither_positive": 9,
+        "p_value": 1.0,
+        "holm_p_value": 1.0
+      },
+      "mcnemar_hit_at_10": {
+        "both_positive": 50,
+        "left_only": 0,
+        "right_only": 0,
+        "neither_positive": 0,
+        "p_value": 1.0,
+        "holm_p_value": 1.0
+      },
+      "p_at_10": {
+        "delta": -0.004000000000000004,
+        "ci_95_low": -0.02,
+        "ci_95_high": 0.011999999999999997,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 70
+      },
+      "mrr_at_10": {
+        "delta": -0.010198412698412698,
+        "ci_95_low": -0.031150793650793648,
+        "ci_95_high": 0.0011904761904761906,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 71
+      },
+      "signed_rank_p_at_10": {
+        "statistic": 50.5,
+        "p_value": 0.34628114321332837,
+        "holm_p_value": 0.7795900551794933
+      },
+      "signed_rank_mrr_at_10": {
+        "statistic": 3.0,
+        "p_value": 0.4652088184521418,
+        "holm_p_value": 1.0
+      },
+      "strict_relevant_count_head_to_head": {
+        "left_wins": 3,
+        "right_wins": 6,
+        "ties": 41
+      }
+    },
+    {
+      "left": "MiniLM A",
+      "right": "MiniLM B",
+      "criterion": "inclusive",
+      "delta_p_at_1": -0.020000000000000018,
+      "delta_hit_at_10": 0.0,
+      "mcnemar_p_at_1": {
+        "both_positive": 38,
+        "left_only": 0,
+        "right_only": 1,
+        "neither_positive": 11,
+        "p_value": 1.0,
+        "holm_p_value": 1.0
+      },
+      "mcnemar_hit_at_10": {
+        "both_positive": 50,
+        "left_only": 0,
+        "right_only": 0,
+        "neither_positive": 0,
+        "p_value": 1.0,
+        "holm_p_value": 1.0
+      },
+      "p_at_10": {
+        "delta": 0.026000000000000006,
+        "ci_95_low": 0.007999999999999997,
+        "ci_95_high": 0.046000000000000006,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 72
+      },
+      "mrr_at_10": {
+        "delta": -0.0051666666666666675,
+        "ci_95_low": -0.03,
+        "ci_95_high": 0.0125,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 73
+      },
+      "signed_rank_p_at_10": {
+        "statistic": 45.5,
+        "p_value": 0.012238288687305003,
+        "holm_p_value": 0.03671486606191501
+      },
+      "signed_rank_mrr_at_10": {
+        "statistic": 5.0,
+        "p_value": 1.0,
+        "holm_p_value": 1.0
+      },
+      "strict_relevant_count_head_to_head": {
+        "left_wins": 12,
+        "right_wins": 6,
+        "ties": 32
+      }
+    },
+    {
+      "left": "MiniLM A",
+      "right": "MiniLM C",
+      "criterion": "inclusive",
+      "delta_p_at_1": -0.040000000000000036,
+      "delta_hit_at_10": 0.0,
+      "mcnemar_p_at_1": {
+        "both_positive": 38,
+        "left_only": 0,
+        "right_only": 2,
+        "neither_positive": 10,
+        "p_value": 0.5,
+        "holm_p_value": 1.0
+      },
+      "mcnemar_hit_at_10": {
+        "both_positive": 50,
+        "left_only": 0,
+        "right_only": 0,
+        "neither_positive": 0,
+        "p_value": 1.0,
+        "holm_p_value": 1.0
+      },
+      "p_at_10": {
+        "delta": 0.008000000000000007,
+        "ci_95_low": -0.011999999999999995,
+        "ci_95_high": 0.028000000000000008,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 74
+      },
+      "mrr_at_10": {
+        "delta": -0.023222222222222224,
+        "ci_95_low": -0.061,
+        "ci_95_high": 0.004555555555555555,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 75
+      },
+      "signed_rank_p_at_10": {
+        "statistic": 77.5,
+        "p_value": 0.2959721311256467,
+        "holm_p_value": 0.2959721311256467
+      },
+      "signed_rank_mrr_at_10": {
+        "statistic": 3.0,
+        "p_value": 0.22491588401596185,
+        "holm_p_value": 0.6747476520478856
+      },
+      "strict_relevant_count_head_to_head": {
+        "left_wins": 14,
+        "right_wins": 8,
+        "ties": 28
+      }
+    },
+    {
+      "left": "MiniLM B",
+      "right": "MiniLM C",
+      "criterion": "inclusive",
+      "delta_p_at_1": -0.020000000000000018,
+      "delta_hit_at_10": 0.0,
+      "mcnemar_p_at_1": {
+        "both_positive": 39,
+        "left_only": 0,
+        "right_only": 1,
+        "neither_positive": 10,
+        "p_value": 1.0,
+        "holm_p_value": 1.0
+      },
+      "mcnemar_hit_at_10": {
+        "both_positive": 50,
+        "left_only": 0,
+        "right_only": 0,
+        "neither_positive": 0,
+        "p_value": 1.0,
+        "holm_p_value": 1.0
+      },
+      "p_at_10": {
+        "delta": -0.018,
+        "ci_95_low": -0.033999999999999996,
+        "ci_95_high": -0.002000000000000004,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 76
+      },
+      "mrr_at_10": {
+        "delta": -0.018055555555555557,
+        "ci_95_low": -0.05,
+        "ci_95_high": 0.0005555555555555558,
+        "bootstrap_resamples": 20000,
+        "bootstrap_seed": 77
+      },
+      "signed_rank_p_at_10": {
+        "statistic": 23.0,
+        "p_value": 0.05309267845552852,
+        "holm_p_value": 0.10618535691105704
+      },
+      "signed_rank_mrr_at_10": {
+        "statistic": 1.0,
+        "p_value": 0.28504940740261275,
+        "holm_p_value": 0.6747476520478856
+      },
+      "strict_relevant_count_head_to_head": {
+        "left_wins": 10,
+        "right_wins": 7,
+        "ties": 33
+      }
+    }
+  ],
+  "candidate_overlap": [
+    {
+      "left": "ATTACK-BERT A",
+      "right": "ATTACK-BERT B",
+      "candidate_intersection": 472,
+      "candidate_union": 528,
+      "jaccard": 0.8939393939393939,
+      "shared_relevant": 181,
+      "left_exclusive_relevant": 7,
+      "right_exclusive_relevant": 3
+    },
+    {
+      "left": "ATTACK-BERT A",
+      "right": "ATTACK-BERT C",
+      "candidate_intersection": 458,
+      "candidate_union": 542,
+      "jaccard": 0.8450184501845018,
+      "shared_relevant": 178,
+      "left_exclusive_relevant": 10,
+      "right_exclusive_relevant": 10
+    },
+    {
+      "left": "ATTACK-BERT A",
+      "right": "MiniLM A",
+      "candidate_intersection": 80,
+      "candidate_union": 920,
+      "jaccard": 0.08695652173913043,
+      "shared_relevant": 38,
+      "left_exclusive_relevant": 150,
+      "right_exclusive_relevant": 120
+    },
+    {
+      "left": "ATTACK-BERT A",
+      "right": "MiniLM B",
+      "candidate_intersection": 69,
+      "candidate_union": 931,
+      "jaccard": 0.07411385606874328,
+      "shared_relevant": 29,
+      "left_exclusive_relevant": 159,
+      "right_exclusive_relevant": 119
+    },
+    {
+      "left": "ATTACK-BERT A",
+      "right": "MiniLM C",
+      "candidate_intersection": 65,
+      "candidate_union": 935,
+      "jaccard": 0.06951871657754011,
+      "shared_relevant": 27,
+      "left_exclusive_relevant": 161,
+      "right_exclusive_relevant": 118
+    },
+    {
+      "left": "ATTACK-BERT B",
+      "right": "ATTACK-BERT C",
+      "candidate_intersection": 467,
+      "candidate_union": 533,
+      "jaccard": 0.8761726078799249,
+      "shared_relevant": 178,
+      "left_exclusive_relevant": 6,
+      "right_exclusive_relevant": 10
+    },
+    {
+      "left": "ATTACK-BERT B",
+      "right": "MiniLM A",
+      "candidate_intersection": 80,
+      "candidate_union": 920,
+      "jaccard": 0.08695652173913043,
+      "shared_relevant": 38,
+      "left_exclusive_relevant": 146,
+      "right_exclusive_relevant": 120
+    },
+    {
+      "left": "ATTACK-BERT B",
+      "right": "MiniLM B",
+      "candidate_intersection": 69,
+      "candidate_union": 931,
+      "jaccard": 0.07411385606874328,
+      "shared_relevant": 29,
+      "left_exclusive_relevant": 155,
+      "right_exclusive_relevant": 119
+    },
+    {
+      "left": "ATTACK-BERT B",
+      "right": "MiniLM C",
+      "candidate_intersection": 67,
+      "candidate_union": 933,
+      "jaccard": 0.07181136120042872,
+      "shared_relevant": 27,
+      "left_exclusive_relevant": 157,
+      "right_exclusive_relevant": 118
+    },
+    {
+      "left": "ATTACK-BERT C",
+      "right": "MiniLM A",
+      "candidate_intersection": 83,
+      "candidate_union": 917,
+      "jaccard": 0.09051254089422028,
+      "shared_relevant": 37,
+      "left_exclusive_relevant": 151,
+      "right_exclusive_relevant": 121
+    },
+    {
+      "left": "ATTACK-BERT C",
+      "right": "MiniLM B",
+      "candidate_intersection": 71,
+      "candidate_union": 929,
+      "jaccard": 0.07642626480086114,
+      "shared_relevant": 28,
+      "left_exclusive_relevant": 160,
+      "right_exclusive_relevant": 120
+    },
+    {
+      "left": "ATTACK-BERT C",
+      "right": "MiniLM C",
+      "candidate_intersection": 69,
+      "candidate_union": 931,
+      "jaccard": 0.07411385606874328,
+      "shared_relevant": 26,
+      "left_exclusive_relevant": 162,
+      "right_exclusive_relevant": 119
+    },
+    {
+      "left": "MiniLM A",
+      "right": "MiniLM B",
+      "candidate_intersection": 447,
+      "candidate_union": 553,
+      "jaccard": 0.8083182640144665,
+      "shared_relevant": 138,
+      "left_exclusive_relevant": 20,
+      "right_exclusive_relevant": 10
+    },
+    {
+      "left": "MiniLM A",
+      "right": "MiniLM C",
+      "candidate_intersection": 441,
+      "candidate_union": 559,
+      "jaccard": 0.7889087656529516,
+      "shared_relevant": 133,
+      "left_exclusive_relevant": 25,
+      "right_exclusive_relevant": 12
+    },
+    {
+      "left": "MiniLM B",
+      "right": "MiniLM C",
+      "candidate_intersection": 453,
+      "candidate_union": 547,
+      "jaccard": 0.8281535648994516,
+      "shared_relevant": 135,
+      "left_exclusive_relevant": 13,
+      "right_exclusive_relevant": 10
+    }
+  ],
+  "illustrative_technique": {
+    "attack_id": "T1485",
+    "attack_name": "Data Destruction",
+    "union_label_counts": {
+      "RELEVANT": 16,
+      "UNCERTAIN": 4
+    },
+    "configurations": {
+      "ATTACK-BERT A": [
+        {
+          "rank": 1,
+          "task_id": "T1276",
+          "task_description": "Develop data redundancy and system recovery procedures",
+          "label": "RELEVANT",
+          "score": 0.7384
+        },
+        {
+          "rank": 2,
+          "task_id": "T1277",
+          "task_description": "Execute data redundancy and system recovery procedures",
+          "label": "RELEVANT",
+          "score": 0.7312
+        },
+        {
+          "rank": 3,
+          "task_id": "T2021",
+          "task_description": "Recover deleted or overwritten data files",
+          "label": "RELEVANT",
+          "score": 0.7126
+        },
+        {
+          "rank": 4,
+          "task_id": "T1275",
+          "task_description": "Determine the effectiveness of data redundancy and system recovery procedures",
+          "label": "RELEVANT",
+          "score": 0.7095
+        },
+        {
+          "rank": 5,
+          "task_id": "T1133",
+          "task_description": "Develop technical and procedural processes for integrity of stored backup data",
+          "label": "RELEVANT",
+          "score": 0.6206
+        },
+        {
+          "rank": 6,
+          "task_id": "T1132",
+          "task_description": "Design system data backup capabilities",
+          "label": "RELEVANT",
+          "score": 0.5879
+        },
+        {
+          "rank": 7,
+          "task_id": "T1510",
+          "task_description": "Preserve digital evidence",
+          "label": "RELEVANT",
+          "score": 0.5854
+        },
+        {
+          "rank": 8,
+          "task_id": "T1144",
+          "task_description": "Implement network backup and recovery procedures",
+          "label": "RELEVANT",
+          "score": 0.5776
+        },
+        {
+          "rank": 9,
+          "task_id": "T1249",
+          "task_description": "Perform backup and recovery of databases",
+          "label": "RELEVANT",
+          "score": 0.576
+        },
+        {
+          "rank": 10,
+          "task_id": "T1134",
+          "task_description": "Develop technical and procedural processes for backup data storage",
+          "label": "RELEVANT",
+          "score": 0.5732
+        }
+      ],
+      "ATTACK-BERT B": [
+        {
+          "rank": 1,
+          "task_id": "T1276",
+          "task_description": "Develop data redundancy and system recovery procedures",
+          "label": "RELEVANT",
+          "score": 0.6708
+        },
+        {
+          "rank": 2,
+          "task_id": "T1277",
+          "task_description": "Execute data redundancy and system recovery procedures",
+          "label": "RELEVANT",
+          "score": 0.6636
+        },
+        {
+          "rank": 3,
+          "task_id": "T1275",
+          "task_description": "Determine the effectiveness of data redundancy and system recovery procedures",
+          "label": "RELEVANT",
+          "score": 0.6504
+        },
+        {
+          "rank": 4,
+          "task_id": "T2021",
+          "task_description": "Recover deleted or overwritten data files",
+          "label": "RELEVANT",
+          "score": 0.6471
+        },
+        {
+          "rank": 5,
+          "task_id": "T1133",
+          "task_description": "Develop technical and procedural processes for integrity of stored backup data",
+          "label": "RELEVANT",
+          "score": 0.5683
+        },
+        {
+          "rank": 6,
+          "task_id": "T1510",
+          "task_description": "Preserve digital evidence",
+          "label": "RELEVANT",
+          "score": 0.537
+        },
+        {
+          "rank": 7,
+          "task_id": "T1132",
+          "task_description": "Design system data backup capabilities",
+          "label": "RELEVANT",
+          "score": 0.5316
+        },
+        {
+          "rank": 8,
+          "task_id": "T1144",
+          "task_description": "Implement network backup and recovery procedures",
+          "label": "RELEVANT",
+          "score": 0.5234
+        },
+        {
+          "rank": 9,
+          "task_id": "T1249",
+          "task_description": "Perform backup and recovery of databases",
+          "label": "RELEVANT",
+          "score": 0.5231
+        },
+        {
+          "rank": 10,
+          "task_id": "T1134",
+          "task_description": "Develop technical and procedural processes for backup data storage",
+          "label": "RELEVANT",
+          "score": 0.5193
+        }
+      ],
+      "ATTACK-BERT C": [
+        {
+          "rank": 1,
+          "task_id": "T1276",
+          "task_description": "Develop data redundancy and system recovery procedures",
+          "label": "RELEVANT",
+          "score": 0.658
+        },
+        {
+          "rank": 2,
+          "task_id": "T1277",
+          "task_description": "Execute data redundancy and system recovery procedures",
+          "label": "RELEVANT",
+          "score": 0.6522
+        },
+        {
+          "rank": 3,
+          "task_id": "T1275",
+          "task_description": "Determine the effectiveness of data redundancy and system recovery procedures",
+          "label": "RELEVANT",
+          "score": 0.6304
+        },
+        {
+          "rank": 4,
+          "task_id": "T2021",
+          "task_description": "Recover deleted or overwritten data files",
+          "label": "RELEVANT",
+          "score": 0.6221
+        },
+        {
+          "rank": 5,
+          "task_id": "T1133",
+          "task_description": "Develop technical and procedural processes for integrity of stored backup data",
+          "label": "RELEVANT",
+          "score": 0.5616
+        },
+        {
+          "rank": 6,
+          "task_id": "T1132",
+          "task_description": "Design system data backup capabilities",
+          "label": "RELEVANT",
+          "score": 0.5245
+        },
+        {
+          "rank": 7,
+          "task_id": "T1144",
+          "task_description": "Implement network backup and recovery procedures",
+          "label": "RELEVANT",
+          "score": 0.5242
+        },
+        {
+          "rank": 8,
+          "task_id": "T1510",
+          "task_description": "Preserve digital evidence",
+          "label": "RELEVANT",
+          "score": 0.5226
+        },
+        {
+          "rank": 9,
+          "task_id": "T1249",
+          "task_description": "Perform backup and recovery of databases",
+          "label": "RELEVANT",
+          "score": 0.5183
+        },
+        {
+          "rank": 10,
+          "task_id": "T1134",
+          "task_description": "Develop technical and procedural processes for backup data storage",
+          "label": "RELEVANT",
+          "score": 0.5131
+        }
+      ],
+      "MiniLM A": [
+        {
+          "rank": 1,
+          "task_id": "T1486",
+          "task_description": "Process forensic images",
+          "label": "RELEVANT",
+          "score": 0.4623
+        },
+        {
+          "rank": 2,
+          "task_id": "T1383",
+          "task_description": "Utilize deployable forensics toolkit",
+          "label": "RELEVANT",
+          "score": 0.4026
+        },
+        {
+          "rank": 3,
+          "task_id": "T1301",
+          "task_description": "Report forensic artifacts indicative of a particular operating system",
+          "label": "UNCERTAIN",
+          "score": 0.3926
+        },
+        {
+          "rank": 4,
+          "task_id": "T1133",
+          "task_description": "Develop technical and procedural processes for integrity of stored backup data",
+          "label": "RELEVANT",
+          "score": 0.3805
+        },
+        {
+          "rank": 5,
+          "task_id": "T1607",
+          "task_description": "Recover information from forensic data sources",
+          "label": "RELEVANT",
+          "score": 0.365
+        },
+        {
+          "rank": 6,
+          "task_id": "T2042",
+          "task_description": "Generate cyberattack scenarios of serious physical consequence",
+          "label": "UNCERTAIN",
+          "score": 0.3593
+        },
+        {
+          "rank": 7,
+          "task_id": "T1256",
+          "task_description": "Perform forensically sound image collection",
+          "label": "RELEVANT",
+          "score": 0.3405
+        },
+        {
+          "rank": 8,
+          "task_id": "T1316",
+          "task_description": "Document cyber defense incidents from initial detection through final resolution",
+          "label": "UNCERTAIN",
+          "score": 0.3341
+        },
+        {
+          "rank": 9,
+          "task_id": "T1391",
+          "task_description": "Reconstruct malicious attacks",
+          "label": "RELEVANT",
+          "score": 0.3296
+        },
+        {
+          "rank": 10,
+          "task_id": "T2021",
+          "task_description": "Recover deleted or overwritten data files",
+          "label": "RELEVANT",
+          "score": 0.3288
+        }
+      ],
+      "MiniLM B": [
+        {
+          "rank": 1,
+          "task_id": "T1486",
+          "task_description": "Process forensic images",
+          "label": "RELEVANT",
+          "score": 0.4327
+        },
+        {
+          "rank": 2,
+          "task_id": "T1383",
+          "task_description": "Utilize deployable forensics toolkit",
+          "label": "RELEVANT",
+          "score": 0.3862
+        },
+        {
+          "rank": 3,
+          "task_id": "T1301",
+          "task_description": "Report forensic artifacts indicative of a particular operating system",
+          "label": "UNCERTAIN",
+          "score": 0.3735
+        },
+        {
+          "rank": 4,
+          "task_id": "T1133",
+          "task_description": "Develop technical and procedural processes for integrity of stored backup data",
+          "label": "RELEVANT",
+          "score": 0.3565
+        },
+        {
+          "rank": 5,
+          "task_id": "T2042",
+          "task_description": "Generate cyberattack scenarios of serious physical consequence",
+          "label": "UNCERTAIN",
+          "score": 0.3513
+        },
+        {
+          "rank": 6,
+          "task_id": "T1607",
+          "task_description": "Recover information from forensic data sources",
+          "label": "RELEVANT",
+          "score": 0.3456
+        },
+        {
+          "rank": 7,
+          "task_id": "T1316",
+          "task_description": "Document cyber defense incidents from initial detection through final resolution",
+          "label": "UNCERTAIN",
+          "score": 0.3299
+        },
+        {
+          "rank": 8,
+          "task_id": "T1391",
+          "task_description": "Reconstruct malicious attacks",
+          "label": "RELEVANT",
+          "score": 0.3243
+        },
+        {
+          "rank": 9,
+          "task_id": "T1351",
+          "task_description": "Determine impact of malicious activity on systems and information",
+          "label": "RELEVANT",
+          "score": 0.3196
+        },
+        {
+          "rank": 10,
+          "task_id": "T1256",
+          "task_description": "Perform forensically sound image collection",
+          "label": "RELEVANT",
+          "score": 0.317
+        }
+      ],
+      "MiniLM C": [
+        {
+          "rank": 1,
+          "task_id": "T1486",
+          "task_description": "Process forensic images",
+          "label": "RELEVANT",
+          "score": 0.4142
+        },
+        {
+          "rank": 2,
+          "task_id": "T1383",
+          "task_description": "Utilize deployable forensics toolkit",
+          "label": "RELEVANT",
+          "score": 0.3746
+        },
+        {
+          "rank": 3,
+          "task_id": "T1301",
+          "task_description": "Report forensic artifacts indicative of a particular operating system",
+          "label": "UNCERTAIN",
+          "score": 0.3568
+        },
+        {
+          "rank": 4,
+          "task_id": "T1133",
+          "task_description": "Develop technical and procedural processes for integrity of stored backup data",
+          "label": "RELEVANT",
+          "score": 0.3507
+        },
+        {
+          "rank": 5,
+          "task_id": "T2042",
+          "task_description": "Generate cyberattack scenarios of serious physical consequence",
+          "label": "UNCERTAIN",
+          "score": 0.3471
+        },
+        {
+          "rank": 6,
+          "task_id": "T1607",
+          "task_description": "Recover information from forensic data sources",
+          "label": "RELEVANT",
+          "score": 0.3293
+        },
+        {
+          "rank": 7,
+          "task_id": "T1391",
+          "task_description": "Reconstruct malicious attacks",
+          "label": "RELEVANT",
+          "score": 0.3188
+        },
+        {
+          "rank": 8,
+          "task_id": "T1316",
+          "task_description": "Document cyber defense incidents from initial detection through final resolution",
+          "label": "UNCERTAIN",
+          "score": 0.3174
+        },
+        {
+          "rank": 9,
+          "task_id": "T1351",
+          "task_description": "Determine impact of malicious activity on systems and information",
+          "label": "RELEVANT",
+          "score": 0.3134
+        },
+        {
+          "rank": 10,
+          "task_id": "T1229",
+          "task_description": "Maintain deployable cyber defense audit toolkits",
+          "label": "UNCERTAIN",
+          "score": 0.3093
+        }
+      ]
+    }
+  }
+}

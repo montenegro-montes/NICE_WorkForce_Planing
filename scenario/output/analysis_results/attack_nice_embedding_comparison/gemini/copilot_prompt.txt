@@ -1,0 +1,311 @@
+--------------------------------------
+Fase 1: evaluación cegada en Copilot
+--------------------------------------
+Adjunta únicamente:
+
+embedding_comparison_blinded.csv
+
+Prompt:
+--------------------------------------
+Perform an independent, blinded, AI-assisted semantic evaluation of
+the ATT&CK–NICE Task pairs in the attached file:
+
+embedding_comparison_blinded.csv
+
+Your objective is to approximate the judgment of a knowledgeable
+cybersecurity analyst assessing whether a NICE Task has a meaningful
+operational relationship with an ATT&CK technique.
+
+This is an AI-assisted assessment. Do not claim that the evaluation
+was performed by a human expert.
+
+MANDATORY RESTRICTIONS
+
+You must personally inspect and semantically evaluate every individual
+ATT&CK–NICE Task pair.
+
+Do NOT generate classifications using:
+
+- Python scripts containing if/else classification rules.
+- Keyword matching.
+- Keyword lists.
+- Regular expressions.
+- Token overlap.
+- Lexical similarity.
+- Embedding similarity.
+- Automated scoring functions.
+- Rule-based classifiers.
+- Dictionaries mapping words to labels.
+- Automated assumptions based on the ATT&CK tactic.
+- Blanket classifications applied to all tasks sharing similar terms.
+
+Scripts may ONLY be used for:
+
+1. Reading the CSV.
+2. Checking dataset integrity.
+3. Organizing rows into manageable batches.
+4. Recording labels that you have already determined through
+   individual semantic analysis.
+5. Saving the completed CSV.
+6. Counting final labels.
+
+A script must never decide whether a pair is RELEVANT, UNCERTAIN,
+or NOT_RELEVANT.
+
+If you cannot individually assess all pairs using semantic reasoning,
+say so explicitly instead of substituting an automated classifier.
+
+DATASET VALIDATION
+
+Before evaluating, confirm that:
+
+- The dataset contains 919 rows.
+- There are 50 distinct ATT&CK techniques.
+- Each pair is uniquely identified by:
+
+  attack_id + nice_task_id
+
+- No embedding-model identifiers, rankings, or similarity scores
+  are available in the blinded file.
+
+EVALUATION PROCEDURE
+
+Process the dataset in small batches of approximately five ATT&CK
+techniques at a time.
+
+For each ATT&CK technique, first understand:
+
+1. What the adversary actually does.
+2. Which systems, accounts, services, files, protocols, or assets
+   are affected.
+3. What evidence or telemetry could reveal the behavior.
+4. Which actions could directly prevent or mitigate the behavior.
+5. Which forensic, response, or recovery actions would directly
+   address its consequences.
+
+Then evaluate each NICE Task independently by examining:
+
+1. The specific action described by the task.
+2. The object or operational scope of that action.
+3. Whether that action directly prevents, detects, investigates,
+   responds to, or recovers from the specific adversary behavior.
+4. Whether the connection depends on assumptions not stated in
+   either description.
+5. Whether similar terminology refers to different concepts.
+
+CLASSIFICATION
+
+Assign exactly one label:
+
+RELEVANT
+
+Use this label only when you can identify a direct, defensible,
+operational connection between the action described by the NICE
+Task and the specific behavior described by the ATT&CK technique.
+
+UNCERTAIN
+
+Use this label when the connection is plausible but indirect,
+context-dependent, insufficiently specific, or reliant on
+unstated assumptions.
+
+NOT_RELEVANT
+
+Use this label when the NICE Task does not provide a sufficiently
+direct operational capability for the ATT&CK technique.
+
+Shared terminology alone is never sufficient.
+
+Conversely, do not reject a task merely because it lacks the same
+words used in the ATT&CK description.
+
+SEMANTIC DISTINCTIONS
+
+Carefully distinguish between concepts that may share terminology
+but have different operational meanings.
+
+Examples:
+
+- Windows services versus customer or externally provided services.
+- Active Directory Group Policy versus organizational policies.
+- Legitimate backup operations versus abuse of Windows BITS jobs.
+- Defensive cryptographic implementation versus adversarial
+  encrypted communications.
+- Adversarial exploit acquisition versus downstream vulnerability
+  remediation.
+
+These examples are conceptual warnings, not automatic rules.
+Assess the actual meaning of every pair individually.
+
+RATIONALES
+
+For every pair, write a brief, specific explanation in English.
+
+The rationale must identify:
+
+- The concrete action in the NICE Task.
+- The specific adversary behavior involved.
+- Why the relationship is direct, uncertain, or absent.
+
+Do not use generic or repetitive explanations such as:
+
+"The task is relevant to cybersecurity."
+
+"The task contains related terminology."
+
+"The task may support the technique."
+
+A reviewer should be able to understand your decision without
+guessing the missing operational connection.
+
+OUTPUT
+
+Preserve every original row and column.
+
+Keep these columns empty:
+
+expert_label
+expert_notes
+
+Add:
+
+Copilot_label
+Copilot_notes
+Copilot_confidence
+Copilot_needs_human_review
+
+Allowed values:
+
+Copilot_label:
+RELEVANT
+UNCERTAIN
+NOT_RELEVANT
+
+Copilot_confidence:
+HIGH
+MEDIUM
+LOW
+
+Copilot_needs_human_review:
+true
+false
+
+Set Copilot_needs_human_review=true when the relationship is
+borderline, indirect, context-dependent, primarily governance-
+oriented, or otherwise difficult to adjudicate reliably.
+
+After completing all batches:
+
+1. Verify that all 919 pairs have individual labels and rationales.
+2. Confirm that no original rows were removed or duplicated.
+3. Confirm that no classification script, keyword rule, or lexical
+   matching procedure was used to determine the labels.
+4. Report the number of pairs in each category.
+5. Provide the completed file:
+
+   embedding_comparison_Copilot_semantic_evaluated.csv
+
+6. Report the exact Copilot model, reasoning mode, and evaluation
+   date if available.
+
+Do not consult the Internet, other evaluators, embedding rankings,
+or previous classification results.
+
+---------------------------------------
+Fase 2: comparar ATTACK-BERT y MiniLM
+---------------------------------------
+
+Cuando Copilot haya terminado y entregado su CSV, adjunta:
+
+embedding_comparison_candidates.csv
+---------------------------------------
+Using your previously finalized blinded evaluation, now unblind
+the candidate rankings from `embedding_comparison_candidates.csv`.
+
+Do not revise, replace, or reinterpret any previously assigned
+`Copilot_label` or `Copilot_notes`.
+
+Join both datasets using:
+
+attack_id + nice_task_id
+
+Verify that:
+
+- The merged dataset contains exactly 919 unique pairs.
+- ATTACK-BERT has exactly 500 ranked candidates.
+- MiniLM has exactly 500 ranked candidates.
+- Each embedding model has exactly 50 techniques with ranks
+  1–10.
+- Candidates retrieved by both models are evaluated using the
+  same previously assigned Copilot label.
+
+Using only `RELEVANT` as a positive label, calculate separately
+for ATTACK-BERT and MiniLM:
+
+- Number of RELEVANT, UNCERTAIN, and NOT_RELEVANT candidates.
+- Precision@1, Precision@3, Precision@5, and Precision@10.
+- Hit@5 and Hit@10.
+- Mean Reciprocal Rank at 10.
+- Number of techniques without any relevant candidate in the
+  Top-10.
+- Relevant candidates exclusive to each model.
+- Relevant candidates retrieved by both models.
+- Per-technique comparison of relevant candidates.
+
+Also perform a secondary sensitivity analysis counting both
+RELEVANT and UNCERTAIN as potentially useful, clearly separated
+from the strict primary evaluation.
+
+Use a paired comparison across the same 50 techniques.
+For Precision@1, report the exact McNemar test.
+For other paired metrics, provide paired bootstrap confidence
+intervals when feasible.
+
+Explicitly state that the assessment is AI-assisted and does not
+constitute human-expert validation.
+
+Deliver the merged evaluated CSV and a concise comparison table.
+
+-----------------------------------------------
+Fase 3: comparar Copilot con mi evaluación
+
+Por último, adjunta:
+
+embedding_comparison_attack_bert_vs_minilm_evaluated.csv
+------------------------------
+
+Compare your finalized Copilot annotations with the independent
+Codex annotations contained in the attached file.
+
+Join datasets using:
+
+attack_id + nice_task_id
+
+Do not modify either evaluator's labels.
+
+Calculate:
+
+- Exact three-class agreement.
+- Cohen's kappa for the three labels.
+- Binary agreement and Cohen's kappa, treating only RELEVANT
+  as positive.
+- Jaccard similarity between the sets of pairs labeled RELEVANT.
+- Number of polar disagreements:
+  RELEVANT versus NOT_RELEVANT.
+- A three-class confusion matrix.
+- Agreement separately for ATTACK-BERT candidates, MiniLM
+  candidates, and candidates retrieved by both models.
+- Embedding-model metrics computed independently under each
+  evaluator's labels.
+- Cases where the preferred embedding model changes depending
+  on the evaluator.
+- The most consequential disagreements requiring human
+  adjudication.
+
+Prepare a CSV containing both evaluators' labels, their
+rationales, and a flag indicating whether human adjudication is
+required.
+
+Clearly state that agreement between AI systems is not a
+substitute for independent human-expert validation.
+

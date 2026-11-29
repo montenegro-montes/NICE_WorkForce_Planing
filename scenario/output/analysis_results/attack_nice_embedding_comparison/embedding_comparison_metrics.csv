@@ -1,0 +1,3 @@
+model,n_cases,p_at_1,hit_at_5,mrr_at_10,mean_relevant_at_10
+ATTACK-BERT,50,0.28,0.66,0.45940476190476187,2.26
+MiniLM,50,0.26,0.6,0.4006111111111111,1.86

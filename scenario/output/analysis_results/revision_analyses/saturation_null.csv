@@ -1,0 +1,4 @@
+variant,obs_roles_2024,obs_roles_2025,obs_top10_overlap,null_roles_mean,null_roles_p5,randset_roles_mean,randset_roles_min,null_overlap_mean,null_overlap_p95,p_null_overlap_ge_obs,null_vs_obs2024_top10_mean,obs_top5_overlap,null_top5_mean,p_null_top5_ge_obs,n_tasks_2024
+A,40,42,8,41.995,42.0,41.928,41,6.896,9.0,0.286,5.129,5,3.371,0.052,247
+B,40,42,8,41.99,42.0,41.906,40,6.884,9.0,0.283,4.503,4,3.335,0.415,245
+C,40,40,8,41.995,42.0,41.916,40,6.864,8.0,0.26,4.482,5,3.367,0.043,244

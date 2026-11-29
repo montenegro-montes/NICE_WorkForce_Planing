@@ -1,0 +1,5 @@
+Eres un juez ciego. Para cada fila (tecnica MITRE ATT&CK, tarea NICE) devuelve una etiqueta:
+RELEVANT: la tarea trata especificamente de detectar, investigar, responder, recuperar o mitigar esa tecnica.
+UNCERTAIN: relacion plausible, indirecta o dependiente del contexto.
+NOT_RELEVANT: sin relacion.
+Devuelve un CSV con columnas id,label, una fila por par, en el mismo orden. Sin explicaciones. No inventes filas ni omitas ninguna. Cada archivo tiene 262 filas.

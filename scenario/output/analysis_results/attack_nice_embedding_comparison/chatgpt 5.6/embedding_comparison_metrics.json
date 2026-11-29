@@ -1,0 +1,1585 @@
+{
+  "validation": {
+    "union_pairs": 920,
+    "techniques": 50,
+    "candidates_per_model": 500,
+    "join_key": [
+      "attack_id",
+      "nice_task_id"
+    ],
+    "evaluation_origin": "Previously fixed blinded AI-assisted labels; not human-expert adjudication"
+  },
+  "strict": {
+    "ATTACK-BERT": {
+      "model": "ATTACK-BERT",
+      "techniques": 50,
+      "candidate_rows": 500,
+      "label_counts": {
+        "UNCERTAIN": 176,
+        "RELEVANT": 143,
+        "NOT_RELEVANT": 181
+      },
+      "mean_relevant_per_technique": 2.86,
+      "techniques_without_relevant_top_10": 7,
+      "mrr_at_10": 0.649667,
+      "pooled_map_at_10": 0.366531,
+      "pooled_ndcg_at_10": 0.496611,
+      "precision_at_1": 0.52,
+      "hit_at_1": 0.52,
+      "precision_at_3": 0.413333,
+      "hit_at_3": 0.78,
+      "precision_at_5": 0.364,
+      "hit_at_5": 0.84,
+      "precision_at_10": 0.286,
+      "hit_at_10": 0.86
+    },
+    "MiniLM": {
+      "model": "MiniLM",
+      "techniques": 50,
+      "candidate_rows": 500,
+      "label_counts": {
+        "NOT_RELEVANT": 106,
+        "UNCERTAIN": 252,
+        "RELEVANT": 142
+      },
+      "mean_relevant_per_technique": 2.84,
+      "techniques_without_relevant_top_10": 4,
+      "mrr_at_10": 0.607222,
+      "pooled_map_at_10": 0.314157,
+      "pooled_ndcg_at_10": 0.471056,
+      "precision_at_1": 0.42,
+      "hit_at_1": 0.42,
+      "precision_at_3": 0.373333,
+      "hit_at_3": 0.8,
+      "precision_at_5": 0.304,
+      "hit_at_5": 0.86,
+      "precision_at_10": 0.284,
+      "hit_at_10": 0.92
+    }
+  },
+  "sensitivity_relevant_or_uncertain": {
+    "ATTACK-BERT": {
+      "model": "ATTACK-BERT",
+      "techniques": 50,
+      "candidate_rows": 500,
+      "label_counts": {
+        "UNCERTAIN": 176,
+        "RELEVANT": 143,
+        "NOT_RELEVANT": 181
+      },
+      "mean_relevant_per_technique": 6.38,
+      "techniques_without_relevant_top_10": 0,
+      "mrr_at_10": 0.83469,
+      "pooled_map_at_10": 0.531599,
+      "pooled_ndcg_at_10": 0.659735,
+      "precision_at_1": 0.74,
+      "hit_at_1": 0.74,
+      "precision_at_3": 0.68,
+      "hit_at_3": 0.9,
+      "precision_at_5": 0.66,
+      "hit_at_5": 0.92,
+      "precision_at_10": 0.638,
+      "hit_at_10": 1.0
+    },
+    "MiniLM": {
+      "model": "MiniLM",
+      "techniques": 50,
+      "candidate_rows": 500,
+      "label_counts": {
+        "NOT_RELEVANT": 106,
+        "UNCERTAIN": 252,
+        "RELEVANT": 142
+      },
+      "mean_relevant_per_technique": 7.88,
+      "techniques_without_relevant_top_10": 0,
+      "mrr_at_10": 0.873333,
+      "pooled_map_at_10": 0.688519,
+      "pooled_ndcg_at_10": 0.794507,
+      "precision_at_1": 0.78,
+      "hit_at_1": 0.78,
+      "precision_at_3": 0.82,
+      "hit_at_3": 1.0,
+      "precision_at_5": 0.816,
+      "hit_at_5": 1.0,
+      "precision_at_10": 0.788,
+      "hit_at_10": 1.0
+    }
+  },
+  "paired_comparisons": {
+    "precision_at_1": {
+      "difference_minilm_minus_attack_bert": -0.1,
+      "bootstrap_95ci": [
+        -0.28,
+        0.08
+      ],
+      "p_two_sided": 0.38684613,
+      "test": "Monte Carlo paired sign-flip; 100000 draws",
+      "n_techniques": 50,
+      "mcnemar_exact": {
+        "attack_bert_only_success": 13,
+        "minilm_only_success": 8,
+        "discordant_cases": 21,
+        "p_two_sided": 0.38331032
+      }
+    },
+    "precision_at_5": {
+      "difference_minilm_minus_attack_bert": -0.06,
+      "bootstrap_95ci": [
+        -0.152,
+        0.032
+      ],
+      "p_two_sided": 0.24395756,
+      "test": "Monte Carlo paired sign-flip; 100000 draws",
+      "n_techniques": 50
+    },
+    "precision_at_10": {
+      "difference_minilm_minus_attack_bert": -0.002,
+      "bootstrap_95ci": [
+        -0.076,
+        0.074
+      ],
+      "p_two_sided": 1.0,
+      "test": "Monte Carlo paired sign-flip; 100000 draws",
+      "n_techniques": 50
+    },
+    "hit_at_5": {
+      "difference_minilm_minus_attack_bert": 0.02,
+      "bootstrap_95ci": [
+        -0.12,
+        0.16
+      ],
+      "p_two_sided": 1.0,
+      "test": "exact paired sign-flip",
+      "n_techniques": 50,
+      "mcnemar_exact": {
+        "attack_bert_only_success": 6,
+        "minilm_only_success": 7,
+        "discordant_cases": 13,
+        "p_two_sided": 1.0
+      }
+    },
+    "hit_at_10": {
+      "difference_minilm_minus_attack_bert": 0.06,
+      "bootstrap_95ci": [
+        -0.06,
+        0.18
+      ],
+      "p_two_sided": 0.5078125,
+      "test": "exact paired sign-flip",
+      "n_techniques": 50,
+      "mcnemar_exact": {
+        "attack_bert_only_success": 3,
+        "minilm_only_success": 6,
+        "discordant_cases": 9,
+        "p_two_sided": 0.5078125
+      }
+    },
+    "reciprocal_rank": {
+      "difference_minilm_minus_attack_bert": -0.042444,
+      "bootstrap_95ci": [
+        -0.179333,
+        0.097
+      ],
+      "p_two_sided": 0.55536445,
+      "test": "Monte Carlo paired sign-flip; 100000 draws",
+      "n_techniques": 50
+    },
+    "pooled_ndcg_at_10": {
+      "difference_minilm_minus_attack_bert": -0.025556,
+      "bootstrap_95ci": [
+        -0.142041,
+        0.09574
+      ],
+      "p_two_sided": 0.67787322,
+      "test": "Monte Carlo paired sign-flip; 100000 draws",
+      "n_techniques": 50
+    }
+  },
+  "retrieval_overlap": {
+    "ATTACK-BERT only": {
+      "rows": 420,
+      "label_counts": {
+        "NOT_RELEVANT": 167,
+        "UNCERTAIN": 140,
+        "RELEVANT": 113
+      },
+      "strict_relevant_rate": 0.269048
+    },
+    "MiniLM only": {
+      "rows": 420,
+      "label_counts": {
+        "NOT_RELEVANT": 92,
+        "UNCERTAIN": 216,
+        "RELEVANT": 112
+      },
+      "strict_relevant_rate": 0.266667
+    },
+    "both": {
+      "rows": 80,
+      "label_counts": {
+        "NOT_RELEVANT": 14,
+        "RELEVANT": 30,
+        "UNCERTAIN": 36
+      },
+      "strict_relevant_rate": 0.375
+    }
+  },
+  "technique_wins_by_relevant_count": {
+    "ATTACK-BERT": 22,
+    "MiniLM": 18,
+    "tie": 10
+  },
+  "case_comparison": [
+    {
+      "case_id": "CAE-001",
+      "attack_id": "T1003.001",
+      "attack_name": "LSASS Memory",
+      "attack_bert_relevant": 2,
+      "minilm_relevant": 0,
+      "difference_minilm_minus_attack_bert": -2,
+      "attack_bert_first_relevant_rank": 2,
+      "minilm_first_relevant_rank": null
+    },
+    {
+      "case_id": "CAE-002",
+      "attack_id": "T1018",
+      "attack_name": "Remote System Discovery",
+      "attack_bert_relevant": 3,
+      "minilm_relevant": 5,
+      "difference_minilm_minus_attack_bert": 2,
+      "attack_bert_first_relevant_rank": 1,
+      "minilm_first_relevant_rank": 1
+    },
+    {
+      "case_id": "CAE-003",
+      "attack_id": "T1027",
+      "attack_name": "Obfuscated Files or Information",
+      "attack_bert_relevant": 5,
+      "minilm_relevant": 2,
+      "difference_minilm_minus_attack_bert": -3,
+      "attack_bert_first_relevant_rank": 1,
+      "minilm_first_relevant_rank": 1
+    },
+    {
+      "case_id": "CAE-004",
+      "attack_id": "T1027.013",
+      "attack_name": "Encrypted/Encoded File",
+      "attack_bert_relevant": 5,
+      "minilm_relevant": 3,
+      "difference_minilm_minus_attack_bert": -2,
+      "attack_bert_first_relevant_rank": 1,
+      "minilm_first_relevant_rank": 1
+    },
+    {
+      "case_id": "CAE-005",
+      "attack_id": "T1033",
+      "attack_name": "System Owner/User Discovery",
+      "attack_bert_relevant": 4,
+      "minilm_relevant": 1,
+      "difference_minilm_minus_attack_bert": -3,
+      "attack_bert_first_relevant_rank": 1,
+      "minilm_first_relevant_rank": 3
+    },
+    {
+      "case_id": "CAE-006",
+      "attack_id": "T1039",
+      "attack_name": "Data from Network Shared Drive",
+      "attack_bert_relevant": 3,
+      "minilm_relevant": 2,
+      "difference_minilm_minus_attack_bert": -1,
+      "attack_bert_first_relevant_rank": 2,
+      "minilm_first_relevant_rank": 1
+    },
+    {
+      "case_id": "CAE-007",
+      "attack_id": "T1041",
+      "attack_name": "Exfiltration Over C2 Channel",
+      "attack_bert_relevant": 0,
+      "minilm_relevant": 2,
+      "difference_minilm_minus_attack_bert": 2,
+      "attack_bert_first_relevant_rank": null,
+      "minilm_first_relevant_rank": 1
+    },
+    {
+      "case_id": "CAE-008",
+      "attack_id": "T1048.002",
+      "attack_name": "Exfiltration Over Asymmetric Encrypted Non-C2 Protocol",
+      "attack_bert_relevant": 1,
+      "minilm_relevant": 2,
+      "difference_minilm_minus_attack_bert": 1,
+      "attack_bert_first_relevant_rank": 2,
+      "minilm_first_relevant_rank": 1
+    },
+    {
+      "case_id": "CAE-009",
+      "attack_id": "T1059",
+      "attack_name": "Command and Scripting Interpreter",
+      "attack_bert_relevant": 2,
+      "minilm_relevant": 2,
+      "difference_minilm_minus_attack_bert": 0,
+      "attack_bert_first_relevant_rank": 3,
+      "minilm_first_relevant_rank": 5
+    },
+    {
+      "case_id": "CAE-010",
+      "attack_id": "T1059.005",
+      "attack_name": "Visual Basic",
+      "attack_bert_relevant": 2,
+      "minilm_relevant": 2,
+      "difference_minilm_minus_attack_bert": 0,
+      "attack_bert_first_relevant_rank": 1,
+      "minilm_first_relevant_rank": 1
+    },
+    {
+      "case_id": "CAE-011",
+      "attack_id": "T1069",
+      "attack_name": "Permission Groups Discovery",
+      "attack_bert_relevant": 2,
+      "minilm_relevant": 2,
+      "difference_minilm_minus_attack_bert": 0,
+      "attack_bert_first_relevant_rank": 1,
+      "minilm_first_relevant_rank": 3
+    },
+    {
+      "case_id": "CAE-012",
+      "attack_id": "T1070.001",
+      "attack_name": "Clear Windows Event Logs",
+      "attack_bert_relevant": 3,
+      "minilm_relevant": 2,
+      "difference_minilm_minus_attack_bert": -1,
+      "attack_bert_first_relevant_rank": 3,
+      "minilm_first_relevant_rank": 2
+    },
+    {
+      "case_id": "CAE-013",
+      "attack_id": "T1070.004",
+      "attack_name": "File Deletion",
+      "attack_bert_relevant": 2,
+      "minilm_relevant": 4,
+      "difference_minilm_minus_attack_bert": 2,
+      "attack_bert_first_relevant_rank": 2,
+      "minilm_first_relevant_rank": 1
+    },
+    {
+      "case_id": "CAE-014",
+      "attack_id": "T1071",
+      "attack_name": "Application Layer Protocol",
+      "attack_bert_relevant": 4,
+      "minilm_relevant": 2,
+      "difference_minilm_minus_attack_bert": -2,
+      "attack_bert_first_relevant_rank": 2,
+      "minilm_first_relevant_rank": 2
+    },
+    {
+      "case_id": "CAE-015",
+      "attack_id": "T1071.001",
+      "attack_name": "Web Protocols",
+      "attack_bert_relevant": 6,
+      "minilm_relevant": 3,
+      "difference_minilm_minus_attack_bert": -3,
+      "attack_bert_first_relevant_rank": 1,
+      "minilm_first_relevant_rank": 1
+    },
+    {
+      "case_id": "CAE-016",
+      "attack_id": "T1071.002",
+      "attack_name": "File Transfer Protocols",
+      "attack_bert_relevant": 5,
+      "minilm_relevant": 2,
+      "difference_minilm_minus_attack_bert": -3,
+      "attack_bert_first_relevant_rank": 1,
+      "minilm_first_relevant_rank": 1
+    },
+    {
+      "case_id": "CAE-017",
+      "attack_id": "T1078",
+      "attack_name": "Valid Accounts",
+      "attack_bert_relevant": 3,
+      "minilm_relevant": 1,
+      "difference_minilm_minus_attack_bert": -2,
+      "attack_bert_first_relevant_rank": 1,
+      "minilm_first_relevant_rank": 6
+    },
+    {
+      "case_id": "CAE-018",
+      "attack_id": "T1078.003",
+      "attack_name": "Local Accounts",
+      "attack_bert_relevant": 4,
+      "minilm_relevant": 0,
+      "difference_minilm_minus_attack_bert": -4,
+      "attack_bert_first_relevant_rank": 1,
+      "minilm_first_relevant_rank": null
+    },
+    {
+      "case_id": "CAE-019",
+      "attack_id": "T1082",
+      "attack_name": "System Information Discovery",
+      "attack_bert_relevant": 1,
+      "minilm_relevant": 3,
+      "difference_minilm_minus_attack_bert": 2,
+      "attack_bert_first_relevant_rank": 1,
+      "minilm_first_relevant_rank": 1
+    },
+    {
+      "case_id": "CAE-020",
+      "attack_id": "T1087",
+      "attack_name": "Account Discovery",
+      "attack_bert_relevant": 2,
+      "minilm_relevant": 1,
+      "difference_minilm_minus_attack_bert": -1,
+      "attack_bert_first_relevant_rank": 1,
+      "minilm_first_relevant_rank": 3
+    },
+    {
+      "case_id": "CAE-021",
+      "attack_id": "T1105",
+      "attack_name": "Ingress Tool Transfer",
+      "attack_bert_relevant": 0,
+      "minilm_relevant": 2,
+      "difference_minilm_minus_attack_bert": 2,
+      "attack_bert_first_relevant_rank": null,
+      "minilm_first_relevant_rank": 1
+    },
+    {
+      "case_id": "CAE-022",
+      "attack_id": "T1485",
+      "attack_name": "Data Destruction",
+      "attack_bert_relevant": 9,
+      "minilm_relevant": 6,
+      "difference_minilm_minus_attack_bert": -3,
+      "attack_bert_first_relevant_rank": 1,
+      "minilm_first_relevant_rank": 1
+    },
+    {
+      "case_id": "CAE-023",
+      "attack_id": "T1120",
+      "attack_name": "Peripheral Device Discovery",
+      "attack_bert_relevant": 2,
+      "minilm_relevant": 2,
+      "difference_minilm_minus_attack_bert": 0,
+      "attack_bert_first_relevant_rank": 1,
+      "minilm_first_relevant_rank": 2
+    },
+    {
+      "case_id": "CAE-024",
+      "attack_id": "T1124",
+      "attack_name": "System Time Discovery",
+      "attack_bert_relevant": 1,
+      "minilm_relevant": 1,
+      "difference_minilm_minus_attack_bert": 0,
+      "attack_bert_first_relevant_rank": 3,
+      "minilm_first_relevant_rank": 9
+    },
+    {
+      "case_id": "CAE-025",
+      "attack_id": "T1136",
+      "attack_name": "Create Account",
+      "attack_bert_relevant": 1,
+      "minilm_relevant": 1,
+      "difference_minilm_minus_attack_bert": 0,
+      "attack_bert_first_relevant_rank": 1,
+      "minilm_first_relevant_rank": 10
+    },
+    {
+      "case_id": "CAE-026",
+      "attack_id": "T1140",
+      "attack_name": "Deobfuscate/Decode Files or Information",
+      "attack_bert_relevant": 5,
+      "minilm_relevant": 3,
+      "difference_minilm_minus_attack_bert": -2,
+      "attack_bert_first_relevant_rank": 1,
+      "minilm_first_relevant_rank": 3
+    },
+    {
+      "case_id": "CAE-027",
+      "attack_id": "T1189",
+      "attack_name": "Drive-by Compromise",
+      "attack_bert_relevant": 0,
+      "minilm_relevant": 7,
+      "difference_minilm_minus_attack_bert": 7,
+      "attack_bert_first_relevant_rank": null,
+      "minilm_first_relevant_rank": 1
+    },
+    {
+      "case_id": "CAE-028",
+      "attack_id": "T1190",
+      "attack_name": "Exploit Public-Facing Application",
+      "attack_bert_relevant": 4,
+      "minilm_relevant": 5,
+      "difference_minilm_minus_attack_bert": 1,
+      "attack_bert_first_relevant_rank": 1,
+      "minilm_first_relevant_rank": 1
+    },
+    {
+      "case_id": "CAE-029",
+      "attack_id": "T1197",
+      "attack_name": "BITS Jobs",
+      "attack_bert_relevant": 0,
+      "minilm_relevant": 5,
+      "difference_minilm_minus_attack_bert": 5,
+      "attack_bert_first_relevant_rank": null,
+      "minilm_first_relevant_rank": 3
+    },
+    {
+      "case_id": "CAE-030",
+      "attack_id": "T1199",
+      "attack_name": "Trusted Relationship",
+      "attack_bert_relevant": 1,
+      "minilm_relevant": 1,
+      "difference_minilm_minus_attack_bert": 0,
+      "attack_bert_first_relevant_rank": 6,
+      "minilm_first_relevant_rank": 3
+    },
+    {
+      "case_id": "CAE-031",
+      "attack_id": "T1210",
+      "attack_name": "Exploitation of Remote Services",
+      "attack_bert_relevant": 7,
+      "minilm_relevant": 5,
+      "difference_minilm_minus_attack_bert": -2,
+      "attack_bert_first_relevant_rank": 1,
+      "minilm_first_relevant_rank": 2
+    },
+    {
+      "case_id": "CAE-032",
+      "attack_id": "T1217",
+      "attack_name": "Browser Information Discovery",
+      "attack_bert_relevant": 3,
+      "minilm_relevant": 1,
+      "difference_minilm_minus_attack_bert": -2,
+      "attack_bert_first_relevant_rank": 4,
+      "minilm_first_relevant_rank": 2
+    },
+    {
+      "case_id": "CAE-033",
+      "attack_id": "T1219",
+      "attack_name": "Remote Access Tools",
+      "attack_bert_relevant": 3,
+      "minilm_relevant": 4,
+      "difference_minilm_minus_attack_bert": 1,
+      "attack_bert_first_relevant_rank": 3,
+      "minilm_first_relevant_rank": 2
+    },
+    {
+      "case_id": "CAE-034",
+      "attack_id": "T1480.002",
+      "attack_name": "Mutual Exclusion",
+      "attack_bert_relevant": 1,
+      "minilm_relevant": 3,
+      "difference_minilm_minus_attack_bert": 2,
+      "attack_bert_first_relevant_rank": 1,
+      "minilm_first_relevant_rank": 5
+    },
+    {
+      "case_id": "CAE-035",
+      "attack_id": "T1484.001",
+      "attack_name": "Group Policy Modification",
+      "attack_bert_relevant": 3,
+      "minilm_relevant": 1,
+      "difference_minilm_minus_attack_bert": -2,
+      "attack_bert_first_relevant_rank": 1,
+      "minilm_first_relevant_rank": 1
+    },
+    {
+      "case_id": "CAE-036",
+      "attack_id": "T1490",
+      "attack_name": "Inhibit System Recovery",
+      "attack_bert_relevant": 10,
+      "minilm_relevant": 6,
+      "difference_minilm_minus_attack_bert": -4,
+      "attack_bert_first_relevant_rank": 1,
+      "minilm_first_relevant_rank": 2
+    },
+    {
+      "case_id": "CAE-037",
+      "attack_id": "T1491.001",
+      "attack_name": "Internal Defacement",
+      "attack_bert_relevant": 0,
+      "minilm_relevant": 6,
+      "difference_minilm_minus_attack_bert": 6,
+      "attack_bert_first_relevant_rank": null,
+      "minilm_first_relevant_rank": 2
+    },
+    {
+      "case_id": "CAE-038",
+      "attack_id": "T1499",
+      "attack_name": "Endpoint Denial of Service",
+      "attack_bert_relevant": 7,
+      "minilm_relevant": 6,
+      "difference_minilm_minus_attack_bert": -1,
+      "attack_bert_first_relevant_rank": 2,
+      "minilm_first_relevant_rank": 1
+    },
+    {
+      "case_id": "CAE-039",
+      "attack_id": "T1530",
+      "attack_name": "Data from Cloud Storage",
+      "attack_bert_relevant": 6,
+      "minilm_relevant": 0,
+      "difference_minilm_minus_attack_bert": -6,
+      "attack_bert_first_relevant_rank": 3,
+      "minilm_first_relevant_rank": null
+    },
+    {
+      "case_id": "CAE-040",
+      "attack_id": "T1543.003",
+      "attack_name": "Windows Service",
+      "attack_bert_relevant": 2,
+      "minilm_relevant": 6,
+      "difference_minilm_minus_attack_bert": 4,
+      "attack_bert_first_relevant_rank": 1,
+      "minilm_first_relevant_rank": 1
+    },
+    {
+      "case_id": "CAE-041",
+      "attack_id": "T1548.002",
+      "attack_name": "Bypass User Account Control",
+      "attack_bert_relevant": 4,
+      "minilm_relevant": 2,
+      "difference_minilm_minus_attack_bert": -2,
+      "attack_bert_first_relevant_rank": 1,
+      "minilm_first_relevant_rank": 1
+    },
+    {
+      "case_id": "CAE-042",
+      "attack_id": "T1554",
+      "attack_name": "Compromise Host Software Binary",
+      "attack_bert_relevant": 4,
+      "minilm_relevant": 4,
+      "difference_minilm_minus_attack_bert": 0,
+      "attack_bert_first_relevant_rank": 1,
+      "minilm_first_relevant_rank": 3
+    },
+    {
+      "case_id": "CAE-043",
+      "attack_id": "T1560.001",
+      "attack_name": "Archive via Utility",
+      "attack_bert_relevant": 2,
+      "minilm_relevant": 4,
+      "difference_minilm_minus_attack_bert": 2,
+      "attack_bert_first_relevant_rank": 1,
+      "minilm_first_relevant_rank": 2
+    },
+    {
+      "case_id": "CAE-044",
+      "attack_id": "T1567.002",
+      "attack_name": "Exfiltration to Cloud Storage",
+      "attack_bert_relevant": 1,
+      "minilm_relevant": 3,
+      "difference_minilm_minus_attack_bert": 2,
+      "attack_bert_first_relevant_rank": 5,
+      "minilm_first_relevant_rank": 2
+    },
+    {
+      "case_id": "CAE-045",
+      "attack_id": "T1569.002",
+      "attack_name": "Service Execution",
+      "attack_bert_relevant": 1,
+      "minilm_relevant": 4,
+      "difference_minilm_minus_attack_bert": 3,
+      "attack_bert_first_relevant_rank": 2,
+      "minilm_first_relevant_rank": 2
+    },
+    {
+      "case_id": "CAE-046",
+      "attack_id": "T1570",
+      "attack_name": "Lateral Tool Transfer",
+      "attack_bert_relevant": 0,
+      "minilm_relevant": 6,
+      "difference_minilm_minus_attack_bert": 6,
+      "attack_bert_first_relevant_rank": null,
+      "minilm_first_relevant_rank": 1
+    },
+    {
+      "case_id": "CAE-047",
+      "attack_id": "T1573.001",
+      "attack_name": "Symmetric Cryptography",
+      "attack_bert_relevant": 4,
+      "minilm_relevant": 3,
+      "difference_minilm_minus_attack_bert": -1,
+      "attack_bert_first_relevant_rank": 1,
+      "minilm_first_relevant_rank": 1
+    },
+    {
+      "case_id": "CAE-048",
+      "attack_id": "T1588.005",
+      "attack_name": "Exploits",
+      "attack_bert_relevant": 0,
+      "minilm_relevant": 0,
+      "difference_minilm_minus_attack_bert": 0,
+      "attack_bert_first_relevant_rank": null,
+      "minilm_first_relevant_rank": null
+    },
+    {
+      "case_id": "CAE-049",
+      "attack_id": "T1614.001",
+      "attack_name": "System Language Discovery",
+      "attack_bert_relevant": 2,
+      "minilm_relevant": 2,
+      "difference_minilm_minus_attack_bert": 0,
+      "attack_bert_first_relevant_rank": 2,
+      "minilm_first_relevant_rank": 4
+    },
+    {
+      "case_id": "CAE-050",
+      "attack_id": "T1622",
+      "attack_name": "Debugger Evasion",
+      "attack_bert_relevant": 1,
+      "minilm_relevant": 2,
+      "difference_minilm_minus_attack_bert": 1,
+      "attack_bert_first_relevant_rank": 5,
+      "minilm_first_relevant_rank": 2
+    }
+  ],
+  "illustrative_cases": {
+    "T1485": {
+      "attack_name": "Data Destruction",
+      "models": {
+        "ATTACK-BERT": [
+          {
+            "rank": 1,
+            "nice_task_id": "T1276",
+            "description": "Develop data redundancy and system recovery procedures",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 2,
+            "nice_task_id": "T1277",
+            "description": "Execute data redundancy and system recovery procedures",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 3,
+            "nice_task_id": "T2021",
+            "description": "Recover deleted or overwritten data files",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 4,
+            "nice_task_id": "T1275",
+            "description": "Determine the effectiveness of data redundancy and system recovery procedures",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 5,
+            "nice_task_id": "T1133",
+            "description": "Develop technical and procedural processes for integrity of stored backup data",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 6,
+            "nice_task_id": "T1132",
+            "description": "Design system data backup capabilities",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 7,
+            "nice_task_id": "T1510",
+            "description": "Preserve digital evidence",
+            "label": "UNCERTAIN"
+          },
+          {
+            "rank": 8,
+            "nice_task_id": "T1144",
+            "description": "Implement network backup and recovery procedures",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 9,
+            "nice_task_id": "T1249",
+            "description": "Perform backup and recovery of databases",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 10,
+            "nice_task_id": "T1134",
+            "description": "Develop technical and procedural processes for backup data storage",
+            "label": "RELEVANT"
+          }
+        ],
+        "MiniLM": [
+          {
+            "rank": 1,
+            "nice_task_id": "T1486",
+            "description": "Process forensic images",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 2,
+            "nice_task_id": "T1383",
+            "description": "Utilize deployable forensics toolkit",
+            "label": "UNCERTAIN"
+          },
+          {
+            "rank": 3,
+            "nice_task_id": "T1301",
+            "description": "Report forensic artifacts indicative of a particular operating system",
+            "label": "NOT_RELEVANT"
+          },
+          {
+            "rank": 4,
+            "nice_task_id": "T1133",
+            "description": "Develop technical and procedural processes for integrity of stored backup data",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 5,
+            "nice_task_id": "T1607",
+            "description": "Recover information from forensic data sources",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 6,
+            "nice_task_id": "T2042",
+            "description": "Generate cyberattack scenarios of serious physical consequence",
+            "label": "UNCERTAIN"
+          },
+          {
+            "rank": 7,
+            "nice_task_id": "T1256",
+            "description": "Perform forensically sound image collection",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 8,
+            "nice_task_id": "T1316",
+            "description": "Document cyber defense incidents from initial detection through final resolution",
+            "label": "UNCERTAIN"
+          },
+          {
+            "rank": 9,
+            "nice_task_id": "T1391",
+            "description": "Reconstruct malicious attacks",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 10,
+            "nice_task_id": "T2021",
+            "description": "Recover deleted or overwritten data files",
+            "label": "RELEVANT"
+          }
+        ]
+      }
+    },
+    "T1490": {
+      "attack_name": "Inhibit System Recovery",
+      "models": {
+        "ATTACK-BERT": [
+          {
+            "rank": 1,
+            "nice_task_id": "T1277",
+            "description": "Execute data redundancy and system recovery procedures",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 2,
+            "nice_task_id": "T1276",
+            "description": "Develop data redundancy and system recovery procedures",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 3,
+            "nice_task_id": "T1275",
+            "description": "Determine the effectiveness of data redundancy and system recovery procedures",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 4,
+            "nice_task_id": "T2021",
+            "description": "Recover deleted or overwritten data files",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 5,
+            "nice_task_id": "T1132",
+            "description": "Design system data backup capabilities",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 6,
+            "nice_task_id": "T1133",
+            "description": "Develop technical and procedural processes for integrity of stored backup data",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 7,
+            "nice_task_id": "T1249",
+            "description": "Perform backup and recovery of databases",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 8,
+            "nice_task_id": "T1134",
+            "description": "Develop technical and procedural processes for backup data storage",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 9,
+            "nice_task_id": "T1144",
+            "description": "Implement network backup and recovery procedures",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 10,
+            "nice_task_id": "T1143",
+            "description": "Develop network backup and recovery procedures",
+            "label": "RELEVANT"
+          }
+        ],
+        "MiniLM": [
+          {
+            "rank": 1,
+            "nice_task_id": "T1330",
+            "description": "Recommend required actions to correct software, network, and system deviations from implemented security postures",
+            "label": "UNCERTAIN"
+          },
+          {
+            "rank": 2,
+            "nice_task_id": "T1275",
+            "description": "Determine the effectiveness of data redundancy and system recovery procedures",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 3,
+            "nice_task_id": "T1229",
+            "description": "Maintain deployable cyber defense audit toolkits",
+            "label": "UNCERTAIN"
+          },
+          {
+            "rank": 4,
+            "nice_task_id": "T1277",
+            "description": "Execute data redundancy and system recovery procedures",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 5,
+            "nice_task_id": "T2068",
+            "description": "Protect C-SCRM plans and policies from unauthorized disclosure and modification",
+            "label": "NOT_RELEVANT"
+          },
+          {
+            "rank": 6,
+            "nice_task_id": "T1133",
+            "description": "Develop technical and procedural processes for integrity of stored backup data",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 7,
+            "nice_task_id": "T1557",
+            "description": "Implement security measures for systems and system components",
+            "label": "UNCERTAIN"
+          },
+          {
+            "rank": 8,
+            "nice_task_id": "T1163",
+            "description": "Develop cybersecurity countermeasures for systems and applications",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 9,
+            "nice_task_id": "T1391",
+            "description": "Reconstruct malicious attacks",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 10,
+            "nice_task_id": "T1276",
+            "description": "Develop data redundancy and system recovery procedures",
+            "label": "RELEVANT"
+          }
+        ]
+      }
+    },
+    "T1484.001": {
+      "attack_name": "Group Policy Modification",
+      "models": {
+        "ATTACK-BERT": [
+          {
+            "rank": 1,
+            "nice_task_id": "T1130",
+            "description": "Develop group policies and access control lists",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 2,
+            "nice_task_id": "T1886",
+            "description": "Maintain the organizational policy program",
+            "label": "NOT_RELEVANT"
+          },
+          {
+            "rank": 3,
+            "nice_task_id": "T2065",
+            "description": "Establish enterprise-wide C-SCRM policies",
+            "label": "NOT_RELEVANT"
+          },
+          {
+            "rank": 4,
+            "nice_task_id": "T1570",
+            "description": "Establish system and network rights processes and procedures",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 5,
+            "nice_task_id": "T2068",
+            "description": "Protect C-SCRM plans and policies from unauthorized disclosure and modification",
+            "label": "NOT_RELEVANT"
+          },
+          {
+            "rank": 6,
+            "nice_task_id": "T1024",
+            "description": "Implement organizational security policies and procedures",
+            "label": "NOT_RELEVANT"
+          },
+          {
+            "rank": 7,
+            "nice_task_id": "T1569",
+            "description": "Administer system and network user accounts",
+            "label": "UNCERTAIN"
+          },
+          {
+            "rank": 8,
+            "nice_task_id": "T1270",
+            "description": "Plan security authorization reviews for system and network installations",
+            "label": "UNCERTAIN"
+          },
+          {
+            "rank": 9,
+            "nice_task_id": "T1548",
+            "description": "Determine adequacy of access controls",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 10,
+            "nice_task_id": "T1271",
+            "description": "Conduct security authorization reviews for system and network installations",
+            "label": "UNCERTAIN"
+          }
+        ],
+        "MiniLM": [
+          {
+            "rank": 1,
+            "nice_task_id": "T1130",
+            "description": "Develop group policies and access control lists",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 2,
+            "nice_task_id": "T2068",
+            "description": "Protect C-SCRM plans and policies from unauthorized disclosure and modification",
+            "label": "NOT_RELEVANT"
+          },
+          {
+            "rank": 3,
+            "nice_task_id": "T1024",
+            "description": "Implement organizational security policies and procedures",
+            "label": "NOT_RELEVANT"
+          },
+          {
+            "rank": 4,
+            "nice_task_id": "T1246",
+            "description": "Establish Security Assessment and Authorization processes",
+            "label": "NOT_RELEVANT"
+          },
+          {
+            "rank": 5,
+            "nice_task_id": "T1857",
+            "description": "Integrate privacy considerations in organizational programs, policies, and procedures",
+            "label": "NOT_RELEVANT"
+          },
+          {
+            "rank": 6,
+            "nice_task_id": "T1076",
+            "description": "Implement system cybersecurity policies",
+            "label": "UNCERTAIN"
+          },
+          {
+            "rank": 7,
+            "nice_task_id": "T1890",
+            "description": "Determine if protected information releases comply with organizational policies and procedures",
+            "label": "NOT_RELEVANT"
+          },
+          {
+            "rank": 8,
+            "nice_task_id": "T1883",
+            "description": "Develop organizational privacy policies and procedures",
+            "label": "NOT_RELEVANT"
+          },
+          {
+            "rank": 9,
+            "nice_task_id": "T1035",
+            "description": "Determine how threat activity groups employ encryption to support their operations",
+            "label": "NOT_RELEVANT"
+          },
+          {
+            "rank": 10,
+            "nice_task_id": "T1075",
+            "description": "Implement application cybersecurity policies",
+            "label": "NOT_RELEVANT"
+          }
+        ]
+      }
+    },
+    "T1197": {
+      "attack_name": "BITS Jobs",
+      "models": {
+        "ATTACK-BERT": [
+          {
+            "rank": 1,
+            "nice_task_id": "T1550",
+            "description": "Execute disaster recovery and continuity of operations processes",
+            "label": "NOT_RELEVANT"
+          },
+          {
+            "rank": 2,
+            "nice_task_id": "T1533",
+            "description": "Test failover for system operations transfer to alternative sites",
+            "label": "NOT_RELEVANT"
+          },
+          {
+            "rank": 3,
+            "nice_task_id": "T1645",
+            "description": "Coordinate all-source collection activities",
+            "label": "NOT_RELEVANT"
+          },
+          {
+            "rank": 4,
+            "nice_task_id": "T1144",
+            "description": "Implement network backup and recovery procedures",
+            "label": "NOT_RELEVANT"
+          },
+          {
+            "rank": 5,
+            "nice_task_id": "T1134",
+            "description": "Develop technical and procedural processes for backup data storage",
+            "label": "NOT_RELEVANT"
+          },
+          {
+            "rank": 6,
+            "nice_task_id": "T1143",
+            "description": "Develop network backup and recovery procedures",
+            "label": "NOT_RELEVANT"
+          },
+          {
+            "rank": 7,
+            "nice_task_id": "T1512",
+            "description": "Perform periodic system maintenance",
+            "label": "UNCERTAIN"
+          },
+          {
+            "rank": 8,
+            "nice_task_id": "T1249",
+            "description": "Perform backup and recovery of databases",
+            "label": "NOT_RELEVANT"
+          },
+          {
+            "rank": 9,
+            "nice_task_id": "T0193",
+            "description": "Process crime scenes",
+            "label": "NOT_RELEVANT"
+          },
+          {
+            "rank": 10,
+            "nice_task_id": "T1132",
+            "description": "Design system data backup capabilities",
+            "label": "NOT_RELEVANT"
+          }
+        ],
+        "MiniLM": [
+          {
+            "rank": 1,
+            "nice_task_id": "T1018",
+            "description": "Identify in-process accounting requirements for Communications Security (COMSEC)",
+            "label": "NOT_RELEVANT"
+          },
+          {
+            "rank": 2,
+            "nice_task_id": "T2051",
+            "description": "Train cybersecurity defense technicians on OT system processes and procedures",
+            "label": "NOT_RELEVANT"
+          },
+          {
+            "rank": 3,
+            "nice_task_id": "T1486",
+            "description": "Process forensic images",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 4,
+            "nice_task_id": "T1284",
+            "description": "Develop standard operating procedures for secure network system operations",
+            "label": "UNCERTAIN"
+          },
+          {
+            "rank": 5,
+            "nice_task_id": "T1204",
+            "description": "Determine cybersecurity measures for steady state operation and management of software",
+            "label": "UNCERTAIN"
+          },
+          {
+            "rank": 6,
+            "nice_task_id": "T1085",
+            "description": "Identify potential threats to network resources",
+            "label": "UNCERTAIN"
+          },
+          {
+            "rank": 7,
+            "nice_task_id": "T1192",
+            "description": "Conduct analysis of computer network attacks",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 8,
+            "nice_task_id": "T1395",
+            "description": "Implement independent cybersecurity audit processes for application software, networks, and systems",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 9,
+            "nice_task_id": "T1487",
+            "description": "Perform file and registry monitoring on running systems",
+            "label": "RELEVANT"
+          },
+          {
+            "rank": 10,
+            "nice_task_id": "T1163",
+            "description": "Develop cybersecurity countermeasures for systems and applications",
+            "label": "RELEVANT"
+          }
+        ]
+      }
+    },
+    "T1588.005": {
+      "attack_name": "Exploits",
+      "models": {
+        "ATTACK-BERT": [
+          {
+            "rank": 1,
+            "nice_task_id": "T1338",
+            "description": "Develop cybersecurity capability strategies for custom hardware and software development",
+            "label": "NOT_RELEVANT"
+          },
+          {
+            "rank": 2,
+            "nice_task_id": "T1494",
+            "description": "Recommend vulnerability exploitation functional and security-related features",
+            "label": "UNCERTAIN"
+          },
+          {
+            "rank": 3,
+            "nice_task_id": "T0124",
+            "description": "Incorporate cybersecurity vulnerability solutions into system designs (e.g., Cybersecurity Vulnerability Alerts)",
+            "label": "UNCERTAIN"
+          },
+          {
+            "rank": 4,
+            "nice_task_id": "T1302",
+            "description": "Address security implications in the software acceptance phase",
+            "label": "NOT_RELEVANT"
+          },
+          {
+            "rank": 5,
+            "nice_task_id": "T1615",
+            "description": "Advise stakeholders on vulnerability compliance",
+            "label": "NOT_RELEVANT"
+          },
+          {
+            "rank": 6,
+            "nice_task_id": "T1624",
+            "description": "Conduct vulnerability analysis of software patches and updates",
+            "label": "UNCERTAIN"
+          },
+          {
+            "rank": 7,
+            "nice_task_id": "T1119",
+            "description": "Recommend vulnerability remediation strategies",
+            "label": "UNCERTAIN"
+          },
+          {
+            "rank": 8,
+            "nice_task_id": "T1690",
+            "description": "Identify exploitable technical or operational vulnerabilities",
+            "label": "UNCERTAIN"
+          },
+          {
+            "rank": 9,
+            "nice_task_id": "T1310",
+            "description": "Implement protective or corrective measures when a cybersecurity incident or vulnerability is discovered",
+            "label": "UNCERTAIN"
+          },
+          {
+            "rank": 10,
+            "nice_task_id": "T1495",
+            "description": "Recommend vulnerability mitigation functional- and security-related features",
+            "label": "UNCERTAIN"
+          }
+        ],
+        "MiniLM": [
+          {
+            "rank": 1,
+            "nice_task_id": "T1690",
+            "description": "Identify exploitable technical or operational vulnerabilities",
+            "label": "UNCERTAIN"
+          },
+          {
+            "rank": 2,
+            "nice_task_id": "T1305",
+            "description": "Determine if authorization and assurance documents identify an acceptable level of risk for software applications, systems, and networks",
+            "label": "NOT_RELEVANT"
+          },
+          {
+            "rank": 3,
+            "nice_task_id": "T1351",
+            "description": "Determine impact of malicious activity on systems and information",
+            "label": "UNCERTAIN"
+          },
+          {
+            "rank": 4,
+            "nice_task_id": "T1182",
+            "description": "Determine if security engineering is used when acquiring or developing protection and detection capabilities",
+            "label": "UNCERTAIN"
+          },
+          {
+            "rank": 5,
+            "nice_task_id": "T1394",
+            "description": "Develop independent cybersecurity audit processes for application software, networks, and systems",
+            "label": "UNCERTAIN"
+          },
+          {
+            "rank": 6,
+            "nice_task_id": "T1013",
+            "description": "Conduct technical exploitation of a target",
+            "label": "NOT_RELEVANT"
+          },
+          {
+            "rank": 7,
+            "nice_task_id": "T1494",
+            "description": "Recommend vulnerability exploitation functional and security-related features",
+            "label": "UNCERTAIN"
+          },
+          {
+            "rank": 8,
+            "nice_task_id": "T1495",
+            "description": "Recommend vulnerability mitigation functional- and security-related features",
+            "label": "UNCERTAIN"
+          },
+          {
+            "rank": 9,
+            "nice_task_id": "T2007",
+            "description": "Analyze potential targets for exploitation",
+            "label": "UNCERTAIN"
+          },
+          {
+            "rank": 10,
+            "nice_task_id": "T1603",
+            "description": "Recommend threat and vulnerability risk mitigation strategies",
+            "label": "UNCERTAIN"
+          }
+        ]
+      }
+    }
+  },
+  "top_rank_not_relevant": {
+    "ATTACK-BERT": [
+      {
+        "attack_id": "T1070.001",
+        "attack_name": "Clear Windows Event Logs",
+        "nice_task_id": "T1389",
+        "description": "Remove malware",
+        "label": "NOT_RELEVANT",
+        "rationale": "The task to remove malware does not establish an operational capability for detecting Windows event-log clearing, preserving event records, or recovering deleted forensic evidence; any association is generic, indirect, or merely lexical."
+      },
+      {
+        "attack_id": "T1070.004",
+        "attack_name": "File Deletion",
+        "nice_task_id": "T1389",
+        "description": "Remove malware",
+        "label": "NOT_RELEVANT",
+        "rationale": "Removing malware is a remediation action, but it does not directly recover or detect files an adversary deleted to erase intrusion evidence."
+      },
+      {
+        "attack_id": "T1105",
+        "attack_name": "Ingress Tool Transfer",
+        "nice_task_id": "T0412",
+        "description": "Conduct import/export reviews for acquiring systems and software",
+        "label": "NOT_RELEVANT",
+        "rationale": "Acquisition import/export reviews concern procurement of systems or software, not an adversary downloading tools into a compromised network."
+      },
+      {
+        "attack_id": "T1189",
+        "attack_name": "Drive-by Compromise",
+        "nice_task_id": "T1876",
+        "description": "Respond to press and other public data security inquiries",
+        "label": "NOT_RELEVANT",
+        "rationale": "The task to respond to press and other public data security inquiries does not establish an operational capability for identifying browser attack surfaces, preventing website-delivered exploits, or investigating drive-by compromise; any association is generic, indirect, or merely lexical."
+      },
+      {
+        "attack_id": "T1197",
+        "attack_name": "BITS Jobs",
+        "nice_task_id": "T1550",
+        "description": "Execute disaster recovery and continuity of operations processes",
+        "label": "NOT_RELEVANT",
+        "rationale": "Backup, disaster-recovery, or failover operations do not detect malicious Windows Background Intelligent Transfer Service jobs; shared file-transfer terminology is insufficient."
+      },
+      {
+        "attack_id": "T1219",
+        "attack_name": "Remote Access Tools",
+        "nice_task_id": "T1012",
+        "description": "Expand network access",
+        "label": "NOT_RELEVANT",
+        "rationale": "The task to expand network access does not establish an operational capability for restricting, detecting, or remediating unauthorized remote-access tools and interactive remote-control sessions; any association is generic, indirect, or merely lexical."
+      },
+      {
+        "attack_id": "T1491.001",
+        "attack_name": "Internal Defacement",
+        "nice_task_id": "T1088",
+        "description": "Communicate the value of cybersecurity to organizational stakeholders",
+        "label": "NOT_RELEVANT",
+        "rationale": "The task to communicate the value of cybersecurity to organizational stakeholders does not establish an operational capability for detecting, investigating, correcting, or recovering from unauthorized defacement of internal websites, login messages, or workstation displays; any association is generic, indirect, or merely lexical."
+      },
+      {
+        "attack_id": "T1567.002",
+        "attack_name": "Exfiltration to Cloud Storage",
+        "nice_task_id": "T1134",
+        "description": "Develop technical and procedural processes for backup data storage",
+        "label": "NOT_RELEVANT",
+        "rationale": "Legitimate backup or recovery of stored data does not identify, block, or investigate adversarial exfiltration to an external cloud-storage service."
+      },
+      {
+        "attack_id": "T1569.002",
+        "attack_name": "Service Execution",
+        "nice_task_id": "T1403",
+        "description": "Allocate cybersecurity services",
+        "label": "NOT_RELEVANT",
+        "rationale": "Allocating cybersecurity services refers to organizational service delivery, not adversarial execution through Windows services."
+      },
+      {
+        "attack_id": "T1570",
+        "attack_name": "Lateral Tool Transfer",
+        "nice_task_id": "T1532",
+        "description": "Develop procedures for system operations transfer to alternate sites",
+        "label": "NOT_RELEVANT",
+        "rationale": "The task to develop procedures for system operations transfer to alternate sites does not establish an operational capability for detecting, restricting, or investigating unauthorized movement of adversary tools between internal systems; any association is generic, indirect, or merely lexical."
+      },
+      {
+        "attack_id": "T1588.005",
+        "attack_name": "Exploits",
+        "nice_task_id": "T1338",
+        "description": "Develop cybersecurity capability strategies for custom hardware and software development",
+        "label": "NOT_RELEVANT",
+        "rationale": "The task to develop cybersecurity capability strategies for custom hardware and software development does not establish an operational capability for identifying or disrupting adversarial acquisition, purchase, theft, or download of exploit resources before operational use; any association is generic, indirect, or merely lexical."
+      },
+      {
+        "attack_id": "T1614.001",
+        "attack_name": "System Language Discovery",
+        "nice_task_id": "T2054",
+        "description": "Determine appropriate jurisdiction for legal action",
+        "label": "NOT_RELEVANT",
+        "rationale": "Determining legal jurisdiction does not detect a host's language or keyboard settings being queried by malware."
+      },
+      {
+        "attack_id": "T1622",
+        "attack_name": "Debugger Evasion",
+        "nice_task_id": "T1261",
+        "description": "Mitigate programming vulnerabilities",
+        "label": "NOT_RELEVANT",
+        "rationale": "The task to mitigate programming vulnerabilities does not establish an operational capability for identifying, documenting, or containing malware that changes execution to detect or evade debugging environments; any association is generic, indirect, or merely lexical."
+      }
+    ],
+    "MiniLM": [
+      {
+        "attack_id": "T1003.001",
+        "attack_name": "LSASS Memory",
+        "nice_task_id": "T1018",
+        "description": "Identify in-process accounting requirements for Communications Security (COMSEC)",
+        "label": "NOT_RELEVANT",
+        "rationale": "The task to identify in-process accounting requirements for Communications Security (COMSEC) does not establish an operational capability for detecting, investigating, or restricting access to LSASS process memory and credential-dump artifacts; any association is generic, indirect, or merely lexical."
+      },
+      {
+        "attack_id": "T1069",
+        "attack_name": "Permission Groups Discovery",
+        "nice_task_id": "T1035",
+        "description": "Determine how threat activity groups employ encryption to support their operations",
+        "label": "NOT_RELEVANT",
+        "rationale": "The task to determine how threat activity groups employ encryption to support their operations does not establish an operational capability for detecting enumeration of permission groups or restricting disclosure and use of privileged group memberships; any association is generic, indirect, or merely lexical."
+      },
+      {
+        "attack_id": "T1078",
+        "attack_name": "Valid Accounts",
+        "nice_task_id": "T1305",
+        "description": "Determine if authorization and assurance documents identify an acceptable level of risk for software applications, systems, and networks",
+        "label": "NOT_RELEVANT",
+        "rationale": "The task to determine if authorization and assurance documents identify an acceptable level of risk for software applications, systems, and networks does not establish an operational capability for preventing, identifying, or investigating adversarial misuse of legitimate account credentials and access rights; any association is generic, indirect, or merely lexical."
+      },
+      {
+        "attack_id": "T1136",
+        "attack_name": "Create Account",
+        "nice_task_id": "T1305",
+        "description": "Determine if authorization and assurance documents identify an acceptable level of risk for software applications, systems, and networks",
+        "label": "NOT_RELEVANT",
+        "rationale": "The task to determine if authorization and assurance documents identify an acceptable level of risk for software applications, systems, and networks does not establish an operational capability for preventing or detecting unauthorized creation of local, domain, or cloud accounts used for persistence; any association is generic, indirect, or merely lexical."
+      },
+      {
+        "attack_id": "T1197",
+        "attack_name": "BITS Jobs",
+        "nice_task_id": "T1018",
+        "description": "Identify in-process accounting requirements for Communications Security (COMSEC)",
+        "label": "NOT_RELEVANT",
+        "rationale": "The task to identify in-process accounting requirements for Communications Security (COMSEC) does not establish an operational capability for detecting or investigating abuse of Windows BITS jobs for background file transfer, execution, or persistence; any association is generic, indirect, or merely lexical."
+      },
+      {
+        "attack_id": "T1491.001",
+        "attack_name": "Internal Defacement",
+        "nice_task_id": "T2042",
+        "description": "Generate cyberattack scenarios of serious physical consequence",
+        "label": "NOT_RELEVANT",
+        "rationale": "The task to generate cyberattack scenarios of serious physical consequence does not establish an operational capability for detecting, investigating, correcting, or recovering from unauthorized defacement of internal websites, login messages, or workstation displays; any association is generic, indirect, or merely lexical."
+      },
+      {
+        "attack_id": "T1530",
+        "attack_name": "Data from Cloud Storage",
+        "nice_task_id": "T1035",
+        "description": "Determine how threat activity groups employ encryption to support their operations",
+        "label": "NOT_RELEVANT",
+        "rationale": "The task to determine how threat activity groups employ encryption to support their operations does not establish an operational capability for detecting, investigating, or reconstructing unauthorized access to data stored in cloud object stores or cloud-hosted document services; any association is generic, indirect, or merely lexical."
+      },
+      {
+        "attack_id": "T1554",
+        "attack_name": "Compromise Host Software Binary",
+        "nice_task_id": "T1305",
+        "description": "Determine if authorization and assurance documents identify an acceptable level of risk for software applications, systems, and networks",
+        "label": "NOT_RELEVANT",
+        "rationale": "The task to determine if authorization and assurance documents identify an acceptable level of risk for software applications, systems, and networks does not establish an operational capability for detecting unauthorized changes to trusted host binaries or restoring compromised executable files and software baselines; any association is generic, indirect, or merely lexical."
+      },
+      {
+        "attack_id": "T1560.001",
+        "attack_name": "Archive via Utility",
+        "nice_task_id": "T1133",
+        "description": "Develop technical and procedural processes for integrity of stored backup data",
+        "label": "NOT_RELEVANT",
+        "rationale": "The task to develop technical and procedural processes for integrity of stored backup data does not establish an operational capability for identifying, decrypting, or forensically investigating compressed or encrypted archives prepared for data exfiltration; any association is generic, indirect, or merely lexical."
+      },
+      {
+        "attack_id": "T1567.002",
+        "attack_name": "Exfiltration to Cloud Storage",
+        "nice_task_id": "T1035",
+        "description": "Determine how threat activity groups employ encryption to support their operations",
+        "label": "NOT_RELEVANT",
+        "rationale": "The task to determine how threat activity groups employ encryption to support their operations does not establish an operational capability for detecting, auditing, documenting, or investigating unauthorized transfers of sensitive data to external cloud storage; any association is generic, indirect, or merely lexical."
+      },
+      {
+        "attack_id": "T1569.002",
+        "attack_name": "Service Execution",
+        "nice_task_id": "T1340",
+        "description": "Develop cybersecurity audit processes for external services",
+        "label": "NOT_RELEVANT",
+        "rationale": "Auditing external service providers does not detect creation or execution of Windows operating-system services."
+      }
+    ]
+  },
+  "caveats": [
+    "RELEVANT is the only positive label in the primary comparison; UNCERTAIN is not silently treated as relevant.",
+    "Pooled MAP and nDCG use only the judged union of both top-10 lists; they are not global-corpus recall estimates.",
+    "Model cosine-similarity scores are not directly comparable between embedding spaces.",
+    "All labels are AI-assisted and do not substitute for independent human-expert validation."
+  ]
+}

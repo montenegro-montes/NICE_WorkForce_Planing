@@ -1,0 +1,33 @@
+{
+  "models": {
+    "minilm": "sentence-transformers/all-MiniLM-L6-v2",
+    "attack-bert": "basel/ATTACK-BERT"
+  },
+  "methods": {
+    "A": {
+      "technique_weight": 1.0,
+      "tactic_weight": 0.0,
+      "mitigation_weight": 0.0
+    },
+    "B": {
+      "technique_weight": 0.9,
+      "tactic_weight": 0.1,
+      "mitigation_weight": 0.0
+    },
+    "C": {
+      "technique_weight": 0.85,
+      "tactic_weight": 0.05,
+      "mitigation_weight": 0.1
+    }
+  },
+  "datasets": {
+    "2024": "scenario/data/enisa_attack_mapping_2024.csv",
+    "2025": "scenario/data/enisa_attack_mapping_2025.csv"
+  },
+  "mitre_json": "scenario/data/enterprise-attack.json",
+  "attack_version": null,
+  "nice_json": "scenario/data/v2-2-0_nf_components.json",
+  "top_k_tasks": 10,
+  "min_score": 0.25,
+  "score_column": "similarity_score"
+}

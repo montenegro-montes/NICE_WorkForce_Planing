@@ -1,0 +1,464 @@
+attack_id,role_id,role_title,model
+T1003.001,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1003.001,OG-WRL-002,Cybersecurity Policy and Planning,openai:llama3.1:8b
+T1003.001,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1003,IO-WRL-002,Database Administration,openai:llama3.1:8b
+T1003,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1003,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1003,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1003,OG-WRL-016,Technology Program Auditing,openai:llama3.1:8b
+T1012,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1012,IO-WRL-002,Database Administration,openai:llama3.1:8b
+T1012,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1016,DD-WRL-008,Technology Research and Development,openai:llama3.1:8b
+T1016,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1016,OG-WRL-005,Cybersecurity Instruction,openai:llama3.1:8b
+T1016,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1018,DD-WRL-009,Operational Technology (OT) Cybersecurity Engineering,openai:llama3.1:8b
+T1018,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1018,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1018,OG-WRL-017,Cybersecurity Supply Chain Risk Management,openai:llama3.1:8b
+T1021.001,DD-WRL-004,Secure Systems Development,openai:llama3.1:8b
+T1021.001,DD-WRL-007,Systems Testing and Evaluation,openai:llama3.1:8b
+T1021.001,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1021.001,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1021.002,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1021.002,OG-WRL-002,Cybersecurity Policy and Planning,openai:llama3.1:8b
+T1021.002,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1021.002,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1027,DD-WRL-004,Secure Systems Development,openai:llama3.1:8b
+T1027,OG-WRL-005,Cybersecurity Instruction,openai:llama3.1:8b
+T1027,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1027,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1027.002,DD-WRL-005,Software Security Assessment,openai:llama3.1:8b
+T1027.002,DD-WRL-007,Systems Testing and Evaluation,openai:llama3.1:8b
+T1027.002,OG-WRL-002,Cybersecurity Policy and Planning,openai:llama3.1:8b
+T1027.002,OG-WRL-004,Cybersecurity Curriculum Development,openai:llama3.1:8b
+T1027.002,OG-WRL-005,Cybersecurity Instruction,openai:llama3.1:8b
+T1027.002,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1027.002,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1027.013,DD-WRL-001,Cybersecurity Architecture,openai:llama3.1:8b
+T1027.013,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1027.013,IO-WRL-002,Database Administration,openai:llama3.1:8b
+T1033,DD-WRL-008,Technology Research and Development,openai:llama3.1:8b
+T1033,IO-WRL-002,Database Administration,openai:llama3.1:8b
+T1033,IO-WRL-007,Technical Support,openai:llama3.1:8b
+T1033,OG-WRL-005,Cybersecurity Instruction,openai:llama3.1:8b
+T1033,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1036,DD-WRL-004,Secure Systems Development,openai:llama3.1:8b
+T1036,DD-WRL-009,Operational Technology (OT) Cybersecurity Engineering,openai:llama3.1:8b
+T1036,OG-WRL-003,Cybersecurity Workforce Management,openai:llama3.1:8b
+T1036,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1036,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1036.005,DD-WRL-004,Secure Systems Development,openai:llama3.1:8b
+T1036.005,DD-WRL-009,Operational Technology (OT) Cybersecurity Engineering,openai:llama3.1:8b
+T1036.005,OG-WRL-002,Cybersecurity Policy and Planning,openai:llama3.1:8b
+T1036.005,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1036.005,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1037,DD-WRL-004,Secure Systems Development,openai:llama3.1:8b
+T1037,DD-WRL-009,Operational Technology (OT) Cybersecurity Engineering,openai:llama3.1:8b
+T1037,OG-WRL-003,Cybersecurity Workforce Management,openai:llama3.1:8b
+T1037,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1037,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1039,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1039,IO-WRL-002,Database Administration,openai:llama3.1:8b
+T1039,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1041,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1041,IO-WRL-002,Database Administration,openai:llama3.1:8b
+T1041,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1046,DD-WRL-008,Technology Research and Development,openai:llama3.1:8b
+T1046,IO-WRL-002,Database Administration,openai:llama3.1:8b
+T1046,OG-WRL-003,Cybersecurity Workforce Management,openai:llama3.1:8b
+T1046,OG-WRL-013,Systems Authorization,openai:llama3.1:8b
+T1046,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1047,DD-WRL-004,Secure Systems Development,openai:llama3.1:8b
+T1047,DD-WRL-009,Operational Technology (OT) Cybersecurity Engineering,openai:llama3.1:8b
+T1047,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1048.002,DD-WRL-005,Software Security Assessment,openai:llama3.1:8b
+T1048.002,IO-WRL-002,Database Administration,openai:llama3.1:8b
+T1048.002,OG-WRL-002,Cybersecurity Policy and Planning,openai:llama3.1:8b
+T1048.002,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1048.002,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1048.003,DD-WRL-005,Software Security Assessment,openai:llama3.1:8b
+T1048.003,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1048.003,IO-WRL-002,Database Administration,openai:llama3.1:8b
+T1048.003,OG-WRL-002,Cybersecurity Policy and Planning,openai:llama3.1:8b
+T1048.003,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1048.003,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1048.003,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1055,DD-WRL-001,Cybersecurity Architecture,openai:llama3.1:8b
+T1055,DD-WRL-005,Software Security Assessment,openai:llama3.1:8b
+T1055,OG-WRL-002,Cybersecurity Policy and Planning,openai:llama3.1:8b
+T1055,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1055,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1055,OG-WRL-013,Systems Authorization,openai:llama3.1:8b
+T1055,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1056,DD-WRL-005,Software Security Assessment,openai:llama3.1:8b
+T1056,IO-WRL-002,Database Administration,openai:llama3.1:8b
+T1056,IO-WRL-007,Technical Support,openai:llama3.1:8b
+T1057,IO-WRL-007,Technical Support,openai:llama3.1:8b
+T1057,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1057,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1059,DD-WRL-003,Secure Software Development,openai:llama3.1:8b
+T1059,DD-WRL-004,Secure Systems Development,openai:llama3.1:8b
+T1059,DD-WRL-005,Software Security Assessment,openai:llama3.1:8b
+T1059,IO-WRL-002,Database Administration,openai:llama3.1:8b
+T1059.001,DD-WRL-003,Secure Software Development,openai:llama3.1:8b
+T1059.001,DD-WRL-004,Secure Systems Development,openai:llama3.1:8b
+T1059.001,DD-WRL-005,Software Security Assessment,openai:llama3.1:8b
+T1059.001,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1059.001,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1059.003,DD-WRL-005,Software Security Assessment,openai:llama3.1:8b
+T1059.003,OG-WRL-002,Cybersecurity Policy and Planning,openai:llama3.1:8b
+T1059.005,DD-WRL-003,Secure Software Development,openai:llama3.1:8b
+T1059.005,DD-WRL-004,Secure Systems Development,openai:llama3.1:8b
+T1059.005,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1059.005,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1068,DD-WRL-003,Secure Software Development,openai:llama3.1:8b
+T1068,DD-WRL-004,Secure Systems Development,openai:llama3.1:8b
+T1068,DD-WRL-005,Software Security Assessment,openai:llama3.1:8b
+T1068,DD-WRL-007,Systems Testing and Evaluation,openai:llama3.1:8b
+T1068,OG-WRL-002,Cybersecurity Policy and Planning,openai:llama3.1:8b
+T1068,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1068,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1068,OG-WRL-013,Systems Authorization,openai:llama3.1:8b
+T1068,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1069,IO-WRL-002,Database Administration,openai:llama3.1:8b
+T1069,OG-WRL-003,Cybersecurity Workforce Management,openai:llama3.1:8b
+T1069,OG-WRL-013,Systems Authorization,openai:llama3.1:8b
+T1070.004,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1070.004,IO-WRL-002,Database Administration,openai:llama3.1:8b
+T1070.004,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1071,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1071,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1071,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1071.001,DD-WRL-005,Software Security Assessment,openai:llama3.1:8b
+T1071.001,OG-WRL-002,Cybersecurity Policy and Planning,openai:llama3.1:8b
+T1071.001,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1071.001,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1071.002,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1071.002,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1072,DD-WRL-005,Software Security Assessment,openai:llama3.1:8b
+T1072,IO-WRL-007,Technical Support,openai:llama3.1:8b
+T1072,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1072,OG-WRL-016,Technology Program Auditing,openai:llama3.1:8b
+T1078,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1078,OG-WRL-002,Cybersecurity Policy and Planning,openai:llama3.1:8b
+T1078,OG-WRL-007,Executive Cybersecurity Leadership,openai:llama3.1:8b
+T1078,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1078,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1078,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1078.002,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1078.002,IO-WRL-002,Database Administration,openai:llama3.1:8b
+T1078.002,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1078.002,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1078.003,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1078.003,IO-WRL-007,Technical Support,openai:llama3.1:8b
+T1078.003,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1078.003,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1078.003,OG-WRL-013,Systems Authorization,openai:llama3.1:8b
+T1078.003,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1080,DD-WRL-002,Enterprise Architecture,openai:llama3.1:8b
+T1080,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1080,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1082,OG-WRL-002,Cybersecurity Policy and Planning,openai:llama3.1:8b
+T1082,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1083,DD-WRL-006,Systems Requirements Planning,openai:llama3.1:8b
+T1083,OG-WRL-003,Cybersecurity Workforce Management,openai:llama3.1:8b
+T1083,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1083,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1083,OG-WRL-013,Systems Authorization,openai:llama3.1:8b
+T1083,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1087,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1087,IO-WRL-002,Database Administration,openai:llama3.1:8b
+T1087,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1087,OG-WRL-013,Systems Authorization,openai:llama3.1:8b
+T1087,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1090,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1090,OG-WRL-002,Cybersecurity Policy and Planning,openai:llama3.1:8b
+T1090,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1090,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1095,DD-WRL-009,Operational Technology (OT) Cybersecurity Engineering,openai:llama3.1:8b
+T1095,IO-WRL-007,Technical Support,openai:llama3.1:8b
+T1095,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1095,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1095,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1102,DD-WRL-001,Cybersecurity Architecture,openai:llama3.1:8b
+T1102,OG-WRL-002,Cybersecurity Policy and Planning,openai:llama3.1:8b
+T1102,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1102,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1102,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1105,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1105,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1105,OG-WRL-017,Cybersecurity Supply Chain Risk Management,openai:llama3.1:8b
+T1106,DD-WRL-004,Secure Systems Development,openai:llama3.1:8b
+T1106,DD-WRL-005,Software Security Assessment,openai:llama3.1:8b
+T1106,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1106,IO-WRL-007,Technical Support,openai:llama3.1:8b
+T1106,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1106,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1110,DD-WRL-003,Secure Software Development,openai:llama3.1:8b
+T1110,IO-WRL-002,Database Administration,openai:llama3.1:8b
+T1110,IO-WRL-007,Technical Support,openai:llama3.1:8b
+T1110,OG-WRL-002,Cybersecurity Policy and Planning,openai:llama3.1:8b
+T1110,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1110,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1110,OG-WRL-013,Systems Authorization,openai:llama3.1:8b
+T1110,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1112,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1112,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1113,DD-WRL-008,Technology Research and Development,openai:llama3.1:8b
+T1113,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1113,OG-WRL-005,Cybersecurity Instruction,openai:llama3.1:8b
+T1113,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1119,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1119,IO-WRL-002,Database Administration,openai:llama3.1:8b
+T1119,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1119,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1120,DD-WRL-007,Systems Testing and Evaluation,openai:llama3.1:8b
+T1120,IO-WRL-007,Technical Support,openai:llama3.1:8b
+T1120,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1124,DD-WRL-004,Secure Systems Development,openai:llama3.1:8b
+T1124,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1124,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1124,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1132.001,OG-WRL-005,Cybersecurity Instruction,openai:llama3.1:8b
+T1132.001,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1132.001,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1133,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1133,OG-WRL-002,Cybersecurity Policy and Planning,openai:llama3.1:8b
+T1133,OG-WRL-007,Executive Cybersecurity Leadership,openai:llama3.1:8b
+T1133,OG-WRL-017,Cybersecurity Supply Chain Risk Management,openai:llama3.1:8b
+T1134,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1135,DD-WRL-006,Systems Requirements Planning,openai:llama3.1:8b
+T1135,OG-WRL-003,Cybersecurity Workforce Management,openai:llama3.1:8b
+T1135,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1135,OG-WRL-013,Systems Authorization,openai:llama3.1:8b
+T1135,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1136,IO-WRL-007,Technical Support,openai:llama3.1:8b
+T1136,OG-WRL-002,Cybersecurity Policy and Planning,openai:llama3.1:8b
+T1136,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1136,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1140,DD-WRL-005,Software Security Assessment,openai:llama3.1:8b
+T1140,IO-WRL-007,Technical Support,openai:llama3.1:8b
+T1140,OG-WRL-001,Communications Security (COMSEC) Management,openai:llama3.1:8b
+T1140,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1140,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1140,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1189,DD-WRL-005,Software Security Assessment,openai:llama3.1:8b
+T1189,OG-WRL-002,Cybersecurity Policy and Planning,openai:llama3.1:8b
+T1189,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1189,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1190,DD-WRL-005,Software Security Assessment,openai:llama3.1:8b
+T1190,IO-WRL-002,Database Administration,openai:llama3.1:8b
+T1190,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1190,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1190,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1197,DD-WRL-007,Systems Testing and Evaluation,openai:llama3.1:8b
+T1197,OG-WRL-002,Cybersecurity Policy and Planning,openai:llama3.1:8b
+T1197,OG-WRL-007,Executive Cybersecurity Leadership,openai:llama3.1:8b
+T1197,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1199,DD-WRL-001,Cybersecurity Architecture,openai:llama3.1:8b
+T1199,OG-WRL-002,Cybersecurity Policy and Planning,openai:llama3.1:8b
+T1199,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1199,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1199,OG-WRL-017,Cybersecurity Supply Chain Risk Management,openai:llama3.1:8b
+T1210,DD-WRL-001,Cybersecurity Architecture,openai:llama3.1:8b
+T1210,DD-WRL-003,Secure Software Development,openai:llama3.1:8b
+T1210,DD-WRL-004,Secure Systems Development,openai:llama3.1:8b
+T1210,DD-WRL-005,Software Security Assessment,openai:llama3.1:8b
+T1210,IO-WRL-002,Database Administration,openai:llama3.1:8b
+T1210,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1210,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1210,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1213,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1213,IO-WRL-002,Database Administration,openai:llama3.1:8b
+T1213,IO-WRL-003,Knowledge Management,openai:llama3.1:8b
+T1213,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1213,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1217,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1217,IO-WRL-002,Database Administration,openai:llama3.1:8b
+T1217,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1217,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1218.003,DD-WRL-005,Software Security Assessment,openai:llama3.1:8b
+T1218.003,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1218.003,OG-WRL-002,Cybersecurity Policy and Planning,openai:llama3.1:8b
+T1218.003,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1218.003,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1219,DD-WRL-008,Technology Research and Development,openai:llama3.1:8b
+T1219,IO-WRL-007,Technical Support,openai:llama3.1:8b
+T1219,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1219,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1480,IO-WRL-003,Knowledge Management,openai:llama3.1:8b
+T1480,OG-WRL-013,Systems Authorization,openai:llama3.1:8b
+T1480.001,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1480.001,IO-WRL-002,Database Administration,openai:llama3.1:8b
+T1480.001,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1480.001,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1480.001,OG-WRL-017,Cybersecurity Supply Chain Risk Management,openai:llama3.1:8b
+T1480.002,DD-WRL-007,Systems Testing and Evaluation,openai:llama3.1:8b
+T1480.002,OG-WRL-004,Cybersecurity Curriculum Development,openai:llama3.1:8b
+T1480.002,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1484.001,OG-WRL-002,Cybersecurity Policy and Planning,openai:llama3.1:8b
+T1484.001,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1485,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1485,IO-WRL-002,Database Administration,openai:llama3.1:8b
+T1485,OG-WRL-005,Cybersecurity Instruction,openai:llama3.1:8b
+T1485,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1485,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1485,OG-WRL-013,Systems Authorization,openai:llama3.1:8b
+T1485,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1485,OG-WRL-015,Technology Portfolio Management,openai:llama3.1:8b
+T1486,IO-WRL-002,Database Administration,openai:llama3.1:8b
+T1486,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1489,DD-WRL-001,Cybersecurity Architecture,openai:llama3.1:8b
+T1489,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1489,IO-WRL-002,Database Administration,openai:llama3.1:8b
+T1489,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1490,DD-WRL-009,Operational Technology (OT) Cybersecurity Engineering,openai:llama3.1:8b
+T1490,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1491.001,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1491.001,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1491.001,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1497,DD-WRL-005,Software Security Assessment,openai:llama3.1:8b
+T1497,OG-WRL-003,Cybersecurity Workforce Management,openai:llama3.1:8b
+T1497,OG-WRL-013,Systems Authorization,openai:llama3.1:8b
+T1497,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1499,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1499,IO-WRL-007,Technical Support,openai:llama3.1:8b
+T1499,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1518,DD-WRL-005,Software Security Assessment,openai:llama3.1:8b
+T1518,DD-WRL-009,Operational Technology (OT) Cybersecurity Engineering,openai:llama3.1:8b
+T1518,IO-WRL-007,Technical Support,openai:llama3.1:8b
+T1518,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1529,DD-WRL-006,Systems Requirements Planning,openai:llama3.1:8b
+T1529,OG-WRL-003,Cybersecurity Workforce Management,openai:llama3.1:8b
+T1529,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1529,OG-WRL-013,Systems Authorization,openai:llama3.1:8b
+T1529,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1530,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1530,IO-WRL-002,Database Administration,openai:llama3.1:8b
+T1530,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1537,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1537,IO-WRL-002,Database Administration,openai:llama3.1:8b
+T1537,OG-WRL-005,Cybersecurity Instruction,openai:llama3.1:8b
+T1537,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1537,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1539,DD-WRL-004,Secure Systems Development,openai:llama3.1:8b
+T1539,DD-WRL-005,Software Security Assessment,openai:llama3.1:8b
+T1539,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1539,OG-WRL-005,Cybersecurity Instruction,openai:llama3.1:8b
+T1539,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1539,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1543.003,DD-WRL-003,Secure Software Development,openai:llama3.1:8b
+T1543.003,DD-WRL-004,Secure Systems Development,openai:llama3.1:8b
+T1543.003,DD-WRL-005,Software Security Assessment,openai:llama3.1:8b
+T1543.003,DD-WRL-009,Operational Technology (OT) Cybersecurity Engineering,openai:llama3.1:8b
+T1543.003,IO-WRL-003,Knowledge Management,openai:llama3.1:8b
+T1543.003,IO-WRL-007,Technical Support,openai:llama3.1:8b
+T1543.003,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1543.003,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1543.003,OG-WRL-013,Systems Authorization,openai:llama3.1:8b
+T1543.003,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1547,DD-WRL-001,Cybersecurity Architecture,openai:llama3.1:8b
+T1547,DD-WRL-003,Secure Software Development,openai:llama3.1:8b
+T1547,DD-WRL-004,Secure Systems Development,openai:llama3.1:8b
+T1547,DD-WRL-005,Software Security Assessment,openai:llama3.1:8b
+T1547,DD-WRL-007,Systems Testing and Evaluation,openai:llama3.1:8b
+T1547,DD-WRL-009,Operational Technology (OT) Cybersecurity Engineering,openai:llama3.1:8b
+T1547,OG-WRL-002,Cybersecurity Policy and Planning,openai:llama3.1:8b
+T1547,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1547,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1547.004,DD-WRL-004,Secure Systems Development,openai:llama3.1:8b
+T1547.004,DD-WRL-005,Software Security Assessment,openai:llama3.1:8b
+T1547.004,OG-WRL-001,Communications Security (COMSEC) Management,openai:llama3.1:8b
+T1547.004,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1548,DD-WRL-009,Operational Technology (OT) Cybersecurity Engineering,openai:llama3.1:8b
+T1548,IO-WRL-007,Technical Support,openai:llama3.1:8b
+T1548,OG-WRL-013,Systems Authorization,openai:llama3.1:8b
+T1548,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1548.002,DD-WRL-002,Enterprise Architecture,openai:llama3.1:8b
+T1548.002,IO-WRL-002,Database Administration,openai:llama3.1:8b
+T1548.002,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1548.002,OG-WRL-013,Systems Authorization,openai:llama3.1:8b
+T1548.002,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1554,IO-WRL-007,Technical Support,openai:llama3.1:8b
+T1554,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1555,DD-WRL-006,Systems Requirements Planning,openai:llama3.1:8b
+T1555,IO-WRL-002,Database Administration,openai:llama3.1:8b
+T1555,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1555,OG-WRL-013,Systems Authorization,openai:llama3.1:8b
+T1555,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1555.003,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1555.003,OG-WRL-007,Executive Cybersecurity Leadership,openai:llama3.1:8b
+T1555.003,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1560,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1560,IO-WRL-002,Database Administration,openai:llama3.1:8b
+T1560,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1560.001,DD-WRL-003,Secure Software Development,openai:llama3.1:8b
+T1566,DD-WRL-004,Secure Systems Development,openai:llama3.1:8b
+T1566,OG-WRL-004,Cybersecurity Curriculum Development,openai:llama3.1:8b
+T1566,OG-WRL-005,Cybersecurity Instruction,openai:llama3.1:8b
+T1566,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1566,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1566.001,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1566.001,OG-WRL-004,Cybersecurity Curriculum Development,openai:llama3.1:8b
+T1566.001,OG-WRL-005,Cybersecurity Instruction,openai:llama3.1:8b
+T1566.001,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1566.002,OG-WRL-004,Cybersecurity Curriculum Development,openai:llama3.1:8b
+T1566.002,OG-WRL-005,Cybersecurity Instruction,openai:llama3.1:8b
+T1566.002,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1567,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1567,IO-WRL-002,Database Administration,openai:llama3.1:8b
+T1567,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1567,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1567,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1567.002,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1567.002,IO-WRL-002,Database Administration,openai:llama3.1:8b
+T1567.002,IO-WRL-003,Knowledge Management,openai:llama3.1:8b
+T1567.002,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1567.002,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1567.002,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1568,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1568,IO-WRL-007,Technical Support,openai:llama3.1:8b
+T1568,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1568,OG-WRL-013,Systems Authorization,openai:llama3.1:8b
+T1568,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1569.002,DD-WRL-004,Secure Systems Development,openai:llama3.1:8b
+T1569.002,OG-WRL-002,Cybersecurity Policy and Planning,openai:llama3.1:8b
+T1569.002,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1570,IO-WRL-002,Database Administration,openai:llama3.1:8b
+T1570,IO-WRL-007,Technical Support,openai:llama3.1:8b
+T1572,DD-WRL-005,Software Security Assessment,openai:llama3.1:8b
+T1572,OG-WRL-002,Cybersecurity Policy and Planning,openai:llama3.1:8b
+T1572,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1572,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1572,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1573.001,DD-WRL-005,Software Security Assessment,openai:llama3.1:8b
+T1573.001,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1573.001,OG-WRL-001,Communications Security (COMSEC) Management,openai:llama3.1:8b
+T1573.001,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1573.001,OG-WRL-012,Security Control Assessment,openai:llama3.1:8b
+T1573.001,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1588.005,DD-WRL-005,Software Security Assessment,openai:llama3.1:8b
+T1588.005,OG-WRL-004,Cybersecurity Curriculum Development,openai:llama3.1:8b
+T1588.005,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1588.005,OG-WRL-017,Cybersecurity Supply Chain Risk Management,openai:llama3.1:8b
+T1614,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1614,IO-WRL-007,Technical Support,openai:llama3.1:8b
+T1614,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1614.001,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1614.001,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1620,DD-WRL-005,Software Security Assessment,openai:llama3.1:8b
+T1620,IO-WRL-001,Data Analysis,openai:llama3.1:8b
+T1620,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1622,DD-WRL-003,Secure Software Development,openai:llama3.1:8b
+T1622,DD-WRL-004,Secure Systems Development,openai:llama3.1:8b
+T1622,DD-WRL-005,Software Security Assessment,openai:llama3.1:8b
+T1622,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1622,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1650,OG-WRL-011,Secure Project Management,openai:llama3.1:8b
+T1650,OG-WRL-013,Systems Authorization,openai:llama3.1:8b
+T1650,OG-WRL-014,Systems Security Management,openai:llama3.1:8b
+T1652,DD-WRL-006,Systems Requirements Planning,openai:llama3.1:8b
+T1652,IO-WRL-007,Technical Support,openai:llama3.1:8b

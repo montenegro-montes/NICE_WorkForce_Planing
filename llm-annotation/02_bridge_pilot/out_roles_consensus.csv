@@ -1,0 +1,41 @@
+work_role,title,tech_pairs_evaluated,relevant_claude,relevant_qwen,relevant_llama,relevant_consensus_2of3
+PD-WRL-005,Insider Threat Analysis,28,25,26,18,26
+PD-WRL-002,Digital Forensics,28,22,27,24,25
+IN-WRL-002,Digital Evidence Analysis,27,21,25,25,25
+IO-WRL-005,Systems Administration,28,15,21,20,22
+PD-WRL-001,Defensive Cybersecurity,25,17,21,17,18
+IN-WRL-001,Cybercrime Investigation,21,13,17,10,15
+DD-WRL-004,Secure Systems Development,26,10,15,13,13
+DD-WRL-008,Technology Research and Development,15,11,14,12,13
+IO-WRL-007,Technical Support,18,7,11,10,10
+OG-WRL-012,Security Control Assessment,14,9,12,9,10
+DD-WRL-003,Secure Software Development,14,4,11,9,9
+OG-WRL-014,Systems Security Management,16,6,13,7,9
+IO-WRL-006,Systems Security Analysis,15,8,10,9,9
+PD-WRL-003,Incident Response,8,8,8,7,8
+IO-WRL-004,Network Operations,16,6,11,5,7
+PD-WRL-006,Threat Analysis,8,7,7,7,7
+DD-WRL-005,Software Security Assessment,11,3,8,5,6
+PD-WRL-007,Vulnerability Analysis,6,5,6,6,6
+DD-WRL-001,Cybersecurity Architecture,11,4,7,5,5
+PD-WRL-004,Infrastructure Support,7,4,4,2,5
+DD-WRL-002,Enterprise Architecture,12,4,8,6,5
+OG-WRL-008,Privacy Compliance,15,5,7,5,4
+IO-WRL-002,Database Administration,10,3,2,4,4
+DD-WRL-009,Operational Technology (OT) Cybersecurity Engineering,10,5,4,4,4
+OG-WRL-001,Communications Security (COMSEC) Management,5,2,2,2,2
+OG-WRL-007,Executive Cybersecurity Leadership,3,3,2,1,2
+OG-WRL-004,Cybersecurity Curriculum Development,7,2,4,2,2
+DD-WRL-006,Systems Requirements Planning,3,2,1,2,2
+DD-WRL-007,Systems Testing and Evaluation,5,1,3,0,1
+OG-WRL-003,Cybersecurity Workforce Management,4,2,1,1,1
+OG-WRL-005,Cybersecurity Instruction,3,1,1,0,1
+IO-WRL-001,Data Analysis,6,0,2,3,1
+OG-WRL-002,Cybersecurity Policy and Planning,2,2,1,1,1
+OG-WRL-009,Product Support Management,5,0,1,0,0
+OG-WRL-016,Technology Program Auditing,4,0,1,0,0
+OG-WRL-010,Program Management,6,0,2,0,0
+OG-WRL-011,Secure Project Management,6,0,2,0,0
+OG-WRL-017,Cybersecurity Supply Chain Risk Management,6,0,0,1,0
+OG-WRL-015,Technology Portfolio Management,1,0,0,0,0
+IO-WRL-003,Knowledge Management,1,0,0,0,0

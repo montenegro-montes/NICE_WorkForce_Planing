@@ -1,0 +1,13 @@
+judge,kind,proposed,pairs,strict_yes,strict_yes_pct
+GPT-6.2 Astra,role,1,40,28,70.0
+GPT-6.2 Astra,role,0,40,2,5.0
+GPT-6.2 Astra,task,1,40,14,35.0
+GPT-6.2 Astra,task,0,40,2,5.0
+Claude Sonnet 5.5,role,1,40,17,42.5
+Claude Sonnet 5.5,role,0,40,0,0.0
+Claude Sonnet 5.5,task,1,40,10,25.0
+Claude Sonnet 5.5,task,0,40,3,7.5
+Gemini 4 Neon,role,1,40,3,7.5
+Gemini 4 Neon,role,0,40,0,0.0
+Gemini 4 Neon,task,1,40,3,7.5
+Gemini 4 Neon,task,0,40,0,0.0

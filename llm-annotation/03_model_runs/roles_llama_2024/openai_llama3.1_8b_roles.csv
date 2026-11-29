@@ -1,0 +1,406 @@
+attack_id,role_id,role_title,model
+T1133,IO-WRL-004,Network Operations,openai:llama3.1:8b
+T1133,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1133,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1133,PD-WRL-004,Infrastructure Support,openai:llama3.1:8b
+T1199,IO-WRL-004,Network Operations,openai:llama3.1:8b
+T1199,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1199,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1199,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1199,PD-WRL-004,Infrastructure Support,openai:llama3.1:8b
+T1199,PD-WRL-006,Threat Analysis,openai:llama3.1:8b
+T1566,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1566,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1566,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1566,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1566,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1047,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1047,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1047,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1047,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1047,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1047,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1106,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1106,IO-WRL-006,Systems Security Analysis,openai:llama3.1:8b
+T1106,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1106,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1106,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1136,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1136,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1136,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1197,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1197,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1197,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1197,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1554,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1554,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1554,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1554,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1554,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1055,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1055,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1055,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1055,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1055,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1055,PD-WRL-006,Threat Analysis,openai:llama3.1:8b
+T1134,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1134,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1027,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1027,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1027,IO-WRL-006,Systems Security Analysis,openai:llama3.1:8b
+T1027,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1027,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1027,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1027,PD-WRL-006,Threat Analysis,openai:llama3.1:8b
+T1112,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1112,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1112,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1112,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1112,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1112,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1140,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1140,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1140,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1140,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1480,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1480,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1480,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1480,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1480,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1497,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1497,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1497,IO-WRL-004,Network Operations,openai:llama3.1:8b
+T1497,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1497,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1497,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1620,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1620,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1620,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1539,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1539,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1539,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1539,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1539,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1555,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1555,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1555,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1555,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1555,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1012,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1012,IO-WRL-006,Systems Security Analysis,openai:llama3.1:8b
+T1012,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1012,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1033,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1033,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1033,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1033,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1033,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1057,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1057,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1057,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1069,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1069,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1069,PD-WRL-006,Threat Analysis,openai:llama3.1:8b
+T1087,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1087,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1124,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1124,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1124,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1124,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1124,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1124,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1217,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1217,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1217,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1217,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1518,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1518,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1518,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1518,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1518,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1518,PD-WRL-004,Infrastructure Support,openai:llama3.1:8b
+T1614,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1614,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1614,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1080,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1080,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1080,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1080,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1080,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1080,PD-WRL-006,Threat Analysis,openai:llama3.1:8b
+T1210,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1210,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1210,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1210,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1210,PD-WRL-006,Threat Analysis,openai:llama3.1:8b
+T1210,PD-WRL-007,Vulnerability Analysis,openai:llama3.1:8b
+T1039,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1039,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1039,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1039,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1039,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1113,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1113,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1113,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1113,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1113,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1213,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1213,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1213,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1213,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1530,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1530,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1530,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1530,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1530,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1530,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1530,PD-WRL-006,Threat Analysis,openai:llama3.1:8b
+T1560,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1560,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1560,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1560,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1560,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1071,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1071,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1071,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1071,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1071,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1072,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1072,IO-WRL-006,Systems Security Analysis,openai:llama3.1:8b
+T1072,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1072,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1072,PD-WRL-004,Infrastructure Support,openai:llama3.1:8b
+T1090,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1090,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1090,IO-WRL-006,Systems Security Analysis,openai:llama3.1:8b
+T1090,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1090,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1090,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1090,PD-WRL-004,Infrastructure Support,openai:llama3.1:8b
+T1095,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1095,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1095,IO-WRL-004,Network Operations,openai:llama3.1:8b
+T1095,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1095,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1095,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1095,PD-WRL-006,Threat Analysis,openai:llama3.1:8b
+T1102,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1102,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1102,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1102,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1102,PD-WRL-006,Threat Analysis,openai:llama3.1:8b
+T1568,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1568,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1568,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1568,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1568,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1041,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1041,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1041,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1041,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1041,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1485,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1485,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1485,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1485,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1485,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1485,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1489,IO-WRL-004,Network Operations,openai:llama3.1:8b
+T1489,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1489,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1499,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1499,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1499,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1499,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1589,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1589,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1589,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1589,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1589,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1590,IO-WRL-004,Network Operations,openai:llama3.1:8b
+T1590,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1590,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1591,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1591,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1591,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1592,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1592,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1593,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1593,PD-WRL-006,Threat Analysis,openai:llama3.1:8b
+T1594,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1595,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1595,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1595,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1595,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1595,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1595,PD-WRL-006,Threat Analysis,openai:llama3.1:8b
+T1596,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1596,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1596,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1596,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1597,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1597,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1597,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1597,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1597,PD-WRL-006,Threat Analysis,openai:llama3.1:8b
+T1598,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1598,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1598,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1598,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1583,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1583,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1583,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1583,PD-WRL-004,Infrastructure Support,openai:llama3.1:8b
+T1584,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1584,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1584,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1584,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1584,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1584,PD-WRL-004,Infrastructure Support,openai:llama3.1:8b
+T1585,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1585,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1585,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1585,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1585,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1586,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1586,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1586,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1586,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1586,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1588,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1588,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1588,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1588,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1588,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1588,PD-WRL-006,Threat Analysis,openai:llama3.1:8b
+T1608,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1608,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1078,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1078,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1204,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1204,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1204,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1204,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1204,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1204,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1599,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1599,IO-WRL-004,Network Operations,openai:llama3.1:8b
+T1599,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1599,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1599,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1005,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1005,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1005,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1005,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1005,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1025,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1025,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1025,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1025,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1025,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1074,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1074,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1074,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1074,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1074,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1011,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1011,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1011,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1020,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1020,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1020,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1020,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1020,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1029,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1029,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1029,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1029,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1048,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1048,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1048,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1048,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1048,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1052,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1052,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1052,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1052,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1537,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1537,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1537,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1537,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1537,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1537,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1567,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1567,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1567,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1567,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1567,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1553,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1553,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1553,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1553,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1553,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1498,IO-WRL-004,Network Operations,openai:llama3.1:8b
+T1498,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1189,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1189,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1189,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1189,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1046,IO-WRL-004,Network Operations,openai:llama3.1:8b
+T1046,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1046,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1046,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1046,PD-WRL-004,Infrastructure Support,openai:llama3.1:8b
+T1557,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1557,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1557,IO-WRL-004,Network Operations,openai:llama3.1:8b
+T1557,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1557,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1557,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1203,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1203,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1203,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1203,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1203,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1203,PD-WRL-007,Vulnerability Analysis,openai:llama3.1:8b
+T1491,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1491,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1491,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1491,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1491,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1565,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1565,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1565,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1565,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1565,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1195,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1195,IO-WRL-006,Systems Security Analysis,openai:llama3.1:8b
+T1195,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1195,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1195,PD-WRL-006,Threat Analysis,openai:llama3.1:8b
+T1200,IO-WRL-004,Network Operations,openai:llama3.1:8b
+T1200,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1200,PD-WRL-004,Infrastructure Support,openai:llama3.1:8b
+T1036,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1036,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1036,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1036,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1068,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1068,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1068,IO-WRL-006,Systems Security Analysis,openai:llama3.1:8b
+T1068,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1068,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1068,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1068,PD-WRL-006,Threat Analysis,openai:llama3.1:8b
+T1068,PD-WRL-007,Vulnerability Analysis,openai:llama3.1:8b
+T1135,IN-WRL-001,Cybercrime Investigation,openai:llama3.1:8b
+T1135,IN-WRL-002,Digital Evidence Analysis,openai:llama3.1:8b
+T1135,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1135,PD-WRL-002,Digital Forensics,openai:llama3.1:8b
+T1135,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1190,IO-WRL-004,Network Operations,openai:llama3.1:8b
+T1190,IO-WRL-005,Systems Administration,openai:llama3.1:8b
+T1190,PD-WRL-001,Defensive Cybersecurity,openai:llama3.1:8b
+T1190,PD-WRL-003,Incident Response,openai:llama3.1:8b
+T1190,PD-WRL-004,Infrastructure Support,openai:llama3.1:8b
+T1190,PD-WRL-007,Vulnerability Analysis,openai:llama3.1:8b

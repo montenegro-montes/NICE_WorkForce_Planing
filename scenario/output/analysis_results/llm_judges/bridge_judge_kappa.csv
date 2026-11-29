@@ -1,0 +1,4 @@
+judge_a,judge_b,pairs,kappa_3
+GPT-6.2 Astra,Claude Sonnet 5.5,160,0.4883941260066319
+GPT-6.2 Astra,Gemini 4 Neon,160,0.15102040816326523
+Claude Sonnet 5.5,Gemini 4 Neon,160,0.1310937105329629

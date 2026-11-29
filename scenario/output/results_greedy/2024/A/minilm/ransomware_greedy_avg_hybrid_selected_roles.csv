@@ -1,0 +1,26 @@
+selection_order,role_id,role_name,category,mapped_job,salary_model,confidence,annual_cost,new_tasks,new_techniques,marginal_coverage_gain_pct,gain_per_100k,cumulative_cost,objective_coverage_after_pct
+1,PD-WRL-005,Insider Threat Analysis,PD,Insider Threat Analyst,direct,High,102400.0,13,18,17.283638507867305,16.878553230339165,102400.0,33.14392380425673
+2,PD-WRL-001,Defensive Cybersecurity,PD,Cyber Defense Analyst / SOC Analyst,direct,High,127680.0,7,7,8.826670695408751,6.91311927898555,230080.0,41.97059449966548
+3,OG-WRL-012,Security Control Assessment,OG,GRC / Compliance Analyst,mapped,Medium,140800.0,11,2,6.952910102246456,4.938146379436403,370880.0,48.92350460191194
+4,IN-WRL-002,Digital Evidence Analysis,IN,Digital Forensics Examiner,mapped,High,151040.0,14,0,7.252266896839679,4.801553824708473,521920.0,56.175771498751615
+5,OG-WRL-008,Privacy Compliance,OG,Privacy Officer,direct,High,151040.0,13,0,6.242442387082676,4.132972978735881,672960.0,62.41821388583429
+6,OG-WRL-001,Communications Security (COMSEC) Management,OG,Communications Security Manager,direct,High,89600.0,4,1,2.8553368685753497,3.18675989796356,762560.0,65.27355075440964
+7,DD-WRL-005,Software Security Assessment,DD,Secure Software Assessor,direct,High,128000.0,7,0,3.8221746823510188,2.9860739705867334,890560.0,69.09572543676066
+8,OG-WRL-014,Systems Security Management,OG,IT Security Manager,direct,High,211200.0,8,0,4.552838208909151,2.155699909521378,1101760.0,73.64856364566981
+9,PD-WRL-006,Threat Analysis,PD,Threat Intelligence Analyst,mapped,High,171450.0,6,0,3.583927522179522,2.0903630925514856,1273210.0,77.23249116784933
+10,IO-WRL-006,Systems Security Analysis,IO,Systems Security Analyst,direct,High,130000.0,5,0,2.59245921419641,1.9941993955357,1403210.0,79.82495038204574
+11,IO-WRL-005,Systems Administration,IO,Systems Administrator (Security),direct,High,115000.0,5,0,2.282337770784949,1.9846415398129988,1518210.0,82.10728815283069
+12,OG-WRL-003,Cybersecurity Workforce Management,OG,Cybersecurity Workforce Developer / Trainer,mapped,High,115200.0,3,0,2.0054608926206186,1.7408514692887314,1633410.0,84.11274904545131
+13,DD-WRL-009,Operational Technology (OT) Cybersecurity Engineering,DD,Security Engineer (Blue Team),estimated,Medium,183540.0,5,0,2.9164520108103034,1.589000768666396,1816950.0,87.02920105626161
+14,IN-WRL-001,Cybercrime Investigation,IN,Cyber Crime Investigator,direct,High,134400.0,3,0,1.751775183091624,1.3034041540860297,1951350.0,88.78097623935324
+15,PD-WRL-003,Incident Response,PD,Incident Responder,direct,High,156940.0,4,0,1.8368872721521967,1.1704391946936388,2108290.0,90.61786351150543
+16,PD-WRL-002,Digital Forensics,PD,Digital Forensics Examiner,direct,High,151040.0,3,0,1.6126615158788127,1.0677049231189173,2259330.0,92.23052502738425
+17,PD-WRL-007,Vulnerability Analysis,PD,Vulnerability Analyst,direct,High,156940.0,3,0,1.5628613572061596,0.9958336671378614,2416270.0,93.7933863845904
+18,DD-WRL-008,Technology Research and Development,DD,AI Security Engineer,estimated,Medium,234900.0,3,0,1.574998791258281,0.6704975697140405,2651170.0,95.36838517584869
+19,IO-WRL-004,Network Operations,IO,Network Operations Specialist,direct,High,128000.0,2,0,0.7918508658044345,0.6186334889097145,2779170.0,96.16023604165312
+20,PD-WRL-004,Infrastructure Support,PD,Systems Engineer (Security),mapped,Medium,160000.0,2,0,0.8409841324961889,0.525615082810118,2939170.0,97.00122017414931
+21,DD-WRL-001,Cybersecurity Architecture,DD,Security Architect,direct,High,222750.0,2,0,1.0203780753545146,0.45808218871134215,3161920.0,98.02159824950382
+22,OG-WRL-017,Cybersecurity Supply Chain Risk Management,OG,GRC / Compliance Analyst,estimated,Medium,140800.0,1,0,0.545117505176151,0.38715731901715267,3302720.0,98.56671575467998
+23,DD-WRL-007,Systems Testing and Evaluation,DD,Software and Quality Assurance Engineer / Tester,mapped,Medium,163800.0,1,0,0.5733937251657153,0.35005721927088845,3466520.0,99.14010947984569
+24,DD-WRL-003,Secure Software Development,DD,Software Developer (Secure Coding),direct,High,163800.0,1,0,0.4655406195569327,0.28421283245233986,3630320.0,99.60565009940262
+25,OG-WRL-016,Technology Program Auditing,OG,GRC / Compliance Analyst,mapped,Medium,140800.0,1,0,0.3943499005973763,0.28007805440154565,3771120.0,100.0
