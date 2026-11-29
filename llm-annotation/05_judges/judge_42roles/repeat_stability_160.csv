@@ -1,0 +1,4 @@
+judge,raw_agreement,kappa_3_labels,kappa_strict_yes
+GPT-6.2 Astra,0.906,0.86,
+Claude Sonnet 5.5,0.794,0.68,
+Gemini 4 Neon,0.931,0.66,0.69
