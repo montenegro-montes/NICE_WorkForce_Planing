@@ -14,11 +14,12 @@ data/company_state.json
 web-annotation/exports/
 web-annotation/release/
 web-annotation/*.sqlite*
+web-annotation/.agents/
+web-annotation/skills-lock.json
 .DS_Store
 .vscode/
 .idea/
 .publication/
 latex/
-web-annotation/
 **/*_NO_ENVIAR*
 zenodo_draft/
