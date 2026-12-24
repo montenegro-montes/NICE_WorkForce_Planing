@@ -1,9 +1,9 @@
 d74f91710c1690b965ea627cccb68c6b0d47b3c51d72883b6d1e19cb43bb40ef  ../scenario/3-Cost/threat_budget_coverage.py
 d74f91710c1690b965ea627cccb68c6b0d47b3c51d72883b6d1e19cb43bb40ef  ../web-force/threat_budget_coverage.py
-5af85a5110a15324ee6fcee928ffd1b6c794cd06713578d1b5707c07a4c3e6e7  ../scenario/5- analysis_results/second_revision/revision2_analyses.ipynb
+6f0ccdb6bc75876f1666078487d36977c0b89529d5824f242a6c0f525a0c364d  ../scenario/5- analysis_results/second_revision/revision2_analyses.ipynb
 01a36295bad8d7590adc23cf37546e4f1d7f5ccb28a206a3502874b41ff0b095  ../scenario/5- analysis_results/revision_analyses.py
 ad7411f1d96f566c0b8c54f64474b67c5e2f0b580c5a7d7aa51dd9b884fc916d  ../scenario/5- analysis_results/second_revision_analyses.py
 8c1841683811ad71f562977a388f7b5e11f8aade2a1ba5577e2c4dff9b2da89a  ../scenario/5- analysis_results/run_sensitivity_tau_k.py
 339393b21cd66d1ffeb847be7db2ab4237a53795224786ac4f718caa0e1e7a7e  ../scenario/5- analysis_results/run_parameter_sensitivity.py
-f5c3fafff69f2f4006730a5beafcff4ab79397b823c0edf36cc4d23d49af16fc  ../scenario/5- analysis_results/render_paper_tables.py
+58d79e0b0e35c47daf9c238c2fdc8804f20ee0c94aec2e1acf957726552e703e  ../scenario/5- analysis_results/render_paper_tables.py
 068211acd23fd338443850c412a0be40065e84e1223320a0f882e8ac37bb9ceb  ../scenario/4-Analysis/work_role_breadth_analysis.py

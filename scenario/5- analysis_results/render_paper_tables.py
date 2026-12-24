@@ -10,28 +10,21 @@ import os
 from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 import shutil
-from zipfile import ZipFile
 
 
 ROOT = Path(__file__).resolve().parents[2]
 SCENARIO = ROOT / "scenario"
 INPUT = SCENARIO / "output"
 OUT = Path(os.environ.get("REPRODUCE_OUTPUT_DIR", INPUT))
-ARCHIVE = ROOT / "latex/Revision/claude_review/revision_COSE-D-26-05608.zip"
-ARCHIVE_PREFIX = "revision_COSE-D-26-05608/analysis/"
 FRAGMENTS = OUT / "latex_tables"
 TEMPLATES = SCENARIO / "table_templates"
 END = r" \\"  # LaTeX row terminator
 
 
-def read_rows(path: Path, archived_name: str | None = None) -> list[dict[str, str]]:
+def read_rows(path: Path) -> list[dict[str, str]]:
     if path.exists():
         with path.open(encoding="utf-8-sig", newline="") as stream:
             return list(csv.DictReader(stream))
-    if archived_name:
-        with ZipFile(ARCHIVE) as archive:
-            text = archive.read(ARCHIVE_PREFIX + archived_name).decode("utf-8-sig")
-        return list(csv.DictReader(text.splitlines()))
     raise FileNotFoundError(path)
 
 
@@ -130,7 +123,7 @@ def audit_table() -> str:
 
 def null_table() -> str:
     path = OUT / "analysis_results/revision_analyses/saturation_null.csv"
-    by_variant = {r["variant"]: r for r in read_rows(path, "saturation_null.csv")}
+    by_variant = {r["variant"]: r for r in read_rows(path)}
     keys = [
         ("Roles recovered, obs.\\ (2024/2025)", lambda r: f'{int(f(r,"obs_roles_2024"))}/{int(f(r,"obs_roles_2025"))}'),
         ("Roles recovered, null mean", lambda r: f'{f(r,"null_roles_mean"):.1f}'),
@@ -168,7 +161,7 @@ def sensitivity_table() -> str:
 
 def cost_table() -> str:
     path = OUT / "analysis_results/revision_analyses/cost_montecarlo_summary.csv"
-    summary = read_rows(path, "cost_montecarlo_summary.csv")
+    summary = read_rows(path)
     base = {(r["year"], r["variant"]): r for r in breadth()}
     lines = []
     for r in summary:
