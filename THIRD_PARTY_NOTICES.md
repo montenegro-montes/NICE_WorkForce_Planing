@@ -68,6 +68,25 @@ only as described in `DATA_RIGHTS.md`.
 and the authors' own salary-range estimates (S3) used to prepare
 `data/role_costs.csv`, `scenario/data/role_costs.csv`, and
 `data/NICE_Cost_Model_42.xlsx`. Both authors confirmed that S3 is their own
-compiled estimate; it has no external source URL. The archive does not
+compiled estimate; it has no external source URL. These estimates were compiled from
+several public sources (U.S. Bureau of Labor Statistics, CyberSeek, ISC2, PayScale,
+and Glassdoor), and the source of each figure was not recorded. They are kept for
+comparison and are not used in the results of the paper. The archive does not
 reproduce the cited salary publications or services. The estimates are
 research inputs, not a grant of rights over any cited external publication.
+
+The costs used in the paper are built in `official_costs_v2/` from these sources:
+
+- **U.S. Bureau of Labor Statistics.** `sources/oesm25nat.zip` is the national file of
+  the Occupational Employment and Wage Statistics of May 2025
+  (<https://www.bls.gov/oes/tables.htm>). `sources/ecec.csv` copies the figures used from
+  the Employer Costs for Employee Compensation release of September 2026
+  (<https://www.bls.gov/news.release/ecec.nr0.htm>). BLS does not endorse this project.
+- **ETO-CSET NICE-O*NET Crosswalk.** `sources/crosswalk.csv` is an extract of 23 rows
+  (<https://eto.tech/dataset-docs/nice-onet-crosswalk/>). ETO's terms of use
+  (<https://eto.tech/tou>) license its resources under
+  [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) unless otherwise
+  specified. That license, and not the MIT license, applies to this file and to the
+  occupation links taken from it in `data/role_soc.csv` and `data/role_costs.csv` of the
+  same directory. The extract keeps only the rows used here. ETO does not endorse this
+  project.

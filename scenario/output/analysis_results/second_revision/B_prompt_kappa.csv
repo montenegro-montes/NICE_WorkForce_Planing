@@ -1,0 +1,13 @@
+comparison,kappa_3,kappa_strict
+GPT: prompt 1 first vs second pass,0.859,0.868
+GPT: prompt 2 vs prompt 1 first pass,0.53,0.345
+GPT: prompt 2 vs prompt 1 second pass,0.574,0.376
+"GPT-5.6 Sol vs GPT, prompt 1",0.298,0.287
+"GPT-5.6 Sol vs GPT, prompt 2",0.481,0.657
+Claude: prompt 1 first vs second pass,0.551,0.515
+Claude: prompt 2 vs prompt 1 first pass,0.146,0.203
+Claude: prompt 2 vs prompt 1 second pass,0.325,0.424
+"GPT-5.6 Sol vs Claude, prompt 1",0.179,0.215
+"GPT-5.6 Sol vs Claude, prompt 2",0.522,0.635
+"GPT vs Claude, prompt 1",0.573,0.682
+"GPT vs Claude, prompt 2",0.604,0.769

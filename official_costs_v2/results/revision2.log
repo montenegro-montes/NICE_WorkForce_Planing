@@ -1,0 +1,326 @@
+tasks with role 830 roles 42
+2024 A 48 247 1500000.0 1483312.28 HC 77.17 TC 100.0 9 ['IN-WRL-002', 'PD-WRL-005', 'OG-WRL-008', 'IO-WRL-005', 'IO-WRL-004', 'IO-WRL-006', 'PD-WRL-001', 'DD-WRL-003', 'OG-WRL-017']
+2024 B 48 245 1500000.0 1489892.14 HC 76.69 TC 100.0 9 ['IN-WRL-002', 'PD-WRL-005', 'OG-WRL-008', 'IO-WRL-005', 'IO-WRL-006', 'IO-WRL-004', 'IN-WRL-001', 'PD-WRL-001', 'DD-WRL-003']
+2024 C 48 244 1500000.0 1489892.14 HC 77.34 TC 100.0 9 ['IN-WRL-002', 'PD-WRL-005', 'OG-WRL-008', 'IO-WRL-005', 'IO-WRL-006', 'IO-WRL-004', 'IN-WRL-001', 'PD-WRL-001', 'DD-WRL-003']
+2025 A 86 267 1750000.0 1744054.4799999997 HC 81.92 TC 100.0 11 ['IN-WRL-002', 'IO-WRL-005', 'OG-WRL-008', 'PD-WRL-005', 'PD-WRL-001', 'DD-WRL-003', 'IO-WRL-007', 'OG-WRL-017', 'IO-WRL-004', 'DD-WRL-008', 'IO-WRL-006']
+2025 B 86 270 1750000.0 1744054.4799999997 HC 81.38 TC 100.0 11 ['IN-WRL-002', 'OG-WRL-008', 'IO-WRL-007', 'PD-WRL-005', 'IO-WRL-005', 'PD-WRL-001', 'DD-WRL-003', 'OG-WRL-017', 'IO-WRL-004', 'IO-WRL-006', 'DD-WRL-008']
+2025 C 86 267 1750000.0 1744054.48 HC 81.66 TC 100.0 11 ['IN-WRL-002', 'OG-WRL-008', 'IO-WRL-007', 'PD-WRL-005', 'IO-WRL-005', 'PD-WRL-001', 'DD-WRL-003', 'OG-WRL-017', 'IO-WRL-006', 'IO-WRL-004', 'DD-WRL-008']
+['PD-WRL-005', 'DD-WRL-004', 'PD-WRL-002', 'IO-WRL-005', 'PD-WRL-001', 'IN-WRL-002', 'IO-WRL-006', 'OG-WRL-012', 'DD-WRL-001', 'DD-WRL-002']
+source_id      salary_model  confidence
+OEWS25_ECEC26  estimated     Low           10
+               mapped        Medium        32
+dtype: int64
+DD-WRL-001 Cybersecurity Architecture mapped OEWS25_ECEC26 165850.99 50
+DD-WRL-002 Enterprise Architecture mapped OEWS25_ECEC26 160888.81 41
+DD-WRL-003 Secure Software Development mapped OEWS25_ECEC26 157017.93 48
+DD-WRL-004 Secure Systems Development mapped OEWS25_ECEC26 175602.02 73
+DD-WRL-005 Software Security Assessment mapped OEWS25_ECEC26 141791.17 38
+DD-WRL-006 Systems Requirements Planning mapped OEWS25_ECEC26 142786.17 29
+DD-WRL-007 Systems Testing and Evaluation mapped OEWS25_ECEC26 149879.58 22
+DD-WRL-008 Technology Research and Development mapped OEWS25_ECEC26 172103.46 23
+DD-WRL-009 Operational Technology (OT) Cybersecurity Engineering estimated OEWS25_ECEC26 165850.99 38
+IN-WRL-001 Cybercrime Investigation mapped OEWS25_ECEC26 112268.46 30
+IN-WRL-002 Digital Evidence Analysis mapped OEWS25_ECEC26 112268.46 52
+IO-WRL-001 Data Analysis mapped OEWS25_ECEC26 149674.16 15
+IO-WRL-002 Database Administration mapped OEWS25_ECEC26 135898.18 14
+IO-WRL-003 Knowledge Management mapped OEWS25_ECEC26 114547.34 16
+IO-WRL-004 Network Operations mapped OEWS25_ECEC26 131584.36 18
+IO-WRL-005 Systems Administration mapped OEWS25_ECEC26 127270.54 26
+IO-WRL-006 Systems Security Analysis mapped OEWS25_ECEC26 142786.17 44
+IO-WRL-007 Technical Support mapped OEWS25_ECEC26 88638.74 23
+OG-WRL-001 Communications Security (COMSEC) Management mapped OEWS25_ECEC26 224857.89 17
+OG-WRL-002 Cybersecurity Policy and Planning mapped OEWS25_ECEC26 187266.03 25
+OG-WRL-003 Cybersecurity Workforce Management estimated OEWS25_ECEC26 191656.88 58
+OG-WRL-004 Cybersecurity Curriculum Development estimated OEWS25_ECEC26 99423.29 30
+OG-WRL-005 Cybersecurity Instruction estimated OEWS25_ECEC26 88946.87 37
+OG-WRL-006 Cybersecurity Legal Advice estimated OEWS25_ECEC26 204996.34 12
+OG-WRL-007 Executive Cybersecurity Leadership mapped OEWS25_ECEC26 224857.89 37
+OG-WRL-008 Privacy Compliance estimated OEWS25_ECEC26 103647.24 78
+OG-WRL-009 Product Support Management mapped OEWS25_ECEC26 187266.03 38
+OG-WRL-010 Program Management mapped OEWS25_ECEC26 187266.03 39
+OG-WRL-011 Secure Project Management mapped OEWS25_ECEC26 187266.03 42
+OG-WRL-012 Security Control Assessment estimated OEWS25_ECEC26 165850.99 52
+OG-WRL-013 Systems Authorization estimated OEWS25_ECEC26 165850.99 10
+OG-WRL-014 Systems Security Management mapped OEWS25_ECEC26 187266.03 76
+OG-WRL-015 Technology Portfolio Management mapped OEWS25_ECEC26 187266.03 16
+OG-WRL-016 Technology Program Auditing estimated OEWS25_ECEC26 107434.67 19
+OG-WRL-017 Cybersecurity Supply Chain Risk Management estimated OEWS25_ECEC26 105688.6 38
+PD-WRL-001 Defensive Cybersecurity mapped OEWS25_ECEC26 149674.16 43
+PD-WRL-002 Digital Forensics mapped OEWS25_ECEC26 126898.22 46
+PD-WRL-003 Incident Response mapped OEWS25_ECEC26 149674.16 29
+PD-WRL-004 Infrastructure Support mapped OEWS25_ECEC26 187266.03 14
+PD-WRL-005 Insider Threat Analysis mapped OEWS25_ECEC26 134986.63 58
+PD-WRL-006 Threat Analysis mapped OEWS25_ECEC26 134986.63 38
+PD-WRL-007 Vulnerability Analysis mapped OEWS25_ECEC26 157762.57 15
+       similarity_score      weight  technique_weight  selection_rank
+count        465.000000  465.000000             465.0      465.000000
+mean           0.466034    0.816129               1.0        5.460215
+std            0.098402    0.096591               0.0        2.886321
+min            0.251300    0.600000               1.0        1.000000
+25%            0.399000    0.700000               1.0        3.000000
+50%            0.466300    0.800000               1.0        5.000000
+75%            0.527800    0.900000               1.0        8.000000
+max            0.830600    1.000000               1.0       10.000000
+    attack_id task_id  similarity_score  weight
+435     T1012   T0397            0.8306     1.0
+436     T1012   T1487            0.6791     1.0
+437     T1012   T1041            0.6080     1.0
+438     T1012   T1437            0.5792     0.9
+439     T1012   T1188            0.5591     0.9
+440     T1012   T1913            0.5567     0.9
+441     T1012   T1122            0.5512     0.9
+442     T1012   T1522            0.5310     0.9
+443     T1012   T1083            0.5304     0.9
+444     T1012   T1190            0.5270     0.9
+445     T1027   T1121            0.6898     1.0
+446     T1027   T1516            0.6249     1.0
+2024 A 1500000.0 9 77.5288 77.52883869614008 True
+2024 B 1750000.0 11 80.0636 80.06362823059297 False
+2024 C 1750000.0 11 80.8446 80.84455284023645 False
+2025 A 1750000.0 11 82.5946 82.59459301760847 True
+2025 B 1750000.0 11 82.0907 82.09069075959295 True
+2025 C 1750000.0 11 82.4621 82.46211132427891 True
+1048
+checks kappa: astra-claude 0.573 strict 0.682 | astra rep 0.859 claude rep 0.551
+sol 335; astra 78; claude 56; astra2 86; claude2 129; 
+labelled techniques 50
+2024 labelled techs in scenario 19 of 48 pairs 190 unlabelled 0
+2025 labelled techs in scenario 38 of 86 pairs 380 unlabelled 0
+       cfg                             set  techs  techs_with_pair  pairs  tasks  cand_roles  top10_shared       knee  knee_n  knee_shared  knee_HC  knee_TC  fix_n  fix_shared  fix_HC  fix_TC  pubplan_HC  pubplan_TC  max_HC  max_TC  roles_to_max  cost_to_max
+0   2024-A  labelled techniques, all pairs     19               19    190    135          33             6  2000000.0      12            8     89.4    100.0      9           7    81.7   100.0        79.4       100.0   100.0   100.0            25   4076431.91
+1   2024-A             both judges, pass 1     19                6     19     17          14             6  1000000.0       5            4     76.5     31.6      6           5    79.5    31.6        75.4        31.6    79.5    31.6             6   1117870.06
+2   2024-A             both judges, pass 2     19                7     25     22          15             6  1500000.0       8            5     78.7     36.8      8           5    78.7    36.8        69.1        36.8    81.1    36.8             9   1559946.78
+3   2024-A        both judges, both passes     19                6     19     17          14             6  1000000.0       5            4     76.5     31.6      6           5    79.5    31.6        75.4        31.6    79.5    31.6             6   1117870.06
+4   2024-A            either judge, pass 1     19                8     29     25          16             6  1750000.0      10            6     82.6     42.1      8           5    78.7    42.1        72.5        42.1    82.6    42.1            10   1717709.35
+5   2024-B  labelled techniques, all pairs     19               19    190    135          33             7  2000000.0      12            9     88.3    100.0     10           9    83.8   100.0        82.1       100.0   100.0   100.0            25   4076431.91
+6   2024-B             both judges, pass 1     19                6     19     17          14             6  1000000.0       5            4     76.4     31.6      6           5    79.5    31.6        75.4        31.6    79.5    31.6             6   1117870.06
+7   2024-B             both judges, pass 2     19                7     25     22          15             6  1500000.0       8            6     78.6     36.8      9           7    81.1    36.8        72.1        36.8    81.1    36.8             9   1559946.78
+8   2024-B        both judges, both passes     19                6     19     17          14             6  1000000.0       5            4     76.4     31.6      6           5    79.5    31.6        75.4        31.6    79.5    31.6             6   1117870.06
+9   2024-B            either judge, pass 1     19                8     29     25          16             6  1750000.0      10            7     82.6     42.1     10           7    82.6    42.1        74.9        42.1    82.6    42.1            10   1717709.35
+10  2024-C  labelled techniques, all pairs     19               19    190    137          33             7  2000000.0      12            9     88.7    100.0     11           9    83.9   100.0        82.4       100.0   100.0   100.0            25   4076431.91
+11  2024-C             both judges, pass 1     19                6     20     18          17             6  1000000.0       5            4     73.4     31.6      7           5    79.5    31.6        72.7        31.6    79.5    31.6             7   1305136.09
+12  2024-C             both judges, pass 2     19                7     26     23          18             6  1750000.0      10            7     81.1     36.8     10           7    81.1    36.8        70.2        36.8    81.1    36.8            10   1747212.81
+13  2024-C        both judges, both passes     19                6     20     18          17             6  1000000.0       5            4     73.4     31.6      7           5    79.5    31.6        72.7        31.6    79.5    31.6             7   1305136.09
+14  2024-C            either judge, pass 1     19                8     31     27          19             6  1750000.0      10            7     80.7     42.1     10           7    80.7    42.1        73.4        42.1    82.6    42.1            11   1904975.38
+15  2025-A  labelled techniques, all pairs     38               38    380    189          40             8  1500000.0       9            9     81.6    100.0     11          11    85.4   100.0        85.4       100.0   100.0   100.0            29   4493254.81
+16  2025-A             both judges, pass 1     38               10     34     19          13             5  1000000.0       5            4     77.9     26.3      5           4    77.9    26.3        74.6        26.3    77.9    26.3             5    975083.89
+17  2025-A             both judges, pass 2     38               17     49     24          15             6  1250000.0       7            4     81.5     44.7      8           5    83.4    44.7        74.0        39.5    83.4    44.7             8   1409072.20
+18  2025-A        both judges, both passes     38               10     33     18          13             5  1000000.0       5            4     77.9     26.3      5           4    77.9    26.3        74.4        26.3    77.9    26.3             5    975083.89
+19  2025-A            either judge, pass 1     38               22     62     31          18             6  1000000.0       5            5     78.9     55.3      9           5    87.4    57.9        78.9        55.3    87.4    57.9             9   1551749.24
+20  2025-B  labelled techniques, all pairs     38               38    380    189          40             8  1500000.0       9            9     81.2    100.0     10           9    84.3   100.0        84.9       100.0   100.0   100.0            29   4493254.81
+21  2025-B             both judges, pass 1     38               10     34     19          13             5  1000000.0       5            4     77.9     26.3      5           4    77.9    26.3        74.6        26.3    77.9    26.3             5    975083.89
+22  2025-B             both judges, pass 2     38               17     49     24          15             6  1250000.0       7            4     81.4     44.7      8           5    83.4    44.7        74.1        39.5    83.4    44.7             8   1409072.20
+23  2025-B        both judges, both passes     38               10     33     18          13             5  1000000.0       5            4     77.9     26.3      5           4    77.9    26.3        74.4        26.3    77.9    26.3             5    975083.89
+24  2025-B            either judge, pass 1     38               22     62     31          18             6  1000000.0       5            5     78.9     55.3      9           5    87.4    57.9        78.9        55.3    87.4    57.9             9   1551749.24
+25  2025-C  labelled techniques, all pairs     38               38    380    194          40             8  1750000.0      11           11     85.6    100.0     11          11    85.6   100.0        85.6       100.0   100.0   100.0            28   4409270.12
+26  2025-C             both judges, pass 1     38               10     35     20          16             5  1000000.0       5            4     75.6     26.3      6           4    77.9    26.3        72.4        26.3    77.9    26.3             6   1162349.92
+27  2025-C             both judges, pass 2     38               16     48     24          18             6  1500000.0       8            5     82.6     42.1      8           5    82.6    42.1        73.7        39.5    82.6    42.1             8   1469440.01
+28  2025-C        both judges, both passes     38               10     34     19          16             5  1000000.0       5            4     75.4     26.3      6           4    77.9    26.3        72.0        26.3    77.9    26.3             6   1162349.92
+29  2025-C            either judge, pass 1     38               21     61     30          21             6  1000000.0       5            5     77.6     52.6      9           5    86.6    55.3        77.6        52.6    86.6    55.3             9   1612117.05
+2024-A labelled techniques, all pairs 
+ top10 ['PD-WRL-005', 'IN-WRL-001', 'PD-WRL-002', 'IN-WRL-002', 'IO-WRL-005', 'PD-WRL-001', 'DD-WRL-008', 'DD-WRL-004', 'OG-WRL-008', 'IO-WRL-007'] 
+ knee ['IN-WRL-002', 'PD-WRL-005', 'IO-WRL-005', 'IO-WRL-006', 'OG-WRL-008', 'IO-WRL-004', 'IN-WRL-001', 'DD-WRL-003', 'IO-WRL-002', 'PD-WRL-001', 'DD-WRL-008', 'PD-WRL-004'] 
+ at baseline budget ['IN-WRL-002', 'PD-WRL-005', 'IO-WRL-005', 'IO-WRL-006', 'OG-WRL-008', 'IO-WRL-004', 'IN-WRL-001', 'DD-WRL-003', 'IO-WRL-002'] 
+ all ['IN-WRL-002', 'PD-WRL-005', 'IO-WRL-005', 'IO-WRL-006', 'OG-WRL-008', 'IO-WRL-004', 'IN-WRL-001', 'DD-WRL-003', 'IO-WRL-002', 'PD-WRL-001', 'DD-WRL-008', 'PD-WRL-004', 'PD-WRL-002', 'PD-WRL-006', 'OG-WRL-012', 'DD-WRL-009', 'OG-WRL-014', 'IO-WRL-007', 'OG-WRL-003', 'OG-WRL-011', 'DD-WRL-002', 'PD-WRL-003', 'IO-WRL-001', 'PD-WRL-007', 'OG-WRL-001']
+2024-A both judges, pass 1 
+ top10 ['IN-WRL-002', 'IO-WRL-004', 'DD-WRL-004', 'PD-WRL-002', 'PD-WRL-001', 'IO-WRL-005', 'IO-WRL-002', 'IO-WRL-006', 'DD-WRL-008', 'OG-WRL-008'] 
+ knee ['IN-WRL-002', 'IO-WRL-005', 'IO-WRL-004', 'PD-WRL-001', 'IO-WRL-002'] 
+ at baseline budget ['IN-WRL-002', 'IO-WRL-005', 'IO-WRL-004', 'PD-WRL-001', 'IO-WRL-002', 'IO-WRL-006'] 
+ all ['IN-WRL-002', 'IO-WRL-005', 'IO-WRL-004', 'PD-WRL-001', 'IO-WRL-002', 'IO-WRL-006']
+2024-A both judges, pass 2 
+ top10 ['IN-WRL-002', 'IO-WRL-004', 'DD-WRL-008', 'PD-WRL-001', 'DD-WRL-004', 'PD-WRL-002', 'PD-WRL-005', 'IO-WRL-005', 'IO-WRL-002', 'PD-WRL-006'] 
+ knee ['IN-WRL-002', 'IO-WRL-005', 'IO-WRL-004', 'PD-WRL-001', 'DD-WRL-008', 'IO-WRL-002', 'PD-WRL-006', 'PD-WRL-005'] 
+ at baseline budget ['IN-WRL-002', 'IO-WRL-005', 'IO-WRL-004', 'PD-WRL-001', 'DD-WRL-008', 'IO-WRL-002', 'PD-WRL-006', 'PD-WRL-005'] 
+ all ['IN-WRL-002', 'IO-WRL-005', 'IO-WRL-004', 'PD-WRL-001', 'DD-WRL-008', 'IO-WRL-002', 'PD-WRL-006', 'PD-WRL-005', 'IO-WRL-006']
+2024-A both judges, both passes 
+ top10 ['IN-WRL-002', 'IO-WRL-004', 'DD-WRL-004', 'PD-WRL-002', 'PD-WRL-001', 'IO-WRL-005', 'IO-WRL-002', 'IO-WRL-006', 'DD-WRL-008', 'OG-WRL-008'] 
+ knee ['IN-WRL-002', 'IO-WRL-005', 'IO-WRL-004', 'PD-WRL-001', 'IO-WRL-002'] 
+ at baseline budget ['IN-WRL-002', 'IO-WRL-005', 'IO-WRL-004', 'PD-WRL-001', 'IO-WRL-002', 'IO-WRL-006'] 
+ all ['IN-WRL-002', 'IO-WRL-005', 'IO-WRL-004', 'PD-WRL-001', 'IO-WRL-002', 'IO-WRL-006']
+2024-A either judge, pass 1 
+ top10 ['IN-WRL-002', 'PD-WRL-002', 'IO-WRL-004', 'PD-WRL-001', 'IO-WRL-005', 'DD-WRL-004', 'DD-WRL-008', 'PD-WRL-005', 'PD-WRL-007', 'IO-WRL-007'] 
+ knee ['IN-WRL-002', 'IO-WRL-005', 'IO-WRL-004', 'PD-WRL-001', 'PD-WRL-005', 'IO-WRL-002', 'PD-WRL-006', 'DD-WRL-008', 'IO-WRL-006', 'PD-WRL-007'] 
+ at baseline budget ['IN-WRL-002', 'IO-WRL-005', 'IO-WRL-004', 'PD-WRL-001', 'PD-WRL-005', 'IO-WRL-002', 'PD-WRL-006', 'DD-WRL-008'] 
+ all ['IN-WRL-002', 'IO-WRL-005', 'IO-WRL-004', 'PD-WRL-001', 'PD-WRL-005', 'IO-WRL-002', 'PD-WRL-006', 'DD-WRL-008', 'IO-WRL-006', 'PD-WRL-007']
+2025-A labelled techniques, all pairs 
+ top10 ['IN-WRL-002', 'PD-WRL-002', 'IO-WRL-005', 'DD-WRL-004', 'PD-WRL-001', 'PD-WRL-005', 'IO-WRL-007', 'OG-WRL-014', 'IN-WRL-001', 'IO-WRL-004'] 
+ knee ['IN-WRL-002', 'IO-WRL-005', 'OG-WRL-008', 'PD-WRL-001', 'DD-WRL-003', 'PD-WRL-005', 'IO-WRL-007', 'IO-WRL-004', 'DD-WRL-008'] 
+ at baseline budget ['IN-WRL-002', 'IO-WRL-005', 'OG-WRL-008', 'PD-WRL-001', 'DD-WRL-003', 'PD-WRL-005', 'IO-WRL-007', 'IO-WRL-004', 'DD-WRL-008', 'OG-WRL-017', 'IO-WRL-006'] 
+ all ['IN-WRL-002', 'IO-WRL-005', 'OG-WRL-008', 'PD-WRL-001', 'DD-WRL-003', 'PD-WRL-005', 'IO-WRL-007', 'IO-WRL-004', 'DD-WRL-008', 'OG-WRL-017', 'OG-WRL-014', 'IO-WRL-006', 'OG-WRL-012', 'DD-WRL-009', 'IO-WRL-002', 'OG-WRL-016', 'DD-WRL-002', 'PD-WRL-006', 'PD-WRL-002', 'PD-WRL-004', 'DD-WRL-007', 'OG-WRL-005', 'IO-WRL-003', 'PD-WRL-007', 'PD-WRL-003', 'IN-WRL-001', 'OG-WRL-011', 'OG-WRL-003', 'OG-WRL-001']
+2025-A both judges, pass 1 
+ top10 ['IN-WRL-002', 'PD-WRL-002', 'DD-WRL-004', 'IO-WRL-005', 'PD-WRL-001', 'IO-WRL-004', 'IO-WRL-002', 'DD-WRL-008', 'OG-WRL-008', 'OG-WRL-012'] 
+ knee ['IN-WRL-002', 'IO-WRL-005', 'IO-WRL-004', 'PD-WRL-001', 'IO-WRL-002'] 
+ at baseline budget ['IN-WRL-002', 'IO-WRL-005', 'IO-WRL-004', 'PD-WRL-001', 'IO-WRL-002'] 
+ all ['IN-WRL-002', 'IO-WRL-005', 'IO-WRL-004', 'PD-WRL-001', 'IO-WRL-002']
+2025-A both judges, pass 2 
+ top10 ['IN-WRL-002', 'IO-WRL-005', 'PD-WRL-002', 'PD-WRL-006', 'DD-WRL-004', 'PD-WRL-001', 'IO-WRL-004', 'DD-WRL-008', 'IO-WRL-007', 'IO-WRL-002'] 
+ knee ['IN-WRL-002', 'IO-WRL-005', 'IO-WRL-004', 'PD-WRL-006', 'IO-WRL-002', 'PD-WRL-002', 'PD-WRL-001'] 
+ at baseline budget ['IN-WRL-002', 'IO-WRL-005', 'IO-WRL-004', 'PD-WRL-006', 'IO-WRL-002', 'PD-WRL-002', 'PD-WRL-001', 'DD-WRL-008'] 
+ all ['IN-WRL-002', 'IO-WRL-005', 'IO-WRL-004', 'PD-WRL-006', 'IO-WRL-002', 'PD-WRL-002', 'PD-WRL-001', 'DD-WRL-008']
+2025-A both judges, both passes 
+ top10 ['IN-WRL-002', 'PD-WRL-002', 'DD-WRL-004', 'IO-WRL-005', 'IO-WRL-004', 'PD-WRL-001', 'IO-WRL-002', 'DD-WRL-008', 'OG-WRL-008', 'OG-WRL-012'] 
+ knee ['IN-WRL-002', 'IO-WRL-005', 'IO-WRL-004', 'IO-WRL-002', 'PD-WRL-001'] 
+ at baseline budget ['IN-WRL-002', 'IO-WRL-005', 'IO-WRL-004', 'IO-WRL-002', 'PD-WRL-001'] 
+ all ['IN-WRL-002', 'IO-WRL-005', 'IO-WRL-004', 'IO-WRL-002', 'PD-WRL-001']
+2025-A either judge, pass 1 
+ top10 ['IN-WRL-002', 'PD-WRL-002', 'IO-WRL-005', 'PD-WRL-001', 'DD-WRL-004', 'IO-WRL-007', 'PD-WRL-006', 'PD-WRL-007', 'PD-WRL-003', 'IO-WRL-004'] 
+ knee ['IN-WRL-002', 'IO-WRL-005', 'PD-WRL-001', 'IO-WRL-004', 'DD-WRL-003'] 
+ at baseline budget ['IN-WRL-002', 'IO-WRL-005', 'PD-WRL-001', 'IO-WRL-004', 'DD-WRL-003', 'PD-WRL-006', 'IO-WRL-002', 'PD-WRL-002', 'PD-WRL-007'] 
+ all ['IN-WRL-002', 'IO-WRL-005', 'PD-WRL-001', 'IO-WRL-004', 'DD-WRL-003', 'PD-WRL-006', 'IO-WRL-002', 'PD-WRL-002', 'PD-WRL-007']
+published top10 ['PD-WRL-005', 'DD-WRL-004', 'PD-WRL-002', 'IO-WRL-005', 'PD-WRL-001', 'IN-WRL-002', 'IO-WRL-006', 'OG-WRL-012', 'DD-WRL-001', 'DD-WRL-002']
+   attack_id task_id  similarity_score     sim
+0      T1027   T0167           0.46674  0.5186
+1      T1027   T1516           0.62490  0.6249
+2      T1071   T1084           0.32936  0.4117
+3      T1071   T1322           0.33960  0.4245
+4      T1071   T1323           0.34760  0.4345
+5      T1071   T1386           0.37192  0.4649
+6      T1190   T1248           0.46476  0.5164
+7      T1210   T1248           0.47097  0.5233
+8      T1210   T1559           0.37704  0.4713
+16     T1485   T1277           0.73120  0.7312
+15     T1485   T1276           0.73840  0.7384
+14     T1485   T1275           0.70950  0.7095
+13     T1485   T1249           0.51840  0.5760
+9      T1485   T1132           0.52911  0.5879
+11     T1485   T1134           0.51588  0.5732
+10     T1485   T1133           0.62060  0.6206
+17     T1485   T2021           0.71260  0.7126
+12     T1485   T1144           0.51984  0.5776
+18     T1499   T1386           0.37480  0.4685
+OEWS plan: n=9 shared=9 HC=77.5 TC=100.0 WTC=67.9 cost=1,483,312 ['IN-WRL-002', 'PD-WRL-005', 'OG-WRL-008', 'IO-WRL-005', 'IO-WRL-006', 'IO-WRL-004', 'PD-WRL-001', 'DD-WRL-003', 'OG-WRL-017']
+size-only static, same number of roles: n=9 shared=5 HC=69.6 TC=97.9 WTC=57.5 cost=1,486,727 ['OG-WRL-008', 'IN-WRL-002', 'PD-WRL-005', 'OG-WRL-005', 'OG-WRL-014', 'PD-WRL-002', 'OG-WRL-017', 'OG-WRL-012', 'IO-WRL-006']
+size-only static, same budget: n=9 shared=5 HC=69.6 TC=97.9 WTC=57.5 cost=1,486,727 ['OG-WRL-008', 'IN-WRL-002', 'PD-WRL-005', 'OG-WRL-005', 'OG-WRL-014', 'PD-WRL-002', 'OG-WRL-017', 'OG-WRL-012', 'IO-WRL-006']
+size-only marginal, same budget: n=9 shared=6 HC=71.5 TC=100.0 WTC=59.3 cost=1,492,871 ['OG-WRL-008', 'IN-WRL-002', 'PD-WRL-005', 'OG-WRL-005', 'OG-WRL-014', 'DD-WRL-003', 'PD-WRL-006', 'PD-WRL-001', 'OG-WRL-017']
+cheapest first, same budget: n=10 shared=3 HC=59.8 TC=93.8 WTC=45.3 cost=1,378,150 ['IO-WRL-007', 'OG-WRL-005', 'OG-WRL-004', 'OG-WRL-008', 'OG-WRL-017', 'OG-WRL-016', 'IN-WRL-001', 'IN-WRL-002', 'IO-WRL-003', 'PD-WRL-002']
+  marginal size-only at (2024, 'A') budget; overlap of plan roles with first 9 by static ratio: 5
+  marginal size-only at (2024, 'B') budget; overlap of plan roles with first 11 by static ratio: 6
+  marginal size-only at (2024, 'C') budget; overlap of plan roles with first 11 by static ratio: 6
+  marginal size-only at (2025, 'A') budget; overlap of plan roles with first 11 by static ratio: 6
+  marginal size-only at (2025, 'B') budget; overlap of plan roles with first 11 by static ratio: 6
+  marginal size-only at (2025, 'C') budget; overlap of plan roles with first 11 by static ratio: 6
+random plan (2024, 'A') mean overlap 5.36 roles, P(>=7) 0.032 P(>=6) 0.470 {'IN-WRL-002': 0.98, 'PD-WRL-005': 0.97, 'OG-WRL-008': 1.0, 'IO-WRL-005': 0.08, 'IO-WRL-006': 0.42, 'IO-WRL-004': 0.01, 'PD-WRL-001': 0.42, 'DD-WRL-003': 0.8, 'OG-WRL-017': 0.67} most common [('OG-WRL-008', 1.0), ('IN-WRL-002', 0.982), ('PD-WRL-005', 0.973), ('OG-WRL-005', 0.904), ('OG-WRL-014', 0.843), ('DD-WRL-003', 0.803), ('PD-WRL-006', 0.759), ('OG-WRL-017', 0.671), ('IO-WRL-007', 0.43)]
+random plan (2024, 'B') mean overlap 7.22 roles, P(>=7) 0.838 P(>=6) 0.973 {'IN-WRL-002': 0.98, 'PD-WRL-005': 0.99, 'OG-WRL-008': 1.0, 'IO-WRL-005': 0.22, 'IO-WRL-006': 0.5, 'IO-WRL-004': 0.03, 'IN-WRL-001': 0.43, 'PD-WRL-001': 0.5, 'OG-WRL-017': 0.81, 'DD-WRL-003': 0.86, 'PD-WRL-006': 0.9} most common [('OG-WRL-008', 0.999), ('PD-WRL-005', 0.988), ('IN-WRL-002', 0.985), ('OG-WRL-014', 0.94), ('OG-WRL-005', 0.936), ('PD-WRL-006', 0.895), ('DD-WRL-003', 0.865), ('OG-WRL-017', 0.812), ('IO-WRL-007', 0.659)]
+random plan (2024, 'C') mean overlap 7.18 roles, P(>=7) 0.808 P(>=6) 0.976 {'IN-WRL-002': 0.98, 'PD-WRL-005': 0.99, 'OG-WRL-008': 1.0, 'IO-WRL-005': 0.23, 'IO-WRL-006': 0.51, 'IO-WRL-004': 0.04, 'IN-WRL-001': 0.38, 'PD-WRL-001': 0.5, 'OG-WRL-017': 0.79, 'DD-WRL-003': 0.88, 'PD-WRL-006': 0.87} most common [('OG-WRL-008', 1.0), ('PD-WRL-005', 0.991), ('IN-WRL-002', 0.984), ('OG-WRL-005', 0.941), ('OG-WRL-014', 0.925), ('DD-WRL-003', 0.875), ('PD-WRL-006', 0.872), ('OG-WRL-017', 0.794), ('IO-WRL-007', 0.641)]
+CISA-derived team (9): n=9 shared=4 HC=68.3 TC=100.0 WTC=54.8 cost=1,587,152 ['PD-WRL-003', 'PD-WRL-001', 'PD-WRL-002', 'PD-WRL-006', 'PD-WRL-007', 'IO-WRL-005', 'IO-WRL-004', 'OG-WRL-008', 'OG-WRL-014']
+CISA-derived team limited to the reference budget (greedy order): n=8 shared=4 HC=68.1 TC=100.0 WTC=54.4 cost=1,429,390 ['PD-WRL-002', 'OG-WRL-008', 'IO-WRL-005', 'IO-WRL-004', 'PD-WRL-001', 'PD-WRL-006', 'OG-WRL-014', 'PD-WRL-003']
+  on consensus pairs OEWS plan [75.4, 31.6]
+  on consensus pairs size-only marginal, same budget [44.4, 21.1]
+  on consensus pairs CISA-derived team (9) [62.0, 31.6]
+role-first 2024 techs with tasks 48 of 48 tasks 161 roles direct 28
+  projected: knee 1500000.0 HC 83.2 TC 100.0 8 shared 3 ['IN-WRL-002', 'PD-WRL-001', 'IO-WRL-005', 'DD-WRL-005', 'IN-WRL-001', 'DD-WRL-001', 'PD-WRL-003', 'OG-WRL-012'] | at embedding budget ['IN-WRL-002', 'PD-WRL-001', 'IO-WRL-005', 'DD-WRL-005', 'IN-WRL-001', 'DD-WRL-001', 'PD-WRL-003', 'OG-WRL-012'] 3
+  direct: knee 1500000.0 HC 80.0 TC 97.9 8 shared 3 ['PD-WRL-003', 'IN-WRL-002', 'PD-WRL-001', 'DD-WRL-005', 'IO-WRL-005', 'IN-WRL-001', 'DD-WRL-001', 'OG-WRL-012'] | at embedding budget ['PD-WRL-003', 'IN-WRL-002', 'PD-WRL-001', 'DD-WRL-005', 'IO-WRL-005', 'IN-WRL-001', 'DD-WRL-001', 'OG-WRL-012'] 3
+  embedding plan on role-first evidence [72.6, 100.0] role-first plan on embedding evidence [63.7, 97.9]
+role-first 2025 techs with tasks 82 of 86 tasks 178 roles direct 32
+  projected: knee 1500000.0 HC 84.4 TC 95.3 9 shared 4 ['IN-WRL-002', 'PD-WRL-001', 'DD-WRL-005', 'IO-WRL-005', 'OG-WRL-005', 'IN-WRL-001', 'PD-WRL-003', 'IO-WRL-006', 'PD-WRL-006'] | at embedding budget ['IN-WRL-002', 'PD-WRL-001', 'DD-WRL-005', 'IO-WRL-005', 'OG-WRL-005', 'IN-WRL-001', 'PD-WRL-003', 'IO-WRL-006', 'PD-WRL-006', 'IO-WRL-007', 'DD-WRL-003'] 6
+  direct: knee 1500000.0 HC 79.6 TC 95.3 9 shared 4 ['PD-WRL-003', 'PD-WRL-001', 'IN-WRL-002', 'IO-WRL-005', 'IN-WRL-001', 'DD-WRL-005', 'OG-WRL-005', 'IO-WRL-006', 'PD-WRL-002'] | at embedding budget ['PD-WRL-003', 'PD-WRL-001', 'IN-WRL-002', 'IO-WRL-005', 'IN-WRL-001', 'DD-WRL-005', 'OG-WRL-005', 'IO-WRL-006', 'PD-WRL-002', 'DD-WRL-003', 'IO-WRL-007'] 6
+  embedding plan on role-first evidence [75.4, 94.2] role-first plan on embedding evidence [70.5, 97.7]
+(2024, 'A') | crosswalk only: 1.50 n=9 HC=73.0 lost=['OG-WRL-008', 'OG-WRL-017'] added=['IO-WRL-007', 'PD-WRL-006'] | +25% on proxies: 1.25 n=7 lost=['DD-WRL-003', 'OG-WRL-017'] added=[]
+(2024, 'B') | crosswalk only: 1.50 n=9 HC=71.9 lost=['DD-WRL-003', 'OG-WRL-008', 'OG-WRL-017'] added=['PD-WRL-002'] | +25% on proxies: 1.50 n=9 lost=['DD-WRL-003', 'OG-WRL-017'] added=[]
+(2024, 'C') | crosswalk only: 1.75 n=10 HC=75.8 lost=['OG-WRL-008', 'OG-WRL-017'] added=['OG-WRL-014'] | +25% on proxies: 1.50 n=9 lost=['DD-WRL-003', 'OG-WRL-017'] added=[]
+(2025, 'A') | crosswalk only: 1.75 n=10 HC=78.8 lost=['OG-WRL-008', 'OG-WRL-017'] added=['OG-WRL-014'] | +25% on proxies: 2.00 n=12 lost=[] added=['OG-WRL-014']
+(2025, 'B') | crosswalk only: 1.75 n=10 HC=78.4 lost=['OG-WRL-008', 'OG-WRL-017'] added=['OG-WRL-014'] | +25% on proxies: 2.00 n=12 lost=[] added=['OG-WRL-014']
+(2025, 'C') | crosswalk only: 1.75 n=10 HC=79.2 lost=['OG-WRL-008', 'OG-WRL-017'] added=['OG-WRL-014'] | +25% on proxies: 2.00 n=12 lost=[] added=['OG-WRL-014']
+       cfg                                        case       knee   n         HC  shared                                                                                                                                 roles  fix_n     fix_HC  fix_shared                                                                                                                 fix_roles
+0   2024-A  d=2 for the 7 Protection and Defense roles  1500000.0   8  74.773473       8                                      [IN-WRL-002, OG-WRL-008, IO-WRL-005, IO-WRL-004, IO-WRL-006, PD-WRL-005, DD-WRL-003, OG-WRL-017]      8  74.773473           8                          [IN-WRL-002, OG-WRL-008, IO-WRL-005, IO-WRL-004, IO-WRL-006, PD-WRL-005, DD-WRL-003, OG-WRL-017]
+1   2024-A          d=2 for PD and Investigation roles  1500000.0   7  73.238118       7                                                  [OG-WRL-008, IN-WRL-002, IO-WRL-005, IO-WRL-004, IO-WRL-006, PD-WRL-005, DD-WRL-003]      7  73.238118           7                                      [OG-WRL-008, IN-WRL-002, IO-WRL-005, IO-WRL-004, IO-WRL-006, PD-WRL-005, DD-WRL-003]
+2   2024-A                     d=2 for all added roles  1500000.0   5  64.969752       5                                                                          [IN-WRL-002, PD-WRL-005, OG-WRL-008, IO-WRL-005, OG-WRL-017]      5  64.969752           5                                                              [IN-WRL-002, PD-WRL-005, OG-WRL-008, IO-WRL-005, OG-WRL-017]
+3   2024-A                     d=3 for all added roles  2250000.0   5  67.198926       5                                                                          [IN-WRL-002, PD-WRL-005, OG-WRL-008, IO-WRL-005, IO-WRL-006]      3  58.932136           3                                                                                      [IN-WRL-002, PD-WRL-005, OG-WRL-008]
+12  2025-A  d=2 for the 7 Protection and Defense roles  1750000.0  10  78.907070      10              [IN-WRL-002, IO-WRL-005, OG-WRL-008, DD-WRL-003, OG-WRL-017, IO-WRL-007, IO-WRL-004, IO-WRL-006, PD-WRL-005, DD-WRL-008]     10  78.907070          10  [IN-WRL-002, IO-WRL-005, OG-WRL-008, DD-WRL-003, OG-WRL-017, IO-WRL-007, IO-WRL-004, IO-WRL-006, PD-WRL-005, DD-WRL-008]
+13  2025-A          d=2 for PD and Investigation roles  2000000.0  11  80.164468      10  [IO-WRL-005, OG-WRL-008, IN-WRL-002, DD-WRL-003, OG-WRL-017, IO-WRL-007, IO-WRL-004, IO-WRL-006, PD-WRL-005, DD-WRL-008, IO-WRL-002]      9  75.973534           9              [IO-WRL-005, OG-WRL-008, IN-WRL-002, DD-WRL-003, OG-WRL-017, IO-WRL-007, IO-WRL-004, IO-WRL-006, PD-WRL-005]
+14  2025-A                     d=2 for all added roles  2000000.0   6  70.632683       6                                                              [IN-WRL-002, IO-WRL-005, OG-WRL-008, PD-WRL-005, PD-WRL-001, DD-WRL-003]      5  66.491170           5                                                              [IN-WRL-002, IO-WRL-005, OG-WRL-008, PD-WRL-005, PD-WRL-001]
+15  2025-A                     d=3 for all added roles  2250000.0   5  66.491170       5                                                                          [IN-WRL-002, IO-WRL-005, OG-WRL-008, PD-WRL-005, PD-WRL-001]      4  59.189531           4                                                                          [IN-WRL-002, IO-WRL-005, OG-WRL-008, OG-WRL-017]
+         knee_med         p5        p95    n  nmin  nmax         HC        HC5       HC95  shared
+cfg                                                                                              
+2024-A  1500000.0  1250000.0  2250000.0  7.0     3    13  69.643263  62.871953  76.176144   5.117
+2024-B  1500000.0  1250000.0  2250000.0  7.0     4    11  69.236978  63.518193  75.115852   5.578
+2024-C  1500000.0  1250000.0  2250000.0  7.0     3    12  69.714261  63.266738  76.287580   5.567
+2025-A  1750000.0  1250000.0  2500000.0  8.0     4    14  72.013566  64.091065  79.245231   6.259
+2025-B  1750000.0  1250000.0  2500000.0  8.0     4    13  71.905095  64.909058  78.771045   6.242
+2025-C  1750000.0  1250000.0  2500000.0  8.0     4    13  72.432863  64.878524  79.676947   6.346
+2024-A {'OG-WRL-008': 0.994, 'PD-WRL-005': 0.982, 'IN-WRL-002': 0.796, 'IO-WRL-005': 0.616, 'IO-WRL-006': 0.49, 'PD-WRL-002': 0.406, 'PD-WRL-001': 0.351, 'IO-WRL-004': 0.327, 'DD-WRL-003': 0.323, 'IO-WRL-007': 0.289, 'PD-WRL-006': 0.24, 'OG-WRL-017': 0.238, 'IN-WRL-001': 0.215, 'OG-WRL-014': 0.137}
+2024-B {'OG-WRL-008': 0.998, 'PD-WRL-005': 0.982, 'IN-WRL-002': 0.77, 'IO-WRL-005': 0.613, 'IO-WRL-006': 0.43, 'PD-WRL-002': 0.384, 'IN-WRL-001': 0.357, 'PD-WRL-001': 0.348, 'IO-WRL-004': 0.332, 'OG-WRL-017': 0.277, 'DD-WRL-003': 0.271, 'IO-WRL-007': 0.265, 'PD-WRL-006': 0.2, 'DD-WRL-002': 0.177}
+2024-C {'OG-WRL-008': 1.0, 'PD-WRL-005': 0.985, 'IN-WRL-002': 0.746, 'IO-WRL-005': 0.616, 'IO-WRL-006': 0.462, 'PD-WRL-002': 0.404, 'PD-WRL-001': 0.353, 'IO-WRL-004': 0.339, 'IN-WRL-001': 0.334, 'DD-WRL-003': 0.29, 'OG-WRL-017': 0.285, 'IO-WRL-007': 0.274, 'OG-WRL-014': 0.258, 'PD-WRL-006': 0.157}
+2025-A {'IO-WRL-005': 0.947, 'IN-WRL-002': 0.911, 'OG-WRL-008': 0.765, 'PD-WRL-005': 0.7, 'PD-WRL-001': 0.598, 'IO-WRL-007': 0.533, 'DD-WRL-003': 0.479, 'OG-WRL-017': 0.355, 'IO-WRL-004': 0.337, 'DD-WRL-008': 0.325, 'PD-WRL-002': 0.317, 'IO-WRL-006': 0.309, 'OG-WRL-014': 0.275, 'DD-WRL-005': 0.222}
+2025-B {'IN-WRL-002': 0.897, 'IO-WRL-005': 0.868, 'OG-WRL-008': 0.854, 'PD-WRL-005': 0.817, 'PD-WRL-001': 0.563, 'IO-WRL-007': 0.53, 'DD-WRL-003': 0.407, 'OG-WRL-017': 0.384, 'PD-WRL-002': 0.355, 'DD-WRL-008': 0.31, 'IO-WRL-004': 0.307, 'IO-WRL-006': 0.305, 'OG-WRL-014': 0.296, 'DD-WRL-005': 0.222}
+2025-C {'IN-WRL-002': 0.912, 'IO-WRL-005': 0.866, 'OG-WRL-008': 0.818, 'PD-WRL-005': 0.715, 'PD-WRL-001': 0.617, 'IO-WRL-007': 0.553, 'DD-WRL-003': 0.493, 'OG-WRL-017': 0.375, 'PD-WRL-002': 0.34, 'IO-WRL-004': 0.339, 'IO-WRL-006': 0.339, 'DD-WRL-008': 0.319, 'OG-WRL-014': 0.306, 'DD-WRL-005': 0.236}
+                  knee         p5        p95     n   jacc     j5      h5     h95
+cfg    rho                                                                      
+2024-A 0.00  1500000.0  1250000.0  1750000.0   9.0  0.716  0.500  73.881  78.431
+       0.50  1500000.0  1250000.0  1750000.0   9.0  0.741  0.545  70.579  81.665
+       0.80  1500000.0  1250000.0  1750000.0   8.0  0.754  0.556  68.350  83.764
+       0.95  1500000.0  1250000.0  1750000.0   8.0  0.776  0.556  68.269  84.551
+2024-B 0.00  1500000.0  1250000.0  1750000.0   9.0  0.682  0.500  76.869  81.331
+       0.50  1500000.0  1250000.0  1750000.0   8.0  0.709  0.528  73.253  85.592
+       0.80  1500000.0  1250000.0  1750000.0   8.0  0.753  0.571  71.976  86.354
+       0.95  1500000.0  1250000.0  2000000.0   8.0  0.782  0.611  71.976  87.676
+2024-C 0.00  1500000.0  1250000.0  2000000.0   9.0  0.700  0.500  77.723  82.026
+       0.50  1500000.0  1250000.0  2000000.0   9.0  0.718  0.538  74.395  86.643
+       0.80  1500000.0  1250000.0  2000000.0   9.0  0.747  0.583  72.890  88.099
+       0.95  1500000.0  1250000.0  2000000.0   9.0  0.769  0.583  72.890  88.324
+2025-A 0.00  1750000.0  1500000.0  2000000.0  11.0  0.776  0.571  78.085  82.917
+       0.50  1750000.0  1500000.0  2250000.0  11.0  0.799  0.635  74.833  87.030
+       0.80  1750000.0  1500000.0  2250000.0  11.0  0.816  0.636  72.880  88.725
+       0.95  1750000.0  1500000.0  2250000.0  11.0  0.816  0.636  72.880  88.799
+2025-B 0.00  1750000.0  1500000.0  2250000.0  11.0  0.746  0.571  77.367  82.844
+       0.50  1750000.0  1500000.0  2250000.0  11.0  0.784  0.615  74.088  86.806
+       0.80  1750000.0  1500000.0  2250000.0  11.0  0.803  0.635  72.603  87.258
+       0.95  1750000.0  1500000.0  2250000.0  11.0  0.805  0.635  71.081  89.006
+2025-C 0.00  1750000.0  1500000.0  2250000.0  11.0  0.751  0.571  78.146  83.448
+       0.50  1750000.0  1500000.0  2250000.0  11.0  0.769  0.583  74.565  87.036
+       0.80  1750000.0  1500000.0  2250000.0  11.0  0.799  0.583  72.745  88.880
+       0.95  1750000.0  1500000.0  2250000.0  11.0  0.806  0.635  72.745  89.402
+2024-A 0 {'OG-WRL-008': 1.0, 'IO-WRL-005': 1.0, 'PD-WRL-005': 1.0, 'IN-WRL-002': 1.0, 'IO-WRL-006': 0.95, 'IO-WRL-004': 0.86, 'PD-WRL-001': 0.74, 'DD-WRL-003': 0.52, 'PD-WRL-002': 0.36}
+2024-A 0.8 {'IN-WRL-002': 1.0, 'PD-WRL-005': 1.0, 'OG-WRL-008': 1.0, 'IO-WRL-005': 1.0, 'IO-WRL-006': 0.97, 'IO-WRL-004': 0.9, 'PD-WRL-001': 0.82, 'DD-WRL-003': 0.57, 'OG-WRL-017': 0.47}
+2024-A 0.95 {'IN-WRL-002': 1.0, 'PD-WRL-005': 1.0, 'OG-WRL-008': 1.0, 'IO-WRL-005': 1.0, 'IO-WRL-006': 0.95, 'IO-WRL-004': 0.91, 'PD-WRL-001': 0.8, 'DD-WRL-003': 0.56, 'OG-WRL-017': 0.51}
+2024-B 0 {'OG-WRL-008': 1.0, 'PD-WRL-005': 1.0, 'IO-WRL-005': 1.0, 'IN-WRL-002': 0.99, 'IO-WRL-006': 0.92, 'IO-WRL-004': 0.68, 'PD-WRL-001': 0.57, 'IN-WRL-001': 0.57, 'PD-WRL-002': 0.4}
+2024-B 0.8 {'IN-WRL-002': 1.0, 'PD-WRL-005': 1.0, 'OG-WRL-008': 1.0, 'IO-WRL-005': 1.0, 'IO-WRL-006': 0.95, 'IO-WRL-004': 0.86, 'IN-WRL-001': 0.68, 'PD-WRL-001': 0.65, 'OG-WRL-017': 0.36}
+2024-B 0.95 {'IN-WRL-002': 1.0, 'PD-WRL-005': 1.0, 'OG-WRL-008': 1.0, 'IO-WRL-005': 1.0, 'IO-WRL-006': 0.97, 'IO-WRL-004': 0.88, 'IN-WRL-001': 0.71, 'PD-WRL-001': 0.6, 'OG-WRL-017': 0.36}
+2024-C 0 {'IN-WRL-002': 1.0, 'OG-WRL-008': 1.0, 'PD-WRL-005': 1.0, 'IO-WRL-005': 1.0, 'IO-WRL-006': 0.95, 'IO-WRL-004': 0.75, 'PD-WRL-001': 0.66, 'IN-WRL-001': 0.53, 'DD-WRL-003': 0.45}
+2024-C 0.8 {'OG-WRL-008': 1.0, 'PD-WRL-005': 1.0, 'IO-WRL-005': 1.0, 'IN-WRL-002': 1.0, 'IO-WRL-006': 0.98, 'IO-WRL-004': 0.87, 'PD-WRL-001': 0.76, 'IN-WRL-001': 0.62, 'OG-WRL-017': 0.54}
+2024-C 0.95 {'IN-WRL-002': 1.0, 'PD-WRL-005': 1.0, 'OG-WRL-008': 1.0, 'IO-WRL-005': 1.0, 'IO-WRL-006': 0.98, 'IO-WRL-004': 0.94, 'PD-WRL-001': 0.76, 'IN-WRL-001': 0.66, 'OG-WRL-017': 0.56}
+2025-A 0 {'OG-WRL-008': 1.0, 'IO-WRL-005': 1.0, 'PD-WRL-005': 1.0, 'IN-WRL-002': 1.0, 'PD-WRL-001': 0.99, 'IO-WRL-007': 0.91, 'OG-WRL-017': 0.89, 'DD-WRL-003': 0.88, 'IO-WRL-004': 0.7}
+2025-A 0.8 {'IN-WRL-002': 1.0, 'PD-WRL-005': 1.0, 'OG-WRL-008': 1.0, 'IO-WRL-005': 1.0, 'PD-WRL-001': 1.0, 'DD-WRL-003': 1.0, 'IO-WRL-007': 0.99, 'OG-WRL-017': 0.97, 'IO-WRL-004': 0.77}
+2025-A 0.95 {'IN-WRL-002': 1.0, 'IO-WRL-005': 1.0, 'OG-WRL-008': 1.0, 'PD-WRL-005': 1.0, 'PD-WRL-001': 1.0, 'DD-WRL-003': 1.0, 'IO-WRL-007': 1.0, 'OG-WRL-017': 0.98, 'IO-WRL-004': 0.83}
+132.1261887550354
+2024-A d=2 for the 7 Protection and Defense roles lost ['PD-WRL-001'] added []
+2024-A d=2 for PD and Investigation roles lost ['OG-WRL-017', 'PD-WRL-001'] added []
+2024-A d=2 for all added roles lost ['DD-WRL-003', 'IO-WRL-004', 'IO-WRL-006', 'PD-WRL-001'] added []
+2024-A d=3 for all added roles lost ['DD-WRL-003', 'IO-WRL-004', 'OG-WRL-017', 'PD-WRL-001'] added []
+2024-B d=2 for the 7 Protection and Defense roles lost ['PD-WRL-001'] added ['DD-WRL-002', 'IN-WRL-001']
+2024-B d=2 for PD and Investigation roles lost ['PD-WRL-001'] added ['DD-WRL-002']
+2024-B d=2 for all added roles lost ['DD-WRL-003', 'IO-WRL-004', 'IO-WRL-006', 'OG-WRL-017', 'PD-WRL-001'] added ['IN-WRL-001']
+2024-B d=3 for all added roles lost ['DD-WRL-003', 'IO-WRL-004', 'OG-WRL-017', 'PD-WRL-001'] added []
+2024-C d=2 for the 7 Protection and Defense roles lost ['PD-WRL-001'] added ['IN-WRL-001', 'IO-WRL-002']
+2024-C d=2 for PD and Investigation roles lost ['PD-WRL-001'] added ['IO-WRL-002']
+2024-C d=2 for all added roles lost ['DD-WRL-003', 'IO-WRL-004', 'IO-WRL-006', 'OG-WRL-017', 'PD-WRL-001'] added ['IN-WRL-001']
+2024-C d=3 for all added roles lost ['DD-WRL-003', 'IO-WRL-004', 'OG-WRL-017', 'PD-WRL-001'] added []
+IR tasks retrieved 9 already covered by plan 4 marginal HC 1.3408899962706755
+IR covered by initial 1 IR alone gain/100k 2.9571201830800247 IO-005 6.975109964851909
+static size on accepted (44.45375782424333, 21.05263157894737)
+2024-A                               set  top10_shared  fix_n  fix_shared                                                                                                       fix_sel
+0  labelled techniques, all pairs             6      9           7  [IN-WRL-002, PD-WRL-005, IO-WRL-005, IO-WRL-006, OG-WRL-008, IO-WRL-004, IN-WRL-001, DD-WRL-003, IO-WRL-002]
+1             both judges, pass 1             6      6           5                                      [IN-WRL-002, IO-WRL-005, IO-WRL-004, PD-WRL-001, IO-WRL-002, IO-WRL-006]
+2             both judges, pass 2             6      8           5              [IN-WRL-002, IO-WRL-005, IO-WRL-004, PD-WRL-001, DD-WRL-008, IO-WRL-002, PD-WRL-006, PD-WRL-005]
+3        both judges, both passes             6      6           5                                      [IN-WRL-002, IO-WRL-005, IO-WRL-004, PD-WRL-001, IO-WRL-002, IO-WRL-006]
+4            either judge, pass 1             6      8           5              [IN-WRL-002, IO-WRL-005, IO-WRL-004, PD-WRL-001, PD-WRL-005, IO-WRL-002, PD-WRL-006, DD-WRL-008]
+2024-B                               set  top10_shared  fix_n  fix_shared                                                                                                                   fix_sel
+5  labelled techniques, all pairs             7     10           9  [IN-WRL-002, PD-WRL-005, IO-WRL-005, IO-WRL-006, IN-WRL-001, OG-WRL-008, DD-WRL-003, PD-WRL-001, IO-WRL-004, PD-WRL-004]
+6             both judges, pass 1             6      6           5                                                  [IN-WRL-002, IO-WRL-005, IO-WRL-004, PD-WRL-001, IO-WRL-002, IO-WRL-006]
+7             both judges, pass 2             6      9           7              [IN-WRL-002, IO-WRL-005, IO-WRL-004, PD-WRL-001, DD-WRL-008, PD-WRL-006, IO-WRL-002, PD-WRL-005, IO-WRL-006]
+8        both judges, both passes             6      6           5                                                  [IN-WRL-002, IO-WRL-005, IO-WRL-004, PD-WRL-001, IO-WRL-002, IO-WRL-006]
+9            either judge, pass 1             6     10           7  [IN-WRL-002, IO-WRL-005, IO-WRL-004, PD-WRL-001, PD-WRL-005, PD-WRL-006, IO-WRL-002, DD-WRL-008, IO-WRL-006, PD-WRL-007]
+2024-C                                set  top10_shared  fix_n  fix_shared                                                                                                                               fix_sel
+10  labelled techniques, all pairs             7     11           9  [IN-WRL-002, PD-WRL-005, IO-WRL-005, IO-WRL-006, IN-WRL-001, DD-WRL-003, OG-WRL-008, IO-WRL-004, IO-WRL-002, PD-WRL-001, IO-WRL-007]
+11             both judges, pass 1             6      7           5                                                  [IN-WRL-002, IO-WRL-005, IO-WRL-004, PD-WRL-001, IO-WRL-002, IO-WRL-006, OG-WRL-014]
+12             both judges, pass 2             6     10           7              [IN-WRL-002, IO-WRL-005, IO-WRL-004, PD-WRL-001, DD-WRL-008, PD-WRL-006, IO-WRL-002, PD-WRL-005, IO-WRL-006, OG-WRL-014]
+13        both judges, both passes             6      7           5                                                  [IN-WRL-002, IO-WRL-005, IO-WRL-004, PD-WRL-001, IO-WRL-002, IO-WRL-006, OG-WRL-014]
+14            either judge, pass 1             6     10           7              [IN-WRL-002, IO-WRL-005, IO-WRL-004, PD-WRL-001, PD-WRL-005, PD-WRL-006, IO-WRL-002, DD-WRL-008, IO-WRL-006, PD-WRL-007]
+{2024: ['IN-WRL-002', 'IO-WRL-005', 'PD-WRL-001'], 2025: ['IN-WRL-002', 'IO-WRL-005', 'IO-WRL-006', 'PD-WRL-001']}
+       cfg  techs  techs_with_pair  pairs  fix_shared  fix_n                                                                               fix_sel
+1   2024-A     19                6     19           5      6              [IN-WRL-002, IO-WRL-005, IO-WRL-004, PD-WRL-001, IO-WRL-002, IO-WRL-006]
+6   2024-B     19                6     19           5      6              [IN-WRL-002, IO-WRL-005, IO-WRL-004, PD-WRL-001, IO-WRL-002, IO-WRL-006]
+11  2024-C     19                6     20           5      7  [IN-WRL-002, IO-WRL-005, IO-WRL-004, PD-WRL-001, IO-WRL-002, IO-WRL-006, OG-WRL-014]
+16  2025-A     38               10     34           4      5                          [IN-WRL-002, IO-WRL-005, IO-WRL-004, PD-WRL-001, IO-WRL-002]
+21  2025-B     38               10     34           4      5                          [IN-WRL-002, IO-WRL-005, IO-WRL-004, PD-WRL-001, IO-WRL-002]
+26  2025-C     38               10     35           4      6              [IN-WRL-002, IO-WRL-005, IO-WRL-004, PD-WRL-001, IO-WRL-002, OG-WRL-014]

@@ -1,0 +1,24 @@
+row,onet,title,roles
+2,15-1212.00,Information Security Analysts,DD-WRL-001;DD-WRL-006;DD-WRL-007;PD-WRL-001;PD-WRL-002;PD-WRL-003;PD-WRL-005;PD-WRL-006;PD-WRL-007
+3,33-3021.00,Criminal Investigators and Special Agents,IN-WRL-001;IN-WRL-002
+4,33-3021.06,Intelligence Analysts,CE-WRL-007;CI-WRL-001;CI-WRL-002;CI-WRL-003;IN-WRL-001;CI-WRL-005
+5,19-4092.00,Forensic Science Technicians,IN-WRL-002;PD-WRL-001;PD-WRL-002
+6,13-2099.04,"Fraud Examiners, Investigators, and Analysts",IN-WRL-001;IN-WRL-002;PD-WRL-002;PD-WRL-003;PD-WRL-005;PD-WRL-006
+7,15-1232.00,Computer User Support Specialists,IO-WRL-003;IO-WRL-007
+8,15-1242.00,Database Administrators,DD-WRL-001;DD-WRL-006;IO-WRL-002
+9,15-1231.00,Computer Network Support Specialists,IO-WRL-004;IO-WRL-005;IO-WRL-007
+10,15-1244.00,Network and Computer Systems Administrators,DD-WRL-002;DD-WRL-006;IO-WRL-004;IO-WRL-005
+11,15-1211.00,Computer Systems Analysts,DD-WRL-001;DD-WRL-006;IO-WRL-002;IO-WRL-004;IO-WRL-005;IO-WRL-006
+12,15-1299.09,Information Technology Project Managers,OG-WRL-002;OG-WRL-007;OG-WRL-009;OG-WRL-010;OG-WRL-011;OG-WRL-014;OG-WRL-015
+13,11-3021.00,Computer and Information Systems Managers,IO-WRL-005;OG-WRL-001;OG-WRL-002;OG-WRL-007;OG-WRL-009;OG-WRL-010;OG-WRL-011;OG-WRL-012;OG-WRL-013;OG-WRL-014;OG-WRL-015;PD-WRL-004
+14,15-1253.00,Software and Quality Assurance Engineers and Testers,DD-WRL-003;DD-WRL-005;DD-WRL-007
+15,15-1299.08,Computer Systems Engineers/Architects,DD-WRL-001;DD-WRL-002;DD-WRL-004;DD-WRL-006;DD-WRL-008
+16,15-1241.00,Computer Network Architects,DD-WRL-001;DD-WRL-002;DD-WRL-004;DD-WRL-008;IO-WRL-004;IO-WRL-005
+17,15-1221.00,Computer and Information Research Scientists,DD-WRL-001;DD-WRL-003;DD-WRL-004;DD-WRL-008
+18,15-1299.01,Web Administrators,IO-WRL-005;PD-WRL-003
+19,15-1299.02,Geographic Information Systems Technologists and Technicians,CE-WRL-006;CI-WRL-001;IO-WRL-001
+20,15-1299.03,Document Management Specialists,IO-WRL-003
+21,15-1299.04,Penetration Testers,CE-WRL-003;DD-WRL-005;PD-WRL-001;PD-WRL-007
+22,15-1299.05,Information Security Engineers,DD-WRL-001;DD-WRL-004;DD-WRL-006;IO-WRL-006;PD-WRL-001;PD-WRL-003;PD-WRL-004
+23,15-1299.06,Digital Forensics Analysts,IN-WRL-002;OG-WRL-006;PD-WRL-001;PD-WRL-002
+24,15-1243.00,Database Architects,DD-WRL-001;DD-WRL-002;DD-WRL-004;DD-WRL-006;IO-WRL-002;IO-WRL-005

@@ -4,7 +4,9 @@ The root `LICENSE` applies to the original software code and accompanying
 documentation authored for this project by José A Montenegro Montes and Ruben
 Rios. It does not grant rights to third-party source data or documents included
 for research reproducibility, including NICE Framework components, MITRE
-ATT&CK STIX data, and ENISA-derived mappings. These materials retain their original
+ATT&CK STIX data, ENISA-derived mappings, the wage and employer cost statistics of
+the U.S. Bureau of Labor Statistics, and the extract of the ETO-CSET NICE-O*NET
+Crosswalk, which is licensed under CC BY-NC 4.0. These materials retain their original
 terms. They are incorporated here to make the archived inputs and downstream
 results reproducible, not to relicense or endorse the project.
 
@@ -19,5 +21,5 @@ rights. Some downstream CSVs and judge samples reproduce portions of NICE and
 ATT&CK text; their source terms continue to apply to those fields.
 
 Archived model and judge outputs are research artifacts. Their inclusion in
-the draft package does not imply that third-party model weights are included
+the package does not imply that third-party model weights are included
 or relicensed. The package does not contain model weights.

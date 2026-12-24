@@ -1,0 +1,10 @@
+judge,labels,pairs,NOT_RELEVANT,RELEVANT,UNCERTAIN
+GPT-5.6 Sol,screening,1048,298,335,415
+GPT,"prompt 1, first pass",1048,504,78,466
+GPT,"prompt 1, second pass",1048,472,86,490
+GPT,"prompt 2, same pairs",1048,443,292,313
+GPT,"prompt 2, 305 further pairs",305,137,48,120
+Claude,"prompt 1, first pass",1048,678,56,314
+Claude,"prompt 1, second pass",1048,581,129,338
+Claude,"prompt 2, same pairs",1048,328,349,371
+Claude,"prompt 2, 305 further pairs",305,111,94,100

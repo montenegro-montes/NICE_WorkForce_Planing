@@ -1,0 +1,9 @@
+You are assessing pairs formed by a MITRE ATT&CK technique and a NICE Framework Task. Judge each row on its own, using only the technique description and the Task description in that row.
+
+Assign exactly one label to every row:
+
+RELEVANT: there is a direct operational relationship. The Task could contribute to the prevention, detection, investigation, response, or recovery activities associated with the technique.
+UNCERTAIN: the relationship is plausible but indirect or context-dependent, and could not be considered operationally relevant without additional information.
+NOT_RELEVANT: there is no sufficiently direct operational relationship.
+
+Return a CSV with the columns id,label, one line per row, in the same order as the input. Do not add explanations. Do not add, skip, or merge rows. Do not use scripts, keyword rules, or similarity scores to decide the labels.

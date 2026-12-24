@@ -84,7 +84,8 @@ The τ/k sensitivity script writes its outputs under `scenario/output/analysis_r
 - The current layout contains identical mappings in `data/all_models/` and `scenario/output/all_models/`. Workforce reads the former and the pipeline reads the latter. Removing either copy requires updating its consumers first.
 - Coverage measures quantify coverage of the modeled NICE capabilities and retained ATT&CK–NICE associations; they are not measurements of real-world incident prevention.
 - The paper's semantic relevance audit uses model-assisted labels. Those labels are not human-expert ground truth. Interpret strict and inclusive relevance criteria separately.
-- The four README images are copied without modification from `latex/NICE_Framework/figures/`, using the figures referenced by `main.tex`. Include `docs/figures/` when publishing this README; the LaTeX drafts are not needed to display the images.
+- The four images in `docs/figures/` are the application screenshots of the paper, taken with the costs of `official_costs_v2/`.
+- The results in `scenario/output/` that depend on costs use `data/role_costs.csv`, the cost data of the first versions of the paper. The costs, budgets, and plans of the paper are in [official_costs_v2/](../official_costs_v2/).
 
 For the one-command downstream reproduction from stored mappings, see
 [REPRODUCE.md](../REPRODUCE.md).

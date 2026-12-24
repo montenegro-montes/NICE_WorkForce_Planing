@@ -1,0 +1,94 @@
+role_id,role_name,soc,title,onet,sheet_rows,A_PCT10,A_MEDIAN,A_PCT90,rationale
+DD-WRL-001,Cybersecurity Architecture,15-1211,Computer Systems Analysts,15-1211.00,11,67340,105850,167710,Archived crosswalk
+DD-WRL-001,Cybersecurity Architecture,15-1212,Information Security Analysts,15-1212.00,2,75090,129180,199850,Archived crosswalk
+DD-WRL-001,Cybersecurity Architecture,15-1221,Computer and Information Research Scientists,15-1221.00,17,82200,140300,230630,Archived crosswalk
+DD-WRL-001,Cybersecurity Architecture,15-1241,Computer Network Architects,15-1241.00,16,79900,134050,202680,Archived crosswalk
+DD-WRL-001,Cybersecurity Architecture,15-1242,Database Administrators,15-1242.00,8,60230,104620,163320,Archived crosswalk
+DD-WRL-001,Cybersecurity Architecture,15-1243,Database Architects,15-1243.00,24,86240,139500,204000,Archived crosswalk
+DD-WRL-001,Cybersecurity Architecture,15-1299,"Computer Occupations, All Other",15-1299.08;15-1299.05,15;22,55940,116580,188470,Archived crosswalk
+DD-WRL-002,Enterprise Architecture,15-1241,Computer Network Architects,15-1241.00,16,79900,134050,202680,Archived crosswalk
+DD-WRL-002,Enterprise Architecture,15-1243,Database Architects,15-1243.00,24,86240,139500,204000,Archived crosswalk
+DD-WRL-002,Enterprise Architecture,15-1244,Network and Computer Systems Administrators,15-1244.00,10,62640,99130,155050,Archived crosswalk
+DD-WRL-002,Enterprise Architecture,15-1299,"Computer Occupations, All Other",15-1299.08,15,55940,116580,188470,Archived crosswalk
+DD-WRL-003,Secure Software Development,15-1221,Computer and Information Research Scientists,15-1221.00,17,82200,140300,230630,Archived crosswalk
+DD-WRL-003,Secure Software Development,15-1253,Software Quality Assurance Analysts and Testers,15-1253.00,14,61440,104300,167010,Archived crosswalk
+DD-WRL-004,Secure Systems Development,15-1221,Computer and Information Research Scientists,15-1221.00,17,82200,140300,230630,Archived crosswalk
+DD-WRL-004,Secure Systems Development,15-1241,Computer Network Architects,15-1241.00,16,79900,134050,202680,Archived crosswalk
+DD-WRL-004,Secure Systems Development,15-1243,Database Architects,15-1243.00,24,86240,139500,204000,Archived crosswalk
+DD-WRL-004,Secure Systems Development,15-1299,"Computer Occupations, All Other",15-1299.08;15-1299.05,15;22,55940,116580,188470,Archived crosswalk
+DD-WRL-005,Software Security Assessment,15-1253,Software Quality Assurance Analysts and Testers,15-1253.00,14,61440,104300,167010,Archived crosswalk
+DD-WRL-005,Software Security Assessment,15-1299,"Computer Occupations, All Other",15-1299.04,21,55940,116580,188470,Archived crosswalk
+DD-WRL-006,Systems Requirements Planning,15-1211,Computer Systems Analysts,15-1211.00,11,67340,105850,167710,Archived crosswalk
+DD-WRL-006,Systems Requirements Planning,15-1212,Information Security Analysts,15-1212.00,2,75090,129180,199850,Archived crosswalk
+DD-WRL-006,Systems Requirements Planning,15-1242,Database Administrators,15-1242.00,8,60230,104620,163320,Archived crosswalk
+DD-WRL-006,Systems Requirements Planning,15-1243,Database Architects,15-1243.00,24,86240,139500,204000,Archived crosswalk
+DD-WRL-006,Systems Requirements Planning,15-1244,Network and Computer Systems Administrators,15-1244.00,10,62640,99130,155050,Archived crosswalk
+DD-WRL-006,Systems Requirements Planning,15-1299,"Computer Occupations, All Other",15-1299.08;15-1299.05,15;22,55940,116580,188470,Archived crosswalk
+DD-WRL-007,Systems Testing and Evaluation,15-1212,Information Security Analysts,15-1212.00,2,75090,129180,199850,Archived crosswalk
+DD-WRL-007,Systems Testing and Evaluation,15-1253,Software Quality Assurance Analysts and Testers,15-1253.00,14,61440,104300,167010,Archived crosswalk
+DD-WRL-008,Technology Research and Development,15-1221,Computer and Information Research Scientists,15-1221.00,17,82200,140300,230630,Archived crosswalk
+DD-WRL-008,Technology Research and Development,15-1241,Computer Network Architects,15-1241.00,16,79900,134050,202680,Archived crosswalk
+DD-WRL-008,Technology Research and Development,15-1299,"Computer Occupations, All Other",15-1299.08,15,55940,116580,188470,Archived crosswalk
+DD-WRL-009,Operational Technology (OT) Cybersecurity Engineering,15-1212,Information Security Analysts,,,75090,129180,199850,Protect industrial systems against cyber risks. The occupation omits OT engineering specialization.
+IN-WRL-001,Cybercrime Investigation,13-2099,"Financial Specialists, All Other",13-2099.04,6,48460,81100,151490,Archived crosswalk
+IN-WRL-001,Cybercrime Investigation,33-3021,Detectives and Criminal Investigators,33-3021.00;33-3021.06,3;4,55390,93790,160540,Archived crosswalk
+IN-WRL-002,Digital Evidence Analysis,13-2099,"Financial Specialists, All Other",13-2099.04,6,48460,81100,151490,Archived crosswalk
+IN-WRL-002,Digital Evidence Analysis,15-1299,"Computer Occupations, All Other",15-1299.06,23,55940,116580,188470,Archived crosswalk
+IN-WRL-002,Digital Evidence Analysis,19-4092,Forensic Science Technicians,19-4092.00,5,48250,72060,117250,Archived crosswalk
+IN-WRL-002,Digital Evidence Analysis,33-3021,Detectives and Criminal Investigators,33-3021.00,3,55390,93790,160540,Archived crosswalk
+IO-WRL-001,Data Analysis,15-1299,"Computer Occupations, All Other",15-1299.02,19,55940,116580,188470,Archived crosswalk
+IO-WRL-002,Database Administration,15-1211,Computer Systems Analysts,15-1211.00,11,67340,105850,167710,Archived crosswalk
+IO-WRL-002,Database Administration,15-1242,Database Administrators,15-1242.00,8,60230,104620,163320,Archived crosswalk
+IO-WRL-002,Database Administration,15-1243,Database Architects,15-1243.00,24,86240,139500,204000,Archived crosswalk
+IO-WRL-003,Knowledge Management,15-1232,Computer User Support Specialists,15-1232.00,7,40980,61860,100540,Archived crosswalk
+IO-WRL-003,Knowledge Management,15-1299,"Computer Occupations, All Other",15-1299.03,20,55940,116580,188470,Archived crosswalk
+IO-WRL-004,Network Operations,15-1211,Computer Systems Analysts,15-1211.00,11,67340,105850,167710,Archived crosswalk
+IO-WRL-004,Network Operations,15-1231,Computer Network Support Specialists,15-1231.00,9,47120,76220,127780,Archived crosswalk
+IO-WRL-004,Network Operations,15-1241,Computer Network Architects,15-1241.00,16,79900,134050,202680,Archived crosswalk
+IO-WRL-004,Network Operations,15-1244,Network and Computer Systems Administrators,15-1244.00,10,62640,99130,155050,Archived crosswalk
+IO-WRL-005,Systems Administration,15-1244,Network and Computer Systems Administrators,15-1244.00,10,62640,99130,155050,"Archived crosswalk, restricted. The crosswalk links seven occupations. Only Network and Computer Systems Administrators matches the role by name and duties."
+IO-WRL-006,Systems Security Analysis,15-1211,Computer Systems Analysts,15-1211.00,11,67340,105850,167710,Archived crosswalk
+IO-WRL-006,Systems Security Analysis,15-1299,"Computer Occupations, All Other",15-1299.05,22,55940,116580,188470,Archived crosswalk
+IO-WRL-007,Technical Support,15-1231,Computer Network Support Specialists,15-1231.00,9,47120,76220,127780,Archived crosswalk
+IO-WRL-007,Technical Support,15-1232,Computer User Support Specialists,15-1232.00,7,40980,61860,100540,Archived crosswalk
+OG-WRL-001,Communications Security (COMSEC) Management,11-3021,Computer and Information Systems Managers,11-3021.00,13,107550,175140,297510,Archived crosswalk
+OG-WRL-002,Cybersecurity Policy and Planning,11-3021,Computer and Information Systems Managers,11-3021.00,13,107550,175140,297510,Archived crosswalk
+OG-WRL-002,Cybersecurity Policy and Planning,15-1299,"Computer Occupations, All Other",15-1299.09,12,55940,116580,188470,Archived crosswalk
+OG-WRL-003,Cybersecurity Workforce Management,11-3121,Human Resources Managers,,,88200,149280,267810,Plan workforce needs and staffing policies. The occupation spans all HR functions.
+OG-WRL-004,Cybersecurity Curriculum Development,25-9031,Instructional Coordinators,,,47980,77440,121670,Design curricula and instructional materials. The occupation includes education outside cybersecurity.
+OG-WRL-005,Cybersecurity Instruction,13-1151,Training and Development Specialists,,,38760,69280,123250,Deliver workforce training. The occupation includes training outside cybersecurity.
+OG-WRL-006,Cybersecurity Legal Advice,23-1011,Lawyers,,,78360,159670,351600,Give legal advice on cybersecurity matters. The archived crosswalk links this role to digital forensics analysts. The occupation spans all fields of law.
+OG-WRL-007,Executive Cybersecurity Leadership,11-3021,Computer and Information Systems Managers,11-3021.00,13,107550,175140,297510,"Archived crosswalk, restricted. The crosswalk also links IT project managers, who fall in a residual occupation. Only the management occupation reflects executive responsibility."
+OG-WRL-008,Privacy Compliance,13-1041,Compliance Officers,,,48220,80730,133720,Assess compliance with privacy requirements. The occupation includes other regulatory domains.
+OG-WRL-009,Product Support Management,11-3021,Computer and Information Systems Managers,11-3021.00,13,107550,175140,297510,Archived crosswalk
+OG-WRL-009,Product Support Management,15-1299,"Computer Occupations, All Other",15-1299.09,12,55940,116580,188470,Archived crosswalk
+OG-WRL-010,Program Management,11-3021,Computer and Information Systems Managers,11-3021.00,13,107550,175140,297510,Archived crosswalk
+OG-WRL-010,Program Management,15-1299,"Computer Occupations, All Other",15-1299.09,12,55940,116580,188470,Archived crosswalk
+OG-WRL-011,Secure Project Management,11-3021,Computer and Information Systems Managers,11-3021.00,13,107550,175140,297510,Archived crosswalk
+OG-WRL-011,Secure Project Management,15-1299,"Computer Occupations, All Other",15-1299.09,12,55940,116580,188470,Archived crosswalk
+OG-WRL-012,Security Control Assessment,15-1212,Information Security Analysts,,,75090,129180,199850,Assess the security controls of systems. The archived crosswalk links this role only to information systems managers. The occupation covers other security duties.
+OG-WRL-013,Systems Authorization,15-1212,Information Security Analysts,,,75090,129180,199850,Review the security evidence that supports system authorization. The archived crosswalk links this role only to information systems managers. The occupation omits the formal authority to accept risk.
+OG-WRL-014,Systems Security Management,11-3021,Computer and Information Systems Managers,11-3021.00,13,107550,175140,297510,Archived crosswalk
+OG-WRL-014,Systems Security Management,15-1299,"Computer Occupations, All Other",15-1299.09,12,55940,116580,188470,Archived crosswalk
+OG-WRL-015,Technology Portfolio Management,11-3021,Computer and Information Systems Managers,11-3021.00,13,107550,175140,297510,Archived crosswalk
+OG-WRL-015,Technology Portfolio Management,15-1299,"Computer Occupations, All Other",15-1299.09,12,55940,116580,188470,Archived crosswalk
+OG-WRL-016,Technology Program Auditing,13-2011,Accountants and Auditors,,,56020,83680,144090,Audit programs and internal controls. The occupation also covers financial accounting.
+OG-WRL-017,Cybersecurity Supply Chain Risk Management,13-1081,Logisticians,,,50890,82320,133160,Coordinate supply chains and suppliers. The occupation omits cyber risk specialization.
+PD-WRL-001,Defensive Cybersecurity,15-1212,Information Security Analysts,15-1212.00,2,75090,129180,199850,Archived crosswalk
+PD-WRL-001,Defensive Cybersecurity,15-1299,"Computer Occupations, All Other",15-1299.04;15-1299.05;15-1299.06,21;22;23,55940,116580,188470,Archived crosswalk
+PD-WRL-001,Defensive Cybersecurity,19-4092,Forensic Science Technicians,19-4092.00,5,48250,72060,117250,Archived crosswalk
+PD-WRL-002,Digital Forensics,13-2099,"Financial Specialists, All Other",13-2099.04,6,48460,81100,151490,Archived crosswalk
+PD-WRL-002,Digital Forensics,15-1212,Information Security Analysts,15-1212.00,2,75090,129180,199850,Archived crosswalk
+PD-WRL-002,Digital Forensics,15-1299,"Computer Occupations, All Other",15-1299.06,23,55940,116580,188470,Archived crosswalk
+PD-WRL-002,Digital Forensics,19-4092,Forensic Science Technicians,19-4092.00,5,48250,72060,117250,Archived crosswalk
+PD-WRL-003,Incident Response,13-2099,"Financial Specialists, All Other",13-2099.04,6,48460,81100,151490,Archived crosswalk
+PD-WRL-003,Incident Response,15-1212,Information Security Analysts,15-1212.00,2,75090,129180,199850,Archived crosswalk
+PD-WRL-003,Incident Response,15-1299,"Computer Occupations, All Other",15-1299.01;15-1299.05,18;22,55940,116580,188470,Archived crosswalk
+PD-WRL-004,Infrastructure Support,11-3021,Computer and Information Systems Managers,11-3021.00,13,107550,175140,297510,Archived crosswalk
+PD-WRL-004,Infrastructure Support,15-1299,"Computer Occupations, All Other",15-1299.05,22,55940,116580,188470,Archived crosswalk
+PD-WRL-005,Insider Threat Analysis,13-2099,"Financial Specialists, All Other",13-2099.04,6,48460,81100,151490,Archived crosswalk
+PD-WRL-005,Insider Threat Analysis,15-1212,Information Security Analysts,15-1212.00,2,75090,129180,199850,Archived crosswalk
+PD-WRL-006,Threat Analysis,13-2099,"Financial Specialists, All Other",13-2099.04,6,48460,81100,151490,Archived crosswalk
+PD-WRL-006,Threat Analysis,15-1212,Information Security Analysts,15-1212.00,2,75090,129180,199850,Archived crosswalk
+PD-WRL-007,Vulnerability Analysis,15-1212,Information Security Analysts,15-1212.00,2,75090,129180,199850,Archived crosswalk
+PD-WRL-007,Vulnerability Analysis,15-1299,"Computer Occupations, All Other",15-1299.04,21,55940,116580,188470,Archived crosswalk

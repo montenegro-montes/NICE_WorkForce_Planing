@@ -1,5 +1,9 @@
 #!/usr/bin/env bash
 # Recompute downstream results from the archived Task and Work Role mappings.
+#
+# Stage 1 uses data/role_costs.csv, the cost data of the first versions of the paper.
+# Stage 2 uses the official cost data of official_costs_v2/. The costs, budgets, and
+# plans of the paper are those of stage 2.
 set -euo pipefail
 
 ROOT="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
@@ -50,6 +54,8 @@ if [[ "$ROOT/" == "$OUTPUT_DIR/"* ||
       "$OUTPUT_DIR" == "$DEFAULT_OUTPUT_DIR/analysis_results" ||
       "$OUTPUT_DIR" == "$DEFAULT_OUTPUT_DIR/latex_tables" ||
       "$OUTPUT_DIR" == "$ROOT/llm-annotation" ||
+      "$OUTPUT_DIR" == "$ROOT/official_costs_v2" ||
+      "$OUTPUT_DIR" == "$ROOT/official_costs_v2/"* ||
       "$OUTPUT_DIR" == "$ROOT/latex" ]]; then
     echo "Unsafe output directory: $OUTPUT_DIR" >&2
     exit 2
@@ -70,7 +76,7 @@ if [[ "$CLEAN" == true ]]; then
         rm -rf -- "$OUTPUT_DIR/$name"
     done
     for name in revision_analyses sensitivity_tau_k parameter_sensitivity \
-        consensus_42roles_rebuilt llm_judges; do
+        consensus_42roles_rebuilt llm_judges second_revision; do
         rm -rf -- "$OUTPUT_DIR/analysis_results/$name"
     done
     rm -f -- "$OUTPUT_DIR/analysis_results/reproduced_judge_metrics.csv" \
@@ -81,7 +87,10 @@ if [[ "$CLEAN" == true ]]; then
         rm -f -- "$OUTPUT_DIR/latex_tables/$name.tex"
     done
     if [[ "$CUSTOM_OUTPUT" == true ]]; then
+        rm -rf -- "$OUTPUT_DIR/official_costs"
         rm -f -- "$OUTPUT_DIR/.reproduce-output"
+    else
+        rm -rf -- "$ROOT/official_costs_v2/results" "$ROOT/official_costs_v2/work"
     fi
     echo "Removed regenerated results from $OUTPUT_DIR"
     exit 0
@@ -102,7 +111,7 @@ else
         echo "Creating Python 3.12 environment in $SCENARIO_DIR/.venv"
         python3.12 -m venv "$SCENARIO_DIR/.venv"
     fi
-    if ! "$PYTHON_BIN" -c 'import numpy, pandas, scipy, matplotlib, pulp, kneed' >/dev/null 2>&1; then
+    if ! "$PYTHON_BIN" -c 'import numpy, pandas, scipy, matplotlib, pulp, kneed, openpyxl' >/dev/null 2>&1; then
         echo "Installing the pinned dependencies from requirements-lock.txt"
         "$PYTHON_BIN" -m pip install -r "$ROOT/requirements-lock.txt"
         "$PYTHON_BIN" -m pip check
@@ -117,6 +126,9 @@ export PYTHON_BIN
 cd "$SCENARIO_DIR"
 export REPRODUCE_OUTPUT_DIR="$OUTPUT_DIR"
 for path in data/role_costs.csv data/v2-2-0_nf_components.json \
+    ../official_costs_v2/run.sh ../official_costs_v2/sources/oesm25nat.zip \
+    '5- analysis_results/second_revision/revision2_analyses.ipynb' \
+    ../llm-annotation/05_judges/judge_1048_pairs_embedding/prompt_variation/astra_A.csv \
     output/all_models/2024/tasks/scenario_tasks_2024_A_attack_bert.csv \
     output/all_models/2025/roles/enisa_roles_2025_C_attack_bert_details.csv \
     'output/analysis_results/attack_nice_embedding_variant_comparison/chatgpt 5.6/variant_comparison_candidates_evaluated.csv'; do
@@ -198,4 +210,30 @@ bash "$ROOT/llm-annotation/scripts/rebuild_consensus_42roles.sh" \
 "$PYTHON_BIN" "$ROOT/llm-annotation/scripts/recompute_judge_analyses.py"
 "$PYTHON_BIN" '5- analysis_results/render_paper_tables.py'
 
-echo "Downstream results and LaTeX tables regenerated in $OUTPUT_DIR"
+# Judge labels obtained with the second prompt (agreement, precision, consensus plan).
+PYTHONHASHSEED=0 "$PYTHON_BIN" '5- analysis_results/second_revision_analyses.py' \
+    --output-dir "$OUTPUT_DIR/analysis_results/second_revision"
+
+echo "Stage 1 finished. Stage 2: official cost data (progress is written to log files)"
+OFFICIAL_DIR="$ROOT/official_costs_v2"
+RUN_DIR="$OFFICIAL_DIR"
+if [[ "$CUSTOM_OUTPUT" == true ]]; then
+    # Run in a temporary copy, so that the archived results are not modified.
+    RUN_DIR="$(mktemp -d "$ROOT/.official_costs_run.XXXXXX")"
+    cp -R "$OFFICIAL_DIR/sources" "$OFFICIAL_DIR/run.sh" "$OFFICIAL_DIR"/*.py "$RUN_DIR/"
+fi
+if ! PREVIOUS_RESULTS_DIR="$OUTPUT_DIR" bash "$RUN_DIR/run.sh"; then
+    echo "The stage with the official cost data failed. See the log files in $RUN_DIR/results" >&2
+    exit 1
+fi
+OFFICIAL_RESULTS="$OFFICIAL_DIR/results"
+if [[ "$CUSTOM_OUTPUT" == true ]]; then
+    OFFICIAL_RESULTS="$OUTPUT_DIR/official_costs"
+    rm -rf -- "$OFFICIAL_RESULTS"
+    mv -- "$RUN_DIR/results" "$OFFICIAL_RESULTS"
+    cp -R "$RUN_DIR/data" "$OFFICIAL_RESULTS/data"
+    rm -rf -- "$RUN_DIR"
+fi
+
+echo "Cost-independent results and results with the previous costs: $OUTPUT_DIR"
+echo "Results of the paper with the official cost data: $OFFICIAL_RESULTS"

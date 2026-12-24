@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{Observed ranges for the Work Role breadth-effect analysis across the six ATTACK-BERT configurations (Ransomware 2024--2025; variants A--C).}
+\label{tab:work-role-breadth}
+\begin{tabular}{lcccc}
+\toprule
+Analysis & Direct $\rho$ / $\delta$ & Direct $p_{\mathrm{Holm}}$ & Partial $\rho$ & Partial $p_{\mathrm{Holm}}$ \\
+\midrule
+Ranking: $n_{tasks}$ vs. role score & [0.866, 0.947] & [1.61e-19, 5.31e-13] & [-0.130, 0.031] & [1.00e+00, 1.00e+00] \\
+Greedy selection order & [-0.733, -0.646] & [1.67e-05, 1.78e-04] & [-0.545, -0.216] & [1.96e-02, 3.46e-01] \\
+Marginal Hybrid Coverage gain & [0.663, 0.738] & [1.32e-05, 6.60e-05] & [0.221, 0.544] & [1.99e-02, 4.71e-01] \\
+Marginal ROWI & [0.646, 0.733] & [1.67e-05, 1.78e-04] & [0.216, 0.545] & [1.96e-02, 3.46e-01] \\
+Minimum entry budget & [-0.703, -0.605] & [4.32e-05, 7.77e-04] & [-0.380, -0.226] & [2.76e-01, 6.38e-01] \\
+Kneedle selected vs. non-selected: $n_{tasks}$ & [0.737, 0.774] & [1.14e-03, 1.44e-03] & -- & -- \\
+\bottomrule
+\end{tabular}
+\begin{flushleft}\footnotesize
+Ranges retain only observed values; each Holm-adjusted $p$ range corresponds to the effect estimate immediately preceding it. Partial rank correlations control for $n_{techniques}$ in the relevance ranking and for both $n_{techniques}$ and annual cost in the optimization analysis. Missing statistics are reported as NA in the CSV files. The term Work Role breadth effect is used descriptively and does not imply bias.
+\end{flushleft}
+\end{table}

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build a local, unpublished Zenodo draft from the research workspace."""
+"""Build the Zenodo package of the current version from the research workspace."""
 
 from __future__ import annotations
 
@@ -14,17 +14,20 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 DEST = ROOT / "zenodo_draft"
-ARCHIVE = DEST / "ciso-reproducibility-v1.1.0-DRAFT.zip"
+VERSION = "v1.2.0"
+# DOI reserved in Zenodo for this version.
+DOI = "10.5281/zenodo.25584656"
+ARCHIVE = DEST / f"ciso-reproducibility-{VERSION}.zip"
 ROOT_FILES = ("README.md", "REPRODUCE.md", "LICENSE", "DATA_RIGHTS.md",
               "THIRD_PARTY_NOTICES.md", "ATTACK_LICENSE.txt", "NIST_DATA_NOTICE.txt",
               "reproduce.sh", "requirements-lock.txt",
               "prepare_zenodo_archive.py")
-DIRS = ("scenario", "llm-annotation", "data", "web-force", "docs")
-SKIP_DIRS = {".venv", "__pycache__", ".pytest_cache", ".vscode", ".git"}
+DIRS = ("scenario", "llm-annotation", "data", "web-force", "docs", "official_costs_v2")
+SKIP_DIRS = {".venv", "__pycache__", ".pytest_cache", ".vscode", ".git", ".mpl"}
 SKIP_FILES = {".DS_Store", "company_state.json"}
 LOCAL_PREFIX = (str(ROOT) + "/").encode()
 LOCAL_PYTHON = str(Path.home() / "anaconda3/bin/python").encode()
-REDACT_SUFFIXES = {".csv", ".json", ".log", ".md", ".txt", ".py", ".sh"}
+REDACT_SUFFIXES = {".csv", ".json", ".log", ".md", ".txt", ".py", ".sh", ".ipynb"}
 TOKEN_PATTERN = re.compile(
     rb"(?:gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|"
     rb"AKIA[0-9A-Z]{16}|-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----)"
@@ -42,6 +45,8 @@ def sources() -> list[Path]:
             if any(part in SKIP_DIRS for part in relative.parts):
                 continue
             if relative.parts[:3] == ("scenario", "data", "1-ENISA") and path.suffix.lower() == ".pdf":
+                continue
+            if relative.parts[:2] == ("official_costs_v2", "work"):
                 continue
             if path.name in SKIP_FILES or path.name.endswith((".pyc", ".pyo")):
                 continue
@@ -66,8 +71,10 @@ def transformed(path: Path) -> tuple[bytes, bool]:
 
 
 def main() -> None:
+    if DOI == "PENDING":
+        raise SystemExit("Set DOI in this script to the DOI reserved in Zenodo for " + VERSION)
     if ARCHIVE.exists():
-        raise SystemExit(f"Draft already exists: {ARCHIVE}. Move it before rebuilding.")
+        raise SystemExit(f"Package already exists: {ARCHIVE}. Move it before rebuilding.")
     files = sources()
     if any(not path.is_file() for path in files):
         raise SystemExit("Required root file missing")
@@ -76,8 +83,8 @@ def main() -> None:
     changed = []
     total_bytes = 0
     package_readme = (
-        "# Reproducibility package (draft)\n\n"
-        "This local package contains the application source, archived mappings, "
+        f"# Reproducibility package {VERSION}\n\n"
+        "This package contains the application source, archived mappings, "
         "analysis scripts, judge labels, and input snapshots needed by "
         "`reproduce.sh`. The downstream pipeline begins with saved mappings; "
         "it does not regenerate embeddings or call judge APIs.\n\n"
@@ -88,9 +95,9 @@ def main() -> None:
         "not changed. Virtual environments, caches, the saved organization "
         "profile, and the outdated LaTeX tree are excluded. ENISA PDFs are "
         "replaced by official download links and archived-copy checksums.\n\n"
-        "This is an unpublished v1.1.0 draft. Reserved version DOI: "
-        "10.5281/zenodo.24639111. Third-party notices are in "
-        "THIRD_PARTY_NOTICES.md; the record rights must match the final deposit.\n"
+        f"Version {VERSION}, DOI: https://doi.org/{DOI}. "
+        "The costs, budgets, and plans of the paper are in `official_costs_v2/`. "
+        "Rights are described in `DATA_RIGHTS.md` and `THIRD_PARTY_NOTICES.md`.\n"
     ).encode()
     try:
         with zipfile.ZipFile(ARCHIVE, "w", compression=zipfile.ZIP_DEFLATED,
@@ -116,7 +123,7 @@ def main() -> None:
     with ARCHIVE.open("rb") as stream:
         archive_sha256 = hashlib.file_digest(stream, "sha256").hexdigest()
     report = {
-        "status": "unpublished draft",
+        "status": "built locally, not uploaded by this script",
         "archive": ARCHIVE.name,
         "archive_sha256": archive_sha256,
         "files": len(files) + 2,
@@ -125,13 +132,14 @@ def main() -> None:
         "relative_path_rewrites": changed,
         "excluded": ["latex/", "web-annotation/", "publication-review/", ".venv/",
                      "__pycache__/", ".DS_Store", ".vscode/", "data/company_state.json",
+                     "official_costs/", "official_costs_v2/work/",
                      "scenario/data/1-ENISA/*.pdf"],
-        "reserved_doi": "10.5281/zenodo.24639111",
+        "reserved_doi": DOI,
         "pending": ["verify creators and reserved DOI in Zenodo draft", "enter mixed rights in Zenodo",
                     "Zenodo publication"],
     }
     (DEST / "build_report.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
-    print(f"Draft: {ARCHIVE} ({ARCHIVE.stat().st_size:,} bytes, {len(files) + 2} files)")
+    print(f"Package: {ARCHIVE} ({ARCHIVE.stat().st_size:,} bytes, {len(files) + 2} files)")
     print(f"SHA-256: {report['archive_sha256']}")
 
 

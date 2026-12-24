@@ -1,0 +1,1471 @@
+
+Candidate roles: 40
+['DD-WRL-001', 'DD-WRL-002', 'DD-WRL-003', 'DD-WRL-004', 'DD-WRL-005', 'DD-WRL-006', 'DD-WRL-007', 'DD-WRL-008', 'DD-WRL-009', 'IN-WRL-001', 'IN-WRL-002', 'IO-WRL-001', 'IO-WRL-002', 'IO-WRL-003', 'IO-WRL-004', 'IO-WRL-005', 'IO-WRL-006', 'IO-WRL-007', 'OG-WRL-001', 'OG-WRL-002', 'OG-WRL-003', 'OG-WRL-004', 'OG-WRL-005', 'OG-WRL-007', 'OG-WRL-008', 'OG-WRL-009', 'OG-WRL-010', 'OG-WRL-011', 'OG-WRL-012', 'OG-WRL-013', 'OG-WRL-014', 'OG-WRL-016', 'OG-WRL-017', 'PD-WRL-001', 'PD-WRL-002', 'PD-WRL-003', 'PD-WRL-004', 'PD-WRL-005', 'PD-WRL-006', 'PD-WRL-007']
+
+Selected roles:
+IN-WRL-002 cost=112268 new_tasks=35 new_techniques=11
+PD-WRL-005 cost=134987 new_tasks=23 new_techniques=9
+OG-WRL-008 cost=103647 new_tasks=21 new_techniques=1
+IO-WRL-005 cost=127271 new_tasks=13 new_techniques=0
+IO-WRL-006 cost=142786 new_tasks=12 new_techniques=0
+IO-WRL-004 cost=131584 new_tasks=11 new_techniques=1
+PD-WRL-001 cost=149674 new_tasks=10 new_techniques=0
+DD-WRL-003 cost=157018 new_tasks=10 new_techniques=0
+OG-WRL-017 cost=105689 new_tasks=5 new_techniques=0
+PD-WRL-006 cost=134987 new_tasks=6 new_techniques=0
+IN-WRL-001 cost=112268 new_tasks=6 new_techniques=0
+PD-WRL-002 cost=126898 new_tasks=4 new_techniques=0
+OG-WRL-014 cost=187266 new_tasks=9 new_techniques=0
+IO-WRL-002 cost=135898 new_tasks=5 new_techniques=0
+DD-WRL-008 cost=172103 new_tasks=6 new_techniques=0
+IO-WRL-007 cost=88639 new_tasks=3 new_techniques=0
+PD-WRL-004 cost=187266 new_tasks=7 new_techniques=0
+OG-WRL-012 cost=165851 new_tasks=6 new_techniques=0
+DD-WRL-002 cost=160889 new_tasks=4 new_techniques=0
+IO-WRL-003 cost=114547 new_tasks=2 new_techniques=0
+PD-WRL-003 cost=149674 new_tasks=4 new_techniques=0
+DD-WRL-009 cost=165851 new_tasks=4 new_techniques=0
+DD-WRL-007 cost=149880 new_tasks=3 new_techniques=0
+OG-WRL-011 cost=187266 new_tasks=4 new_techniques=0
+OG-WRL-001 cost=224858 new_tasks=3 new_techniques=0
+OG-WRL-003 cost=191657 new_tasks=2 new_techniques=0
+IO-WRL-001 cost=149674 new_tasks=1 new_techniques=0
+DD-WRL-001 cost=165851 new_tasks=1 new_techniques=0
+PD-WRL-007 cost=157763 new_tasks=1 new_techniques=0
+Scenario: Ransomware
+Algorithm: greedy
+Available annual budget: $5,000,000.00
+Initial workforce cost: $318,388.19
+Additional optimization budget: $4,681,611.81
+Additional spent: $4,294,010.23
+Total spent: $4,612,398.42
+Additional-budget utilization: 91.72%
+Runtime: 0.014 s
+Task coverage: 100.00%
+Weighted task coverage: 100.00%
+Technique coverage: 100.00%
+Hybrid coverage: 100.00%
+Objective coverage: 100.00%
+Maximum reachable task coverage: 100.00%
+Maximum reachable weighted task coverage: 100.00%
+Maximum reachable technique coverage: 100.00%
+Roles selected: 29
+Covered tasks: 247/247
+Covered techniques: 48/48
+Cost per covered task: $17,384.66
+Cost per covered technique: $89,458.55
+Unmapped scenario tasks: 0
+Unreachable techniques: 0
+Roles without cost data: 0
+
+Candidate roles: 37
+['DD-WRL-001', 'DD-WRL-002', 'DD-WRL-003', 'DD-WRL-004', 'DD-WRL-005', 'DD-WRL-007', 'DD-WRL-008', 'DD-WRL-009', 'IN-WRL-001', 'IN-WRL-002', 'IO-WRL-004', 'IO-WRL-005', 'IO-WRL-006', 'IO-WRL-007', 'OG-WRL-001', 'OG-WRL-002', 'OG-WRL-003', 'OG-WRL-004', 'OG-WRL-005', 'OG-WRL-007', 'OG-WRL-008', 'OG-WRL-009', 'OG-WRL-010', 'OG-WRL-011', 'OG-WRL-012', 'OG-WRL-013', 'OG-WRL-014', 'OG-WRL-015', 'OG-WRL-016', 'OG-WRL-017', 'PD-WRL-001', 'PD-WRL-002', 'PD-WRL-003', 'PD-WRL-004', 'PD-WRL-005', 'PD-WRL-006', 'PD-WRL-007']
+
+Selected roles:
+IN-WRL-002 cost=112268 new_tasks=15 new_techniques=15
+PD-WRL-005 cost=134987 new_tasks=12 new_techniques=8
+OG-WRL-008 cost=103647 new_tasks=13 new_techniques=1
+OG-WRL-014 cost=187266 new_tasks=11 new_techniques=4
+OG-WRL-012 cost=165851 new_tasks=10 new_techniques=0
+PD-WRL-001 cost=149674 new_tasks=7 new_techniques=0
+PD-WRL-006 cost=134987 new_tasks=6 new_techniques=0
+DD-WRL-003 cost=157018 new_tasks=7 new_techniques=0
+OG-WRL-016 cost=107435 new_tasks=3 new_techniques=0
+IO-WRL-006 cost=142786 new_tasks=5 new_techniques=0
+IO-WRL-005 cost=127271 new_tasks=5 new_techniques=0
+DD-WRL-009 cost=165851 new_tasks=5 new_techniques=0
+IN-WRL-001 cost=112268 new_tasks=3 new_techniques=0
+PD-WRL-002 cost=126898 new_tasks=3 new_techniques=0
+PD-WRL-003 cost=149674 new_tasks=4 new_techniques=0
+PD-WRL-007 cost=157763 new_tasks=3 new_techniques=0
+DD-WRL-008 cost=172103 new_tasks=3 new_techniques=0
+OG-WRL-001 cost=224858 new_tasks=3 new_techniques=0
+DD-WRL-001 cost=165851 new_tasks=2 new_techniques=0
+IO-WRL-004 cost=131584 new_tasks=2 new_techniques=0
+OG-WRL-017 cost=105689 new_tasks=1 new_techniques=0
+PD-WRL-004 cost=187266 new_tasks=2 new_techniques=0
+DD-WRL-007 cost=149880 new_tasks=1 new_techniques=0
+OG-WRL-002 cost=187266 new_tasks=1 new_techniques=0
+Scenario: Ransomware
+Algorithm: greedy
+Available annual budget: $5,000,000.00
+Initial workforce cost: $318,388.19
+Additional optimization budget: $4,681,611.81
+Additional spent: $3,560,140.79
+Total spent: $3,878,528.98
+Additional-budget utilization: 76.05%
+Runtime: 0.005 s
+Task coverage: 100.00%
+Weighted task coverage: 100.00%
+Technique coverage: 100.00%
+Hybrid coverage: 100.00%
+Objective coverage: 100.00%
+Maximum reachable task coverage: 100.00%
+Maximum reachable weighted task coverage: 100.00%
+Maximum reachable technique coverage: 100.00%
+Roles selected: 24
+Covered tasks: 134/134
+Covered techniques: 48/48
+Cost per covered task: $26,568.21
+Cost per covered technique: $74,169.60
+Unmapped scenario tasks: 0
+Unreachable techniques: 0
+Roles without cost data: 0
+
+Candidate roles: 40
+['DD-WRL-001', 'DD-WRL-002', 'DD-WRL-003', 'DD-WRL-004', 'DD-WRL-005', 'DD-WRL-006', 'DD-WRL-007', 'DD-WRL-008', 'DD-WRL-009', 'IN-WRL-001', 'IN-WRL-002', 'IO-WRL-001', 'IO-WRL-002', 'IO-WRL-003', 'IO-WRL-004', 'IO-WRL-005', 'IO-WRL-006', 'IO-WRL-007', 'OG-WRL-001', 'OG-WRL-002', 'OG-WRL-003', 'OG-WRL-004', 'OG-WRL-005', 'OG-WRL-007', 'OG-WRL-008', 'OG-WRL-009', 'OG-WRL-010', 'OG-WRL-011', 'OG-WRL-012', 'OG-WRL-013', 'OG-WRL-014', 'OG-WRL-016', 'OG-WRL-017', 'PD-WRL-001', 'PD-WRL-002', 'PD-WRL-003', 'PD-WRL-004', 'PD-WRL-005', 'PD-WRL-006', 'PD-WRL-007']
+
+Selected roles:
+IN-WRL-002 cost=112268 new_tasks=33 new_techniques=11
+PD-WRL-005 cost=134987 new_tasks=24 new_techniques=9
+OG-WRL-008 cost=103647 new_tasks=20 new_techniques=1
+IO-WRL-005 cost=127271 new_tasks=13 new_techniques=0
+IO-WRL-006 cost=142786 new_tasks=12 new_techniques=0
+IO-WRL-004 cost=131584 new_tasks=10 new_techniques=1
+IN-WRL-001 cost=112268 new_tasks=9 new_techniques=0
+PD-WRL-001 cost=149674 new_tasks=9 new_techniques=0
+OG-WRL-017 cost=105689 new_tasks=5 new_techniques=0
+DD-WRL-003 cost=157018 new_tasks=9 new_techniques=0
+PD-WRL-006 cost=134987 new_tasks=6 new_techniques=0
+PD-WRL-002 cost=126898 new_tasks=4 new_techniques=0
+OG-WRL-014 cost=187266 new_tasks=9 new_techniques=0
+DD-WRL-002 cost=160889 new_tasks=6 new_techniques=0
+IO-WRL-002 cost=135898 new_tasks=5 new_techniques=0
+OG-WRL-012 cost=165851 new_tasks=6 new_techniques=0
+PD-WRL-004 cost=187266 new_tasks=7 new_techniques=0
+DD-WRL-008 cost=172103 new_tasks=6 new_techniques=0
+PD-WRL-003 cost=149674 new_tasks=4 new_techniques=0
+IO-WRL-003 cost=114547 new_tasks=2 new_techniques=0
+DD-WRL-009 cost=165851 new_tasks=4 new_techniques=0
+IO-WRL-007 cost=88639 new_tasks=2 new_techniques=0
+DD-WRL-007 cost=149880 new_tasks=3 new_techniques=0
+OG-WRL-011 cost=187266 new_tasks=4 new_techniques=0
+OG-WRL-001 cost=224858 new_tasks=3 new_techniques=0
+IO-WRL-001 cost=149674 new_tasks=1 new_techniques=0
+OG-WRL-003 cost=191657 new_tasks=2 new_techniques=0
+DD-WRL-001 cost=165851 new_tasks=1 new_techniques=0
+PD-WRL-007 cost=157763 new_tasks=1 new_techniques=0
+Scenario: Ransomware
+Algorithm: greedy
+Available annual budget: $5,000,000.00
+Initial workforce cost: $318,388.19
+Additional optimization budget: $4,681,611.81
+Additional spent: $4,294,010.23
+Total spent: $4,612,398.42
+Additional-budget utilization: 91.72%
+Runtime: 0.013 s
+Task coverage: 100.00%
+Weighted task coverage: 100.00%
+Technique coverage: 100.00%
+Hybrid coverage: 100.00%
+Objective coverage: 100.00%
+Maximum reachable task coverage: 100.00%
+Maximum reachable weighted task coverage: 100.00%
+Maximum reachable technique coverage: 100.00%
+Roles selected: 29
+Covered tasks: 245/245
+Covered techniques: 48/48
+Cost per covered task: $17,526.57
+Cost per covered technique: $89,458.55
+Unmapped scenario tasks: 0
+Unreachable techniques: 0
+Roles without cost data: 0
+
+Candidate roles: 37
+['DD-WRL-001', 'DD-WRL-002', 'DD-WRL-003', 'DD-WRL-004', 'DD-WRL-005', 'DD-WRL-007', 'DD-WRL-008', 'DD-WRL-009', 'IN-WRL-001', 'IN-WRL-002', 'IO-WRL-004', 'IO-WRL-005', 'IO-WRL-006', 'IO-WRL-007', 'OG-WRL-001', 'OG-WRL-002', 'OG-WRL-003', 'OG-WRL-004', 'OG-WRL-005', 'OG-WRL-007', 'OG-WRL-008', 'OG-WRL-009', 'OG-WRL-010', 'OG-WRL-011', 'OG-WRL-012', 'OG-WRL-013', 'OG-WRL-014', 'OG-WRL-015', 'OG-WRL-016', 'OG-WRL-017', 'PD-WRL-001', 'PD-WRL-002', 'PD-WRL-003', 'PD-WRL-004', 'PD-WRL-005', 'PD-WRL-006', 'PD-WRL-007']
+
+Selected roles:
+IN-WRL-001 cost=112268 new_tasks=6 new_techniques=19
+PD-WRL-001 cost=149674 new_tasks=9 new_techniques=8
+OG-WRL-008 cost=103647 new_tasks=10 new_techniques=2
+IN-WRL-002 cost=112268 new_tasks=11 new_techniques=0
+OG-WRL-014 cost=187266 new_tasks=11 new_techniques=0
+PD-WRL-005 cost=134987 new_tasks=9 new_techniques=0
+OG-WRL-012 cost=165851 new_tasks=9 new_techniques=0
+PD-WRL-006 cost=134987 new_tasks=6 new_techniques=0
+DD-WRL-003 cost=157018 new_tasks=6 new_techniques=0
+DD-WRL-009 cost=165851 new_tasks=5 new_techniques=0
+OG-WRL-016 cost=107435 new_tasks=2 new_techniques=0
+IO-WRL-006 cost=142786 new_tasks=4 new_techniques=0
+PD-WRL-003 cost=149674 new_tasks=4 new_techniques=0
+IO-WRL-005 cost=127271 new_tasks=3 new_techniques=0
+PD-WRL-002 cost=126898 new_tasks=3 new_techniques=0
+PD-WRL-007 cost=157763 new_tasks=3 new_techniques=0
+DD-WRL-008 cost=172103 new_tasks=3 new_techniques=0
+OG-WRL-001 cost=224858 new_tasks=3 new_techniques=0
+IO-WRL-004 cost=131584 new_tasks=2 new_techniques=0
+OG-WRL-017 cost=105689 new_tasks=1 new_techniques=0
+DD-WRL-007 cost=149880 new_tasks=1 new_techniques=0
+DD-WRL-002 cost=160889 new_tasks=1 new_techniques=0
+PD-WRL-004 cost=187266 new_tasks=1 new_techniques=0
+OG-WRL-002 cost=187266 new_tasks=1 new_techniques=0
+Scenario: Ransomware
+Algorithm: greedy
+Available annual budget: $5,000,000.00
+Initial workforce cost: $318,388.19
+Additional optimization budget: $4,681,611.81
+Additional spent: $3,555,178.61
+Total spent: $3,873,566.80
+Additional-budget utilization: 75.94%
+Runtime: 0.005 s
+Task coverage: 100.00%
+Weighted task coverage: 100.00%
+Technique coverage: 100.00%
+Hybrid coverage: 100.00%
+Objective coverage: 100.00%
+Maximum reachable task coverage: 100.00%
+Maximum reachable weighted task coverage: 100.00%
+Maximum reachable technique coverage: 100.00%
+Roles selected: 24
+Covered tasks: 121/121
+Covered techniques: 48/48
+Cost per covered task: $29,381.64
+Cost per covered technique: $74,066.22
+Unmapped scenario tasks: 0
+Unreachable techniques: 0
+Roles without cost data: 0
+
+Candidate roles: 40
+['DD-WRL-001', 'DD-WRL-002', 'DD-WRL-003', 'DD-WRL-004', 'DD-WRL-005', 'DD-WRL-006', 'DD-WRL-007', 'DD-WRL-008', 'DD-WRL-009', 'IN-WRL-001', 'IN-WRL-002', 'IO-WRL-001', 'IO-WRL-002', 'IO-WRL-003', 'IO-WRL-004', 'IO-WRL-005', 'IO-WRL-006', 'IO-WRL-007', 'OG-WRL-001', 'OG-WRL-002', 'OG-WRL-003', 'OG-WRL-004', 'OG-WRL-005', 'OG-WRL-007', 'OG-WRL-008', 'OG-WRL-009', 'OG-WRL-010', 'OG-WRL-011', 'OG-WRL-012', 'OG-WRL-013', 'OG-WRL-014', 'OG-WRL-016', 'OG-WRL-017', 'PD-WRL-001', 'PD-WRL-002', 'PD-WRL-003', 'PD-WRL-004', 'PD-WRL-005', 'PD-WRL-006', 'PD-WRL-007']
+
+Selected roles:
+IN-WRL-002 cost=112268 new_tasks=33 new_techniques=11
+PD-WRL-005 cost=134987 new_tasks=23 new_techniques=9
+OG-WRL-008 cost=103647 new_tasks=21 new_techniques=1
+IO-WRL-005 cost=127271 new_tasks=13 new_techniques=0
+IO-WRL-006 cost=142786 new_tasks=13 new_techniques=0
+IO-WRL-004 cost=131584 new_tasks=10 new_techniques=1
+IN-WRL-001 cost=112268 new_tasks=9 new_techniques=0
+PD-WRL-001 cost=149674 new_tasks=9 new_techniques=0
+OG-WRL-017 cost=105689 new_tasks=5 new_techniques=0
+DD-WRL-003 cost=157018 new_tasks=9 new_techniques=0
+OG-WRL-014 cost=187266 new_tasks=10 new_techniques=0
+PD-WRL-006 cost=134987 new_tasks=6 new_techniques=0
+PD-WRL-002 cost=126898 new_tasks=4 new_techniques=0
+IO-WRL-002 cost=135898 new_tasks=5 new_techniques=0
+IO-WRL-007 cost=88639 new_tasks=3 new_techniques=0
+DD-WRL-008 cost=172103 new_tasks=6 new_techniques=0
+PD-WRL-004 cost=187266 new_tasks=7 new_techniques=0
+OG-WRL-012 cost=165851 new_tasks=5 new_techniques=0
+DD-WRL-002 cost=160889 new_tasks=4 new_techniques=0
+PD-WRL-003 cost=149674 new_tasks=4 new_techniques=0
+IO-WRL-003 cost=114547 new_tasks=2 new_techniques=0
+DD-WRL-009 cost=165851 new_tasks=3 new_techniques=0
+DD-WRL-007 cost=149880 new_tasks=3 new_techniques=0
+OG-WRL-011 cost=187266 new_tasks=3 new_techniques=0
+OG-WRL-001 cost=224858 new_tasks=3 new_techniques=0
+OG-WRL-003 cost=191657 new_tasks=2 new_techniques=0
+DD-WRL-001 cost=165851 new_tasks=1 new_techniques=0
+IO-WRL-001 cost=149674 new_tasks=1 new_techniques=0
+PD-WRL-007 cost=157763 new_tasks=1 new_techniques=0
+Scenario: Ransomware
+Algorithm: greedy
+Available annual budget: $5,000,000.00
+Initial workforce cost: $318,388.19
+Additional optimization budget: $4,681,611.81
+Additional spent: $4,294,010.23
+Total spent: $4,612,398.42
+Additional-budget utilization: 91.72%
+Runtime: 0.015 s
+Task coverage: 100.00%
+Weighted task coverage: 100.00%
+Technique coverage: 100.00%
+Hybrid coverage: 100.00%
+Objective coverage: 100.00%
+Maximum reachable task coverage: 100.00%
+Maximum reachable weighted task coverage: 100.00%
+Maximum reachable technique coverage: 100.00%
+Roles selected: 29
+Covered tasks: 244/244
+Covered techniques: 48/48
+Cost per covered task: $17,598.40
+Cost per covered technique: $89,458.55
+Unmapped scenario tasks: 0
+Unreachable techniques: 0
+Roles without cost data: 0
+
+Candidate roles: 37
+['DD-WRL-001', 'DD-WRL-002', 'DD-WRL-003', 'DD-WRL-004', 'DD-WRL-005', 'DD-WRL-007', 'DD-WRL-008', 'DD-WRL-009', 'IN-WRL-001', 'IN-WRL-002', 'IO-WRL-004', 'IO-WRL-005', 'IO-WRL-006', 'IO-WRL-007', 'OG-WRL-001', 'OG-WRL-002', 'OG-WRL-003', 'OG-WRL-004', 'OG-WRL-005', 'OG-WRL-007', 'OG-WRL-008', 'OG-WRL-009', 'OG-WRL-010', 'OG-WRL-011', 'OG-WRL-012', 'OG-WRL-013', 'OG-WRL-014', 'OG-WRL-015', 'OG-WRL-016', 'OG-WRL-017', 'PD-WRL-001', 'PD-WRL-002', 'PD-WRL-003', 'PD-WRL-004', 'PD-WRL-005', 'PD-WRL-006', 'PD-WRL-007']
+
+Selected roles:
+IN-WRL-002 cost=112268 new_tasks=12 new_techniques=13
+PD-WRL-001 cost=149674 new_tasks=8 new_techniques=11
+OG-WRL-008 cost=103647 new_tasks=11 new_techniques=1
+OG-WRL-012 cost=165851 new_tasks=11 new_techniques=1
+OG-WRL-014 cost=187266 new_tasks=10 new_techniques=1
+PD-WRL-005 cost=134987 new_tasks=9 new_techniques=0
+DD-WRL-003 cost=157018 new_tasks=7 new_techniques=0
+PD-WRL-006 cost=134987 new_tasks=4 new_techniques=0
+DD-WRL-009 cost=165851 new_tasks=6 new_techniques=0
+IN-WRL-001 cost=112268 new_tasks=3 new_techniques=0
+OG-WRL-016 cost=107435 new_tasks=2 new_techniques=0
+IO-WRL-005 cost=127271 new_tasks=4 new_techniques=0
+PD-WRL-003 cost=149674 new_tasks=4 new_techniques=0
+PD-WRL-002 cost=126898 new_tasks=3 new_techniques=0
+IO-WRL-006 cost=142786 new_tasks=3 new_techniques=0
+PD-WRL-007 cost=157763 new_tasks=3 new_techniques=0
+OG-WRL-001 cost=224858 new_tasks=3 new_techniques=0
+DD-WRL-008 cost=172103 new_tasks=2 new_techniques=0
+IO-WRL-004 cost=131584 new_tasks=2 new_techniques=0
+OG-WRL-017 cost=105689 new_tasks=1 new_techniques=0
+OG-WRL-005 cost=88947 new_tasks=1 new_techniques=0
+DD-WRL-007 cost=149880 new_tasks=1 new_techniques=0
+DD-WRL-002 cost=160889 new_tasks=1 new_techniques=0
+PD-WRL-004 cost=187266 new_tasks=1 new_techniques=0
+OG-WRL-002 cost=187266 new_tasks=1 new_techniques=0
+Scenario: Ransomware
+Algorithm: greedy
+Available annual budget: $5,000,000.00
+Initial workforce cost: $318,388.19
+Additional optimization budget: $4,681,611.81
+Additional spent: $3,644,125.48
+Total spent: $3,962,513.67
+Additional-budget utilization: 77.84%
+Runtime: 0.006 s
+Task coverage: 100.00%
+Weighted task coverage: 100.00%
+Technique coverage: 100.00%
+Hybrid coverage: 100.00%
+Objective coverage: 100.00%
+Maximum reachable task coverage: 100.00%
+Maximum reachable weighted task coverage: 100.00%
+Maximum reachable technique coverage: 100.00%
+Roles selected: 25
+Covered tasks: 121/121
+Covered techniques: 48/48
+Cost per covered task: $30,116.74
+Cost per covered technique: $75,919.28
+Unmapped scenario tasks: 0
+Unreachable techniques: 0
+Roles without cost data: 0
+
+Candidate roles: 42
+['DD-WRL-001', 'DD-WRL-002', 'DD-WRL-003', 'DD-WRL-004', 'DD-WRL-005', 'DD-WRL-006', 'DD-WRL-007', 'DD-WRL-008', 'DD-WRL-009', 'IN-WRL-001', 'IN-WRL-002', 'IO-WRL-001', 'IO-WRL-002', 'IO-WRL-003', 'IO-WRL-004', 'IO-WRL-005', 'IO-WRL-006', 'IO-WRL-007', 'OG-WRL-001', 'OG-WRL-002', 'OG-WRL-003', 'OG-WRL-004', 'OG-WRL-005', 'OG-WRL-006', 'OG-WRL-007', 'OG-WRL-008', 'OG-WRL-009', 'OG-WRL-010', 'OG-WRL-011', 'OG-WRL-012', 'OG-WRL-013', 'OG-WRL-014', 'OG-WRL-015', 'OG-WRL-016', 'OG-WRL-017', 'PD-WRL-001', 'PD-WRL-002', 'PD-WRL-003', 'PD-WRL-004', 'PD-WRL-005', 'PD-WRL-006', 'PD-WRL-007']
+
+Selected roles:
+IN-WRL-002 cost=112268 new_tasks=30 new_techniques=14
+IO-WRL-005 cost=127271 new_tasks=19 new_techniques=10
+OG-WRL-008 cost=103647 new_tasks=20 new_techniques=5
+PD-WRL-005 cost=134987 new_tasks=18 new_techniques=2
+PD-WRL-001 cost=149674 new_tasks=16 new_techniques=1
+DD-WRL-003 cost=157018 new_tasks=15 new_techniques=1
+IO-WRL-007 cost=88639 new_tasks=8 new_techniques=0
+OG-WRL-017 cost=105689 new_tasks=9 new_techniques=0
+IO-WRL-004 cost=131584 new_tasks=9 new_techniques=0
+DD-WRL-008 cost=172103 new_tasks=10 new_techniques=0
+IO-WRL-006 cost=142786 new_tasks=8 new_techniques=0
+OG-WRL-014 cost=187266 new_tasks=11 new_techniques=0
+OG-WRL-012 cost=165851 new_tasks=8 new_techniques=0
+DD-WRL-002 cost=160889 new_tasks=6 new_techniques=0
+DD-WRL-009 cost=165851 new_tasks=7 new_techniques=0
+IO-WRL-002 cost=135898 new_tasks=5 new_techniques=0
+PD-WRL-002 cost=126898 new_tasks=4 new_techniques=0
+PD-WRL-006 cost=134987 new_tasks=4 new_techniques=0
+PD-WRL-003 cost=149674 new_tasks=3 new_techniques=0
+DD-WRL-007 cost=149880 new_tasks=4 new_techniques=0
+OG-WRL-011 cost=187266 new_tasks=5 new_techniques=0
+PD-WRL-004 cost=187266 new_tasks=4 new_techniques=0
+OG-WRL-005 cost=88947 new_tasks=2 new_techniques=0
+IO-WRL-003 cost=114547 new_tasks=2 new_techniques=0
+OG-WRL-003 cost=191657 new_tasks=2 new_techniques=0
+DD-WRL-001 cost=165851 new_tasks=1 new_techniques=0
+OG-WRL-001 cost=224858 new_tasks=2 new_techniques=0
+PD-WRL-007 cost=157763 new_tasks=1 new_techniques=0
+IN-WRL-001 cost=112268 new_tasks=1 new_techniques=0
+DD-WRL-005 cost=141791 new_tasks=1 new_techniques=0
+OG-WRL-006 cost=204996 new_tasks=1 new_techniques=0
+Scenario: Ransomware
+Algorithm: greedy
+Available annual budget: $5,000,000.00
+Initial workforce cost: $318,388.19
+Additional optimization budget: $4,681,611.81
+Additional spent: $4,580,070.45
+Total spent: $4,898,458.64
+Additional-budget utilization: 97.83%
+Runtime: 0.016 s
+Task coverage: 100.00%
+Weighted task coverage: 100.00%
+Technique coverage: 100.00%
+Hybrid coverage: 100.00%
+Objective coverage: 100.00%
+Maximum reachable task coverage: 100.00%
+Maximum reachable weighted task coverage: 100.00%
+Maximum reachable technique coverage: 100.00%
+Roles selected: 31
+Covered tasks: 267/267
+Covered techniques: 86/86
+Cost per covered task: $17,153.82
+Cost per covered technique: $53,256.63
+Unmapped scenario tasks: 0
+Unreachable techniques: 0
+Roles without cost data: 0
+
+Candidate roles: 39
+['DD-WRL-001', 'DD-WRL-002', 'DD-WRL-003', 'DD-WRL-004', 'DD-WRL-005', 'DD-WRL-006', 'DD-WRL-007', 'DD-WRL-008', 'DD-WRL-009', 'IN-WRL-001', 'IN-WRL-002', 'IO-WRL-001', 'IO-WRL-004', 'IO-WRL-005', 'IO-WRL-006', 'IO-WRL-007', 'OG-WRL-001', 'OG-WRL-002', 'OG-WRL-003', 'OG-WRL-004', 'OG-WRL-005', 'OG-WRL-007', 'OG-WRL-008', 'OG-WRL-009', 'OG-WRL-010', 'OG-WRL-011', 'OG-WRL-012', 'OG-WRL-013', 'OG-WRL-014', 'OG-WRL-015', 'OG-WRL-016', 'OG-WRL-017', 'PD-WRL-001', 'PD-WRL-002', 'PD-WRL-003', 'PD-WRL-004', 'PD-WRL-005', 'PD-WRL-006', 'PD-WRL-007']
+
+Selected roles:
+IN-WRL-002 cost=112268 new_tasks=16 new_techniques=21
+PD-WRL-001 cost=149674 new_tasks=14 new_techniques=15
+OG-WRL-014 cost=187266 new_tasks=14 new_techniques=6
+OG-WRL-008 cost=103647 new_tasks=11 new_techniques=0
+DD-WRL-003 cost=157018 new_tasks=10 new_techniques=0
+IO-WRL-005 cost=127271 new_tasks=8 new_techniques=0
+OG-WRL-012 cost=165851 new_tasks=9 new_techniques=0
+PD-WRL-005 cost=134987 new_tasks=8 new_techniques=0
+PD-WRL-006 cost=134987 new_tasks=5 new_techniques=0
+OG-WRL-016 cost=107435 new_tasks=4 new_techniques=0
+IO-WRL-006 cost=142786 new_tasks=6 new_techniques=0
+DD-WRL-008 cost=172103 new_tasks=8 new_techniques=0
+IO-WRL-007 cost=88639 new_tasks=3 new_techniques=0
+DD-WRL-009 cost=165851 new_tasks=5 new_techniques=0
+IN-WRL-001 cost=112268 new_tasks=3 new_techniques=0
+PD-WRL-002 cost=126898 new_tasks=3 new_techniques=0
+PD-WRL-007 cost=157763 new_tasks=3 new_techniques=0
+OG-WRL-017 cost=105689 new_tasks=2 new_techniques=0
+PD-WRL-003 cost=149674 new_tasks=3 new_techniques=0
+PD-WRL-004 cost=187266 new_tasks=3 new_techniques=0
+OG-WRL-001 cost=224858 new_tasks=3 new_techniques=0
+DD-WRL-007 cost=149880 new_tasks=2 new_techniques=0
+DD-WRL-001 cost=165851 new_tasks=2 new_techniques=0
+IO-WRL-004 cost=131584 new_tasks=2 new_techniques=0
+OG-WRL-002 cost=187266 new_tasks=1 new_techniques=0
+OG-WRL-011 cost=187266 new_tasks=1 new_techniques=0
+Scenario: Ransomware
+Algorithm: greedy
+Available annual budget: $5,000,000.00
+Initial workforce cost: $318,388.19
+Additional optimization budget: $4,681,611.81
+Additional spent: $3,836,045.56
+Total spent: $4,154,433.75
+Additional-budget utilization: 81.94%
+Runtime: 0.008 s
+Task coverage: 100.00%
+Weighted task coverage: 100.00%
+Technique coverage: 100.00%
+Hybrid coverage: 100.00%
+Objective coverage: 100.00%
+Maximum reachable task coverage: 100.00%
+Maximum reachable weighted task coverage: 100.00%
+Maximum reachable technique coverage: 100.00%
+Roles selected: 26
+Covered tasks: 163/163
+Covered techniques: 86/86
+Cost per covered task: $23,534.02
+Cost per covered technique: $44,605.18
+Unmapped scenario tasks: 0
+Unreachable techniques: 0
+Roles without cost data: 0
+
+Candidate roles: 42
+['DD-WRL-001', 'DD-WRL-002', 'DD-WRL-003', 'DD-WRL-004', 'DD-WRL-005', 'DD-WRL-006', 'DD-WRL-007', 'DD-WRL-008', 'DD-WRL-009', 'IN-WRL-001', 'IN-WRL-002', 'IO-WRL-001', 'IO-WRL-002', 'IO-WRL-003', 'IO-WRL-004', 'IO-WRL-005', 'IO-WRL-006', 'IO-WRL-007', 'OG-WRL-001', 'OG-WRL-002', 'OG-WRL-003', 'OG-WRL-004', 'OG-WRL-005', 'OG-WRL-006', 'OG-WRL-007', 'OG-WRL-008', 'OG-WRL-009', 'OG-WRL-010', 'OG-WRL-011', 'OG-WRL-012', 'OG-WRL-013', 'OG-WRL-014', 'OG-WRL-015', 'OG-WRL-016', 'OG-WRL-017', 'PD-WRL-001', 'PD-WRL-002', 'PD-WRL-003', 'PD-WRL-004', 'PD-WRL-005', 'PD-WRL-006', 'PD-WRL-007']
+
+Selected roles:
+IN-WRL-002 cost=112268 new_tasks=31 new_techniques=14
+IO-WRL-007 cost=88639 new_tasks=11 new_techniques=10
+OG-WRL-008 cost=103647 new_tasks=20 new_techniques=6
+PD-WRL-005 cost=134987 new_tasks=20 new_techniques=2
+IO-WRL-005 cost=127271 new_tasks=15 new_techniques=0
+PD-WRL-001 cost=149674 new_tasks=16 new_techniques=0
+DD-WRL-003 cost=157018 new_tasks=14 new_techniques=1
+OG-WRL-017 cost=105689 new_tasks=8 new_techniques=0
+DD-WRL-008 cost=172103 new_tasks=10 new_techniques=0
+IO-WRL-006 cost=142786 new_tasks=9 new_techniques=0
+IO-WRL-004 cost=131584 new_tasks=9 new_techniques=0
+OG-WRL-014 cost=187266 new_tasks=12 new_techniques=0
+OG-WRL-012 cost=165851 new_tasks=8 new_techniques=0
+DD-WRL-002 cost=160889 new_tasks=6 new_techniques=0
+PD-WRL-002 cost=126898 new_tasks=5 new_techniques=0
+DD-WRL-009 cost=165851 new_tasks=6 new_techniques=0
+PD-WRL-006 cost=134987 new_tasks=4 new_techniques=0
+IO-WRL-002 cost=135898 new_tasks=4 new_techniques=0
+DD-WRL-007 cost=149880 new_tasks=4 new_techniques=0
+PD-WRL-003 cost=149674 new_tasks=3 new_techniques=0
+OG-WRL-011 cost=187266 new_tasks=5 new_techniques=0
+PD-WRL-004 cost=187266 new_tasks=4 new_techniques=0
+IN-WRL-001 cost=112268 new_tasks=3 new_techniques=0
+OG-WRL-005 cost=88947 new_tasks=2 new_techniques=0
+IO-WRL-003 cost=114547 new_tasks=2 new_techniques=0
+OG-WRL-003 cost=191657 new_tasks=3 new_techniques=0
+DD-WRL-001 cost=165851 new_tasks=1 new_techniques=0
+OG-WRL-001 cost=224858 new_tasks=2 new_techniques=0
+PD-WRL-007 cost=157763 new_tasks=1 new_techniques=0
+DD-WRL-005 cost=141791 new_tasks=1 new_techniques=0
+OG-WRL-006 cost=204996 new_tasks=1 new_techniques=0
+Scenario: Ransomware
+Algorithm: greedy
+Available annual budget: $5,000,000.00
+Initial workforce cost: $318,388.19
+Additional optimization budget: $4,681,611.81
+Additional spent: $4,580,070.45
+Total spent: $4,898,458.64
+Additional-budget utilization: 97.83%
+Runtime: 0.016 s
+Task coverage: 100.00%
+Weighted task coverage: 100.00%
+Technique coverage: 100.00%
+Hybrid coverage: 100.00%
+Objective coverage: 100.00%
+Maximum reachable task coverage: 100.00%
+Maximum reachable weighted task coverage: 100.00%
+Maximum reachable technique coverage: 100.00%
+Roles selected: 31
+Covered tasks: 270/270
+Covered techniques: 86/86
+Cost per covered task: $16,963.22
+Cost per covered technique: $53,256.63
+Unmapped scenario tasks: 0
+Unreachable techniques: 0
+Roles without cost data: 0
+
+Candidate roles: 39
+['DD-WRL-001', 'DD-WRL-002', 'DD-WRL-003', 'DD-WRL-004', 'DD-WRL-005', 'DD-WRL-006', 'DD-WRL-007', 'DD-WRL-008', 'DD-WRL-009', 'IN-WRL-001', 'IN-WRL-002', 'IO-WRL-001', 'IO-WRL-004', 'IO-WRL-005', 'IO-WRL-006', 'IO-WRL-007', 'OG-WRL-001', 'OG-WRL-002', 'OG-WRL-003', 'OG-WRL-004', 'OG-WRL-005', 'OG-WRL-007', 'OG-WRL-008', 'OG-WRL-009', 'OG-WRL-010', 'OG-WRL-011', 'OG-WRL-012', 'OG-WRL-013', 'OG-WRL-014', 'OG-WRL-015', 'OG-WRL-016', 'OG-WRL-017', 'PD-WRL-001', 'PD-WRL-002', 'PD-WRL-003', 'PD-WRL-004', 'PD-WRL-005', 'PD-WRL-006', 'PD-WRL-007']
+
+Selected roles:
+PD-WRL-001 cost=149674 new_tasks=13 new_techniques=35
+IN-WRL-002 cost=112268 new_tasks=14 new_techniques=4
+OG-WRL-014 cost=187266 new_tasks=14 new_techniques=12
+OG-WRL-008 cost=103647 new_tasks=10 new_techniques=0
+OG-WRL-012 cost=165851 new_tasks=10 new_techniques=0
+DD-WRL-003 cost=157018 new_tasks=9 new_techniques=0
+PD-WRL-005 cost=134987 new_tasks=8 new_techniques=0
+IO-WRL-005 cost=127271 new_tasks=6 new_techniques=0
+PD-WRL-006 cost=134987 new_tasks=5 new_techniques=0
+DD-WRL-008 cost=172103 new_tasks=8 new_techniques=0
+OG-WRL-016 cost=107435 new_tasks=3 new_techniques=0
+DD-WRL-009 cost=165851 new_tasks=5 new_techniques=0
+IO-WRL-006 cost=142786 new_tasks=4 new_techniques=0
+IN-WRL-001 cost=112268 new_tasks=3 new_techniques=0
+PD-WRL-002 cost=126898 new_tasks=3 new_techniques=0
+IO-WRL-007 cost=88639 new_tasks=2 new_techniques=0
+OG-WRL-017 cost=105689 new_tasks=2 new_techniques=0
+PD-WRL-007 cost=157763 new_tasks=3 new_techniques=0
+PD-WRL-003 cost=149674 new_tasks=3 new_techniques=0
+OG-WRL-001 cost=224858 new_tasks=3 new_techniques=0
+DD-WRL-007 cost=149880 new_tasks=2 new_techniques=0
+PD-WRL-004 cost=187266 new_tasks=2 new_techniques=0
+DD-WRL-001 cost=165851 new_tasks=2 new_techniques=0
+IO-WRL-004 cost=131584 new_tasks=2 new_techniques=0
+OG-WRL-002 cost=187266 new_tasks=1 new_techniques=0
+OG-WRL-011 cost=187266 new_tasks=1 new_techniques=0
+Scenario: Ransomware
+Algorithm: greedy
+Available annual budget: $5,000,000.00
+Initial workforce cost: $318,388.19
+Additional optimization budget: $4,681,611.81
+Additional spent: $3,836,045.56
+Total spent: $4,154,433.75
+Additional-budget utilization: 81.94%
+Runtime: 0.007 s
+Task coverage: 100.00%
+Weighted task coverage: 100.00%
+Technique coverage: 100.00%
+Hybrid coverage: 100.00%
+Objective coverage: 100.00%
+Maximum reachable task coverage: 100.00%
+Maximum reachable weighted task coverage: 100.00%
+Maximum reachable technique coverage: 100.00%
+Roles selected: 26
+Covered tasks: 148/148
+Covered techniques: 86/86
+Cost per covered task: $25,919.23
+Cost per covered technique: $44,605.18
+Unmapped scenario tasks: 0
+Unreachable techniques: 0
+Roles without cost data: 0
+
+Candidate roles: 40
+['DD-WRL-001', 'DD-WRL-002', 'DD-WRL-003', 'DD-WRL-004', 'DD-WRL-005', 'DD-WRL-006', 'DD-WRL-007', 'DD-WRL-008', 'DD-WRL-009', 'IN-WRL-001', 'IN-WRL-002', 'IO-WRL-001', 'IO-WRL-002', 'IO-WRL-003', 'IO-WRL-004', 'IO-WRL-005', 'IO-WRL-006', 'IO-WRL-007', 'OG-WRL-001', 'OG-WRL-002', 'OG-WRL-003', 'OG-WRL-004', 'OG-WRL-005', 'OG-WRL-007', 'OG-WRL-008', 'OG-WRL-009', 'OG-WRL-010', 'OG-WRL-011', 'OG-WRL-012', 'OG-WRL-014', 'OG-WRL-015', 'OG-WRL-016', 'OG-WRL-017', 'PD-WRL-001', 'PD-WRL-002', 'PD-WRL-003', 'PD-WRL-004', 'PD-WRL-005', 'PD-WRL-006', 'PD-WRL-007']
+
+Selected roles:
+IN-WRL-002 cost=112268 new_tasks=29 new_techniques=13
+IO-WRL-007 cost=88639 new_tasks=11 new_techniques=8
+OG-WRL-008 cost=103647 new_tasks=19 new_techniques=6
+PD-WRL-005 cost=134987 new_tasks=18 new_techniques=2
+IO-WRL-005 cost=127271 new_tasks=15 new_techniques=0
+PD-WRL-001 cost=149674 new_tasks=15 new_techniques=2
+DD-WRL-003 cost=157018 new_tasks=15 new_techniques=0
+OG-WRL-017 cost=105689 new_tasks=7 new_techniques=0
+DD-WRL-008 cost=172103 new_tasks=10 new_techniques=0
+IO-WRL-006 cost=142786 new_tasks=10 new_techniques=0
+IO-WRL-004 cost=131584 new_tasks=9 new_techniques=0
+OG-WRL-014 cost=187266 new_tasks=12 new_techniques=0
+DD-WRL-001 cost=165851 new_tasks=7 new_techniques=0
+OG-WRL-012 cost=165851 new_tasks=7 new_techniques=0
+PD-WRL-002 cost=126898 new_tasks=5 new_techniques=0
+DD-WRL-009 cost=165851 new_tasks=6 new_techniques=0
+PD-WRL-006 cost=134987 new_tasks=4 new_techniques=0
+IO-WRL-002 cost=135898 new_tasks=4 new_techniques=0
+PD-WRL-003 cost=149674 new_tasks=3 new_techniques=0
+DD-WRL-007 cost=149880 new_tasks=4 new_techniques=0
+OG-WRL-011 cost=187266 new_tasks=5 new_techniques=0
+PD-WRL-004 cost=187266 new_tasks=4 new_techniques=0
+IN-WRL-001 cost=112268 new_tasks=3 new_techniques=0
+OG-WRL-005 cost=88947 new_tasks=2 new_techniques=0
+IO-WRL-003 cost=114547 new_tasks=2 new_techniques=0
+OG-WRL-003 cost=191657 new_tasks=3 new_techniques=0
+DD-WRL-002 cost=160889 new_tasks=1 new_techniques=0
+OG-WRL-001 cost=224858 new_tasks=2 new_techniques=0
+PD-WRL-007 cost=157763 new_tasks=1 new_techniques=0
+DD-WRL-005 cost=141791 new_tasks=1 new_techniques=0
+Scenario: Ransomware
+Algorithm: greedy
+Available annual budget: $5,000,000.00
+Initial workforce cost: $318,388.19
+Additional optimization budget: $4,681,611.81
+Additional spent: $4,375,074.11
+Total spent: $4,693,462.30
+Additional-budget utilization: 93.45%
+Runtime: 0.016 s
+Task coverage: 100.00%
+Weighted task coverage: 100.00%
+Technique coverage: 100.00%
+Hybrid coverage: 100.00%
+Objective coverage: 100.00%
+Maximum reachable task coverage: 100.00%
+Maximum reachable weighted task coverage: 100.00%
+Maximum reachable technique coverage: 100.00%
+Roles selected: 30
+Covered tasks: 267/267
+Covered techniques: 86/86
+Cost per covered task: $16,386.05
+Cost per covered technique: $50,872.95
+Unmapped scenario tasks: 0
+Unreachable techniques: 0
+Roles without cost data: 0
+
+Candidate roles: 38
+['DD-WRL-001', 'DD-WRL-002', 'DD-WRL-003', 'DD-WRL-004', 'DD-WRL-005', 'DD-WRL-006', 'DD-WRL-007', 'DD-WRL-008', 'DD-WRL-009', 'IN-WRL-001', 'IN-WRL-002', 'IO-WRL-004', 'IO-WRL-005', 'IO-WRL-006', 'IO-WRL-007', 'OG-WRL-001', 'OG-WRL-002', 'OG-WRL-003', 'OG-WRL-004', 'OG-WRL-005', 'OG-WRL-007', 'OG-WRL-008', 'OG-WRL-009', 'OG-WRL-010', 'OG-WRL-011', 'OG-WRL-012', 'OG-WRL-013', 'OG-WRL-014', 'OG-WRL-015', 'OG-WRL-016', 'OG-WRL-017', 'PD-WRL-001', 'PD-WRL-002', 'PD-WRL-003', 'PD-WRL-004', 'PD-WRL-005', 'PD-WRL-006', 'PD-WRL-007']
+
+Selected roles:
+PD-WRL-001 cost=149674 new_tasks=13 new_techniques=31
+IN-WRL-002 cost=112268 new_tasks=13 new_techniques=2
+OG-WRL-014 cost=187266 new_tasks=14 new_techniques=12
+OG-WRL-008 cost=103647 new_tasks=9 new_techniques=0
+OG-WRL-012 cost=165851 new_tasks=9 new_techniques=0
+DD-WRL-003 cost=157018 new_tasks=9 new_techniques=0
+PD-WRL-005 cost=134987 new_tasks=7 new_techniques=0
+IO-WRL-007 cost=88639 new_tasks=4 new_techniques=0
+PD-WRL-006 cost=134987 new_tasks=5 new_techniques=0
+OG-WRL-016 cost=107435 new_tasks=3 new_techniques=0
+DD-WRL-009 cost=165851 new_tasks=6 new_techniques=0
+IO-WRL-006 cost=142786 new_tasks=4 new_techniques=0
+PD-WRL-002 cost=126898 new_tasks=3 new_techniques=0
+DD-WRL-008 cost=172103 new_tasks=5 new_techniques=0
+IO-WRL-005 cost=127271 new_tasks=3 new_techniques=0
+PD-WRL-007 cost=157763 new_tasks=3 new_techniques=0
+PD-WRL-003 cost=149674 new_tasks=3 new_techniques=0
+OG-WRL-017 cost=105689 new_tasks=2 new_techniques=0
+DD-WRL-007 cost=149880 new_tasks=2 new_techniques=0
+OG-WRL-001 cost=224858 new_tasks=3 new_techniques=0
+PD-WRL-004 cost=187266 new_tasks=2 new_techniques=0
+DD-WRL-001 cost=165851 new_tasks=2 new_techniques=0
+IO-WRL-004 cost=131584 new_tasks=2 new_techniques=0
+IN-WRL-001 cost=112268 new_tasks=1 new_techniques=0
+OG-WRL-005 cost=88947 new_tasks=1 new_techniques=0
+OG-WRL-002 cost=187266 new_tasks=1 new_techniques=0
+OG-WRL-011 cost=187266 new_tasks=1 new_techniques=0
+Scenario: Ransomware
+Algorithm: greedy
+Available annual budget: $5,000,000.00
+Initial workforce cost: $318,388.19
+Additional optimization budget: $4,681,611.81
+Additional spent: $3,924,992.43
+Total spent: $4,243,380.62
+Additional-budget utilization: 83.84%
+Runtime: 0.007 s
+Task coverage: 100.00%
+Weighted task coverage: 100.00%
+Technique coverage: 100.00%
+Hybrid coverage: 100.00%
+Objective coverage: 100.00%
+Maximum reachable task coverage: 100.00%
+Maximum reachable weighted task coverage: 100.00%
+Maximum reachable technique coverage: 100.00%
+Roles selected: 27
+Covered tasks: 142/142
+Covered techniques: 86/86
+Cost per covered task: $27,640.79
+Cost per covered technique: $45,639.45
+Unmapped scenario tasks: 0
+Unreachable techniques: 0
+Roles without cost data: 0
+official_costs_v2/work/scenario/../plot_usd.py:606: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+official_costs_v2/work/scenario/../plot_usd.py:606: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+official_costs_v2/work/scenario/../plot_usd.py:606: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+official_costs_v2/work/scenario/../plot_usd.py:606: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+official_costs_v2/work/scenario/../plot_usd.py:606: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+official_costs_v2/work/scenario/../plot_usd.py:606: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+Experiments used:
+model        year  variant
+attack_bert  2025  A          24
+                   B          24
+                   C          24
+minilm       2025  A          24
+                   B          24
+                   C          24
+Kneedle diminishing-returns point for MiniLM: USD 2.00M budget, 83.37% coverage
+Kneedle diminishing-returns point for AttackBERT: USD 1.75M budget, 82.38% coverage
+Experiments used:
+model        year  variant
+attack_bert  2024  A          24
+                   B          24
+                   C          24
+minilm       2024  A          24
+                   B          24
+                   C          24
+Kneedle diminishing-returns point for MiniLM: USD 1.75M budget, 81.64% coverage
+Kneedle diminishing-returns point for AttackBERT: USD 1.50M budget, 76.69% coverage
+Experiments used:
+model        year  variant
+attack_bert  2024  A          24
+                   B          24
+                   C          24
+             2025  A          24
+                   B          24
+                   C          24
+minilm       2024  A          24
+                   B          24
+                   C          24
+             2025  A          24
+                   B          24
+                   C          24
+Kneedle diminishing-returns point for MiniLM: USD 1.75M budget, 80.33% coverage
+Kneedle diminishing-returns point for AttackBERT: USD 1.75M budget, 81.47% coverage
+
+Candidate roles: 40
+['DD-WRL-001', 'DD-WRL-002', 'DD-WRL-003', 'DD-WRL-004', 'DD-WRL-005', 'DD-WRL-006', 'DD-WRL-007', 'DD-WRL-008', 'DD-WRL-009', 'IN-WRL-001', 'IN-WRL-002', 'IO-WRL-001', 'IO-WRL-002', 'IO-WRL-003', 'IO-WRL-004', 'IO-WRL-005', 'IO-WRL-006', 'IO-WRL-007', 'OG-WRL-001', 'OG-WRL-002', 'OG-WRL-003', 'OG-WRL-004', 'OG-WRL-005', 'OG-WRL-007', 'OG-WRL-008', 'OG-WRL-009', 'OG-WRL-010', 'OG-WRL-011', 'OG-WRL-012', 'OG-WRL-013', 'OG-WRL-014', 'OG-WRL-016', 'OG-WRL-017', 'PD-WRL-001', 'PD-WRL-002', 'PD-WRL-003', 'PD-WRL-004', 'PD-WRL-005', 'PD-WRL-006', 'PD-WRL-007']
+
+Selected roles:
+IN-WRL-002 cost=112268 new_tasks=35 new_techniques=11
+PD-WRL-005 cost=134987 new_tasks=23 new_techniques=9
+OG-WRL-008 cost=103647 new_tasks=21 new_techniques=1
+IO-WRL-005 cost=127271 new_tasks=13 new_techniques=0
+PD-WRL-001 cost=149674 new_tasks=12 new_techniques=1
+IO-WRL-006 cost=142786 new_tasks=10 new_techniques=0
+IO-WRL-004 cost=131584 new_tasks=11 new_techniques=0
+DD-WRL-003 cost=157018 new_tasks=10 new_techniques=0
+OG-WRL-014 cost=187266 new_tasks=10 new_techniques=0
+PD-WRL-006 cost=134987 new_tasks=6 new_techniques=0
+PD-WRL-004 cost=187266 new_tasks=7 new_techniques=0
+DD-WRL-008 cost=172103 new_tasks=6 new_techniques=0
+OG-WRL-012 cost=165851 new_tasks=6 new_techniques=0
+DD-WRL-002 cost=160889 new_tasks=5 new_techniques=0
+PD-WRL-002 cost=126898 new_tasks=4 new_techniques=0
+IO-WRL-002 cost=135898 new_tasks=5 new_techniques=0
+DD-WRL-009 cost=165851 new_tasks=5 new_techniques=0
+OG-WRL-017 cost=105689 new_tasks=4 new_techniques=0
+IN-WRL-001 cost=112268 new_tasks=5 new_techniques=0
+PD-WRL-003 cost=149674 new_tasks=4 new_techniques=0
+OG-WRL-011 cost=187266 new_tasks=4 new_techniques=0
+IO-WRL-003 cost=114547 new_tasks=2 new_techniques=0
+DD-WRL-007 cost=149880 new_tasks=3 new_techniques=0
+OG-WRL-001 cost=224858 new_tasks=3 new_techniques=0
+IO-WRL-007 cost=88639 new_tasks=2 new_techniques=0
+OG-WRL-003 cost=191657 new_tasks=2 new_techniques=0
+DD-WRL-001 cost=165851 new_tasks=1 new_techniques=0
+IO-WRL-001 cost=149674 new_tasks=1 new_techniques=0
+PD-WRL-007 cost=157763 new_tasks=1 new_techniques=0
+Scenario: Ransomware
+Algorithm: milp
+Available annual budget: $5,000,000.00
+Initial workforce cost: $318,388.19
+Additional optimization budget: $4,681,611.81
+Additional spent: $4,294,010.23
+Total spent: $4,612,398.42
+Additional-budget utilization: 91.72%
+Runtime: 0.051 s
+Task coverage: 100.00%
+Weighted task coverage: 100.00%
+Technique coverage: 100.00%
+Hybrid coverage: 100.00%
+Objective coverage: 100.00%
+Maximum reachable task coverage: 100.00%
+Maximum reachable weighted task coverage: 100.00%
+Maximum reachable technique coverage: 100.00%
+Roles selected: 29
+Covered tasks: 247/247
+Covered techniques: 48/48
+Cost per covered task: $17,384.66
+Cost per covered technique: $89,458.55
+Unmapped scenario tasks: 0
+Unreachable techniques: 0
+Roles without cost data: 0
+
+Candidate roles: 37
+['DD-WRL-001', 'DD-WRL-002', 'DD-WRL-003', 'DD-WRL-004', 'DD-WRL-005', 'DD-WRL-007', 'DD-WRL-008', 'DD-WRL-009', 'IN-WRL-001', 'IN-WRL-002', 'IO-WRL-004', 'IO-WRL-005', 'IO-WRL-006', 'IO-WRL-007', 'OG-WRL-001', 'OG-WRL-002', 'OG-WRL-003', 'OG-WRL-004', 'OG-WRL-005', 'OG-WRL-007', 'OG-WRL-008', 'OG-WRL-009', 'OG-WRL-010', 'OG-WRL-011', 'OG-WRL-012', 'OG-WRL-013', 'OG-WRL-014', 'OG-WRL-015', 'OG-WRL-016', 'OG-WRL-017', 'PD-WRL-001', 'PD-WRL-002', 'PD-WRL-003', 'PD-WRL-004', 'PD-WRL-005', 'PD-WRL-006', 'PD-WRL-007']
+
+Selected roles:
+PD-WRL-001 cost=149674 new_tasks=8 new_techniques=23
+IN-WRL-002 cost=112268 new_tasks=15 new_techniques=1
+OG-WRL-014 cost=187266 new_tasks=11 new_techniques=3
+OG-WRL-008 cost=103647 new_tasks=13 new_techniques=1
+OG-WRL-012 cost=165851 new_tasks=10 new_techniques=0
+PD-WRL-005 cost=134987 new_tasks=11 new_techniques=0
+DD-WRL-003 cost=157018 new_tasks=7 new_techniques=0
+PD-WRL-006 cost=134987 new_tasks=6 new_techniques=0
+DD-WRL-009 cost=165851 new_tasks=5 new_techniques=0
+IO-WRL-006 cost=142786 new_tasks=5 new_techniques=0
+IO-WRL-005 cost=127271 new_tasks=5 new_techniques=0
+OG-WRL-002 cost=187266 new_tasks=3 new_techniques=0
+PD-WRL-003 cost=149674 new_tasks=4 new_techniques=0
+IN-WRL-001 cost=112268 new_tasks=3 new_techniques=0
+OG-WRL-001 cost=224858 new_tasks=3 new_techniques=0
+PD-WRL-002 cost=126898 new_tasks=3 new_techniques=0
+DD-WRL-008 cost=172103 new_tasks=3 new_techniques=0
+PD-WRL-007 cost=157763 new_tasks=3 new_techniques=0
+DD-WRL-001 cost=165851 new_tasks=2 new_techniques=0
+PD-WRL-004 cost=187266 new_tasks=2 new_techniques=0
+IO-WRL-004 cost=131584 new_tasks=2 new_techniques=0
+DD-WRL-007 cost=149880 new_tasks=1 new_techniques=0
+OG-WRL-017 cost=105689 new_tasks=1 new_techniques=0
+OG-WRL-009 cost=187266 new_tasks=1 new_techniques=0
+Scenario: Ransomware
+Algorithm: milp
+Available annual budget: $5,000,000.00
+Initial workforce cost: $318,388.19
+Additional optimization budget: $4,681,611.81
+Additional spent: $3,639,972.15
+Total spent: $3,958,360.34
+Additional-budget utilization: 77.75%
+Runtime: 0.045 s
+Task coverage: 100.00%
+Weighted task coverage: 100.00%
+Technique coverage: 100.00%
+Hybrid coverage: 100.00%
+Objective coverage: 100.00%
+Maximum reachable task coverage: 100.00%
+Maximum reachable weighted task coverage: 100.00%
+Maximum reachable technique coverage: 100.00%
+Roles selected: 24
+Covered tasks: 134/134
+Covered techniques: 48/48
+Cost per covered task: $27,163.97
+Cost per covered technique: $75,832.75
+Unmapped scenario tasks: 0
+Unreachable techniques: 0
+Roles without cost data: 0
+
+Candidate roles: 40
+['DD-WRL-001', 'DD-WRL-002', 'DD-WRL-003', 'DD-WRL-004', 'DD-WRL-005', 'DD-WRL-006', 'DD-WRL-007', 'DD-WRL-008', 'DD-WRL-009', 'IN-WRL-001', 'IN-WRL-002', 'IO-WRL-001', 'IO-WRL-002', 'IO-WRL-003', 'IO-WRL-004', 'IO-WRL-005', 'IO-WRL-006', 'IO-WRL-007', 'OG-WRL-001', 'OG-WRL-002', 'OG-WRL-003', 'OG-WRL-004', 'OG-WRL-005', 'OG-WRL-007', 'OG-WRL-008', 'OG-WRL-009', 'OG-WRL-010', 'OG-WRL-011', 'OG-WRL-012', 'OG-WRL-013', 'OG-WRL-014', 'OG-WRL-016', 'OG-WRL-017', 'PD-WRL-001', 'PD-WRL-002', 'PD-WRL-003', 'PD-WRL-004', 'PD-WRL-005', 'PD-WRL-006', 'PD-WRL-007']
+
+Selected roles:
+PD-WRL-005 cost=134987 new_tasks=26 new_techniques=15
+IN-WRL-002 cost=112268 new_tasks=31 new_techniques=5
+OG-WRL-008 cost=103647 new_tasks=20 new_techniques=1
+IO-WRL-005 cost=127271 new_tasks=13 new_techniques=0
+IO-WRL-006 cost=142786 new_tasks=12 new_techniques=0
+IO-WRL-004 cost=131584 new_tasks=10 new_techniques=1
+OG-WRL-014 cost=187266 new_tasks=10 new_techniques=0
+PD-WRL-001 cost=149674 new_tasks=9 new_techniques=0
+DD-WRL-003 cost=157018 new_tasks=9 new_techniques=0
+IN-WRL-001 cost=112268 new_tasks=9 new_techniques=0
+PD-WRL-004 cost=187266 new_tasks=7 new_techniques=0
+DD-WRL-002 cost=160889 new_tasks=6 new_techniques=0
+PD-WRL-006 cost=134987 new_tasks=6 new_techniques=0
+DD-WRL-008 cost=172103 new_tasks=6 new_techniques=0
+OG-WRL-012 cost=165851 new_tasks=6 new_techniques=0
+PD-WRL-002 cost=126898 new_tasks=4 new_techniques=0
+IO-WRL-002 cost=135898 new_tasks=5 new_techniques=0
+OG-WRL-017 cost=105689 new_tasks=4 new_techniques=0
+DD-WRL-009 cost=165851 new_tasks=4 new_techniques=0
+PD-WRL-003 cost=149674 new_tasks=4 new_techniques=0
+OG-WRL-011 cost=187266 new_tasks=4 new_techniques=0
+IO-WRL-003 cost=114547 new_tasks=2 new_techniques=0
+DD-WRL-007 cost=149880 new_tasks=3 new_techniques=0
+OG-WRL-001 cost=224858 new_tasks=3 new_techniques=0
+IO-WRL-007 cost=88639 new_tasks=2 new_techniques=0
+OG-WRL-003 cost=191657 new_tasks=2 new_techniques=0
+DD-WRL-001 cost=165851 new_tasks=1 new_techniques=0
+IO-WRL-001 cost=149674 new_tasks=1 new_techniques=0
+PD-WRL-007 cost=157763 new_tasks=1 new_techniques=0
+Scenario: Ransomware
+Algorithm: milp
+Available annual budget: $5,000,000.00
+Initial workforce cost: $318,388.19
+Additional optimization budget: $4,681,611.81
+Additional spent: $4,294,010.23
+Total spent: $4,612,398.42
+Additional-budget utilization: 91.72%
+Runtime: 0.049 s
+Task coverage: 100.00%
+Weighted task coverage: 100.00%
+Technique coverage: 100.00%
+Hybrid coverage: 100.00%
+Objective coverage: 100.00%
+Maximum reachable task coverage: 100.00%
+Maximum reachable weighted task coverage: 100.00%
+Maximum reachable technique coverage: 100.00%
+Roles selected: 29
+Covered tasks: 245/245
+Covered techniques: 48/48
+Cost per covered task: $17,526.57
+Cost per covered technique: $89,458.55
+Unmapped scenario tasks: 0
+Unreachable techniques: 0
+Roles without cost data: 0
+
+Candidate roles: 37
+['DD-WRL-001', 'DD-WRL-002', 'DD-WRL-003', 'DD-WRL-004', 'DD-WRL-005', 'DD-WRL-007', 'DD-WRL-008', 'DD-WRL-009', 'IN-WRL-001', 'IN-WRL-002', 'IO-WRL-004', 'IO-WRL-005', 'IO-WRL-006', 'IO-WRL-007', 'OG-WRL-001', 'OG-WRL-002', 'OG-WRL-003', 'OG-WRL-004', 'OG-WRL-005', 'OG-WRL-007', 'OG-WRL-008', 'OG-WRL-009', 'OG-WRL-010', 'OG-WRL-011', 'OG-WRL-012', 'OG-WRL-013', 'OG-WRL-014', 'OG-WRL-015', 'OG-WRL-016', 'OG-WRL-017', 'PD-WRL-001', 'PD-WRL-002', 'PD-WRL-003', 'PD-WRL-004', 'PD-WRL-005', 'PD-WRL-006', 'PD-WRL-007']
+
+Selected roles:
+OG-WRL-014 cost=187266 new_tasks=11 new_techniques=22
+PD-WRL-001 cost=149674 new_tasks=9 new_techniques=6
+IN-WRL-002 cost=112268 new_tasks=12 new_techniques=1
+OG-WRL-008 cost=103647 new_tasks=10 new_techniques=0
+OG-WRL-012 cost=165851 new_tasks=9 new_techniques=0
+PD-WRL-005 cost=134987 new_tasks=10 new_techniques=0
+PD-WRL-006 cost=134987 new_tasks=6 new_techniques=0
+DD-WRL-003 cost=157018 new_tasks=6 new_techniques=0
+DD-WRL-009 cost=165851 new_tasks=5 new_techniques=0
+IN-WRL-001 cost=112268 new_tasks=4 new_techniques=0
+OG-WRL-003 cost=191657 new_tasks=3 new_techniques=0
+IO-WRL-006 cost=142786 new_tasks=4 new_techniques=0
+PD-WRL-003 cost=149674 new_tasks=4 new_techniques=0
+OG-WRL-001 cost=224858 new_tasks=3 new_techniques=0
+PD-WRL-007 cost=157763 new_tasks=3 new_techniques=0
+DD-WRL-008 cost=172103 new_tasks=3 new_techniques=0
+IO-WRL-005 cost=127271 new_tasks=3 new_techniques=0
+PD-WRL-002 cost=126898 new_tasks=3 new_techniques=0
+IO-WRL-004 cost=131584 new_tasks=2 new_techniques=0
+DD-WRL-001 cost=165851 new_tasks=1 new_techniques=0
+DD-WRL-007 cost=149880 new_tasks=1 new_techniques=0
+OG-WRL-017 cost=105689 new_tasks=1 new_techniques=0
+PD-WRL-004 cost=187266 new_tasks=1 new_techniques=0
+Scenario: Ransomware
+Algorithm: milp
+Available annual budget: $5,000,000.00
+Initial workforce cost: $318,388.19
+Additional optimization budget: $4,681,611.81
+Additional spent: $3,457,096.97
+Total spent: $3,775,485.16
+Additional-budget utilization: 73.84%
+Runtime: 0.044 s
+Task coverage: 100.00%
+Weighted task coverage: 100.00%
+Technique coverage: 100.00%
+Hybrid coverage: 100.00%
+Objective coverage: 100.00%
+Maximum reachable task coverage: 100.00%
+Maximum reachable weighted task coverage: 100.00%
+Maximum reachable technique coverage: 100.00%
+Roles selected: 23
+Covered tasks: 121/121
+Covered techniques: 48/48
+Cost per covered task: $28,571.05
+Cost per covered technique: $72,022.85
+Unmapped scenario tasks: 0
+Unreachable techniques: 0
+Roles without cost data: 0
+
+Candidate roles: 40
+['DD-WRL-001', 'DD-WRL-002', 'DD-WRL-003', 'DD-WRL-004', 'DD-WRL-005', 'DD-WRL-006', 'DD-WRL-007', 'DD-WRL-008', 'DD-WRL-009', 'IN-WRL-001', 'IN-WRL-002', 'IO-WRL-001', 'IO-WRL-002', 'IO-WRL-003', 'IO-WRL-004', 'IO-WRL-005', 'IO-WRL-006', 'IO-WRL-007', 'OG-WRL-001', 'OG-WRL-002', 'OG-WRL-003', 'OG-WRL-004', 'OG-WRL-005', 'OG-WRL-007', 'OG-WRL-008', 'OG-WRL-009', 'OG-WRL-010', 'OG-WRL-011', 'OG-WRL-012', 'OG-WRL-013', 'OG-WRL-014', 'OG-WRL-016', 'OG-WRL-017', 'PD-WRL-001', 'PD-WRL-002', 'PD-WRL-003', 'PD-WRL-004', 'PD-WRL-005', 'PD-WRL-006', 'PD-WRL-007']
+
+Selected roles:
+PD-WRL-002 cost=126898 new_tasks=25 new_techniques=14
+PD-WRL-005 cost=134987 new_tasks=22 new_techniques=7
+OG-WRL-008 cost=103647 new_tasks=21 new_techniques=1
+IO-WRL-005 cost=127271 new_tasks=13 new_techniques=0
+IO-WRL-006 cost=142786 new_tasks=13 new_techniques=0
+IN-WRL-002 cost=112268 new_tasks=13 new_techniques=0
+OG-WRL-014 cost=187266 new_tasks=11 new_techniques=0
+PD-WRL-001 cost=149674 new_tasks=9 new_techniques=0
+DD-WRL-003 cost=157018 new_tasks=9 new_techniques=0
+IO-WRL-004 cost=131584 new_tasks=10 new_techniques=0
+IN-WRL-001 cost=112268 new_tasks=9 new_techniques=0
+PD-WRL-004 cost=187266 new_tasks=7 new_techniques=0
+PD-WRL-006 cost=134987 new_tasks=6 new_techniques=0
+DD-WRL-008 cost=172103 new_tasks=6 new_techniques=0
+DD-WRL-002 cost=160889 new_tasks=5 new_techniques=0
+IO-WRL-002 cost=135898 new_tasks=5 new_techniques=0
+OG-WRL-012 cost=165851 new_tasks=5 new_techniques=0
+OG-WRL-017 cost=105689 new_tasks=4 new_techniques=0
+PD-WRL-003 cost=149674 new_tasks=4 new_techniques=0
+DD-WRL-009 cost=165851 new_tasks=3 new_techniques=0
+IO-WRL-003 cost=114547 new_tasks=2 new_techniques=0
+DD-WRL-007 cost=149880 new_tasks=3 new_techniques=0
+OG-WRL-011 cost=187266 new_tasks=3 new_techniques=0
+OG-WRL-001 cost=224858 new_tasks=3 new_techniques=0
+IO-WRL-007 cost=88639 new_tasks=2 new_techniques=0
+OG-WRL-003 cost=191657 new_tasks=2 new_techniques=0
+DD-WRL-001 cost=165851 new_tasks=1 new_techniques=0
+PD-WRL-007 cost=157763 new_tasks=1 new_techniques=0
+IO-WRL-001 cost=149674 new_tasks=1 new_techniques=0
+Scenario: Ransomware
+Algorithm: milp
+Available annual budget: $5,000,000.00
+Initial workforce cost: $318,388.19
+Additional optimization budget: $4,681,611.81
+Additional spent: $4,294,010.23
+Total spent: $4,612,398.42
+Additional-budget utilization: 91.72%
+Runtime: 0.054 s
+Task coverage: 100.00%
+Weighted task coverage: 100.00%
+Technique coverage: 100.00%
+Hybrid coverage: 100.00%
+Objective coverage: 100.00%
+Maximum reachable task coverage: 100.00%
+Maximum reachable weighted task coverage: 100.00%
+Maximum reachable technique coverage: 100.00%
+Roles selected: 29
+Covered tasks: 244/244
+Covered techniques: 48/48
+Cost per covered task: $17,598.40
+Cost per covered technique: $89,458.55
+Unmapped scenario tasks: 0
+Unreachable techniques: 0
+Roles without cost data: 0
+
+Candidate roles: 37
+['DD-WRL-001', 'DD-WRL-002', 'DD-WRL-003', 'DD-WRL-004', 'DD-WRL-005', 'DD-WRL-007', 'DD-WRL-008', 'DD-WRL-009', 'IN-WRL-001', 'IN-WRL-002', 'IO-WRL-004', 'IO-WRL-005', 'IO-WRL-006', 'IO-WRL-007', 'OG-WRL-001', 'OG-WRL-002', 'OG-WRL-003', 'OG-WRL-004', 'OG-WRL-005', 'OG-WRL-007', 'OG-WRL-008', 'OG-WRL-009', 'OG-WRL-010', 'OG-WRL-011', 'OG-WRL-012', 'OG-WRL-013', 'OG-WRL-014', 'OG-WRL-015', 'OG-WRL-016', 'OG-WRL-017', 'PD-WRL-001', 'PD-WRL-002', 'PD-WRL-003', 'PD-WRL-004', 'PD-WRL-005', 'PD-WRL-006', 'PD-WRL-007']
+
+Selected roles:
+OG-WRL-014 cost=187266 new_tasks=11 new_techniques=22
+PD-WRL-002 cost=126898 new_tasks=13 new_techniques=4
+OG-WRL-012 cost=165851 new_tasks=10 new_techniques=1
+OG-WRL-008 cost=103647 new_tasks=11 new_techniques=0
+PD-WRL-001 cost=149674 new_tasks=8 new_techniques=0
+PD-WRL-005 cost=134987 new_tasks=9 new_techniques=0
+DD-WRL-003 cost=157018 new_tasks=7 new_techniques=0
+DD-WRL-009 cost=165851 new_tasks=6 new_techniques=0
+PD-WRL-006 cost=134987 new_tasks=4 new_techniques=0
+OG-WRL-003 cost=191657 new_tasks=4 new_techniques=0
+PD-WRL-003 cost=149674 new_tasks=4 new_techniques=0
+IO-WRL-005 cost=127271 new_tasks=4 new_techniques=0
+IN-WRL-001 cost=112268 new_tasks=3 new_techniques=0
+OG-WRL-001 cost=224858 new_tasks=3 new_techniques=0
+PD-WRL-007 cost=157763 new_tasks=3 new_techniques=0
+IO-WRL-006 cost=142786 new_tasks=3 new_techniques=0
+DD-WRL-008 cost=172103 new_tasks=2 new_techniques=0
+IN-WRL-002 cost=112268 new_tasks=2 new_techniques=0
+IO-WRL-004 cost=131584 new_tasks=2 new_techniques=0
+DD-WRL-007 cost=149880 new_tasks=1 new_techniques=0
+DD-WRL-001 cost=165851 new_tasks=1 new_techniques=0
+OG-WRL-017 cost=105689 new_tasks=1 new_techniques=0
+PD-WRL-004 cost=187266 new_tasks=1 new_techniques=0
+Scenario: Ransomware
+Algorithm: milp
+Available annual budget: $5,000,000.00
+Initial workforce cost: $318,388.19
+Additional optimization budget: $4,681,611.81
+Additional spent: $3,457,096.97
+Total spent: $3,775,485.16
+Additional-budget utilization: 73.84%
+Runtime: 0.050 s
+Task coverage: 100.00%
+Weighted task coverage: 100.00%
+Technique coverage: 100.00%
+Hybrid coverage: 100.00%
+Objective coverage: 100.00%
+Maximum reachable task coverage: 100.00%
+Maximum reachable weighted task coverage: 100.00%
+Maximum reachable technique coverage: 100.00%
+Roles selected: 23
+Covered tasks: 121/121
+Covered techniques: 48/48
+Cost per covered task: $28,571.05
+Cost per covered technique: $72,022.85
+Unmapped scenario tasks: 0
+Unreachable techniques: 0
+Roles without cost data: 0
+
+Candidate roles: 42
+['DD-WRL-001', 'DD-WRL-002', 'DD-WRL-003', 'DD-WRL-004', 'DD-WRL-005', 'DD-WRL-006', 'DD-WRL-007', 'DD-WRL-008', 'DD-WRL-009', 'IN-WRL-001', 'IN-WRL-002', 'IO-WRL-001', 'IO-WRL-002', 'IO-WRL-003', 'IO-WRL-004', 'IO-WRL-005', 'IO-WRL-006', 'IO-WRL-007', 'OG-WRL-001', 'OG-WRL-002', 'OG-WRL-003', 'OG-WRL-004', 'OG-WRL-005', 'OG-WRL-006', 'OG-WRL-007', 'OG-WRL-008', 'OG-WRL-009', 'OG-WRL-010', 'OG-WRL-011', 'OG-WRL-012', 'OG-WRL-013', 'OG-WRL-014', 'OG-WRL-015', 'OG-WRL-016', 'OG-WRL-017', 'PD-WRL-001', 'PD-WRL-002', 'PD-WRL-003', 'PD-WRL-004', 'PD-WRL-005', 'PD-WRL-006', 'PD-WRL-007']
+
+Selected roles:
+IN-WRL-002 cost=112268 new_tasks=30 new_techniques=14
+IO-WRL-005 cost=127271 new_tasks=19 new_techniques=10
+PD-WRL-005 cost=134987 new_tasks=18 new_techniques=6
+OG-WRL-008 cost=103647 new_tasks=20 new_techniques=1
+PD-WRL-001 cost=149674 new_tasks=16 new_techniques=1
+DD-WRL-003 cost=157018 new_tasks=15 new_techniques=1
+DD-WRL-008 cost=172103 new_tasks=10 new_techniques=0
+OG-WRL-014 cost=187266 new_tasks=12 new_techniques=0
+IO-WRL-004 cost=131584 new_tasks=10 new_techniques=0
+IO-WRL-006 cost=142786 new_tasks=8 new_techniques=0
+OG-WRL-017 cost=105689 new_tasks=9 new_techniques=0
+OG-WRL-012 cost=165851 new_tasks=8 new_techniques=0
+DD-WRL-002 cost=160889 new_tasks=7 new_techniques=0
+DD-WRL-009 cost=165851 new_tasks=7 new_techniques=0
+IO-WRL-007 cost=88639 new_tasks=5 new_techniques=0
+IO-WRL-002 cost=135898 new_tasks=5 new_techniques=0
+PD-WRL-002 cost=126898 new_tasks=4 new_techniques=0
+PD-WRL-006 cost=134987 new_tasks=4 new_techniques=0
+PD-WRL-004 cost=187266 new_tasks=4 new_techniques=0
+PD-WRL-003 cost=149674 new_tasks=3 new_techniques=0
+DD-WRL-007 cost=149880 new_tasks=4 new_techniques=0
+OG-WRL-009 cost=187266 new_tasks=3 new_techniques=0
+OG-WRL-003 cost=191657 new_tasks=4 new_techniques=0
+OG-WRL-001 cost=224858 new_tasks=2 new_techniques=0
+OG-WRL-005 cost=88947 new_tasks=2 new_techniques=0
+DD-WRL-005 cost=141791 new_tasks=2 new_techniques=0
+DD-WRL-001 cost=165851 new_tasks=1 new_techniques=0
+PD-WRL-007 cost=157763 new_tasks=1 new_techniques=0
+OG-WRL-006 cost=204996 new_tasks=1 new_techniques=0
+IO-WRL-003 cost=114547 new_tasks=1 new_techniques=0
+IN-WRL-001 cost=112268 new_tasks=1 new_techniques=0
+Scenario: Ransomware
+Algorithm: milp
+Available annual budget: $5,000,000.00
+Initial workforce cost: $318,388.19
+Additional optimization budget: $4,681,611.81
+Additional spent: $4,580,070.45
+Total spent: $4,898,458.64
+Additional-budget utilization: 97.83%
+Runtime: 0.056 s
+Task coverage: 100.00%
+Weighted task coverage: 100.00%
+Technique coverage: 100.00%
+Hybrid coverage: 100.00%
+Objective coverage: 100.00%
+Maximum reachable task coverage: 100.00%
+Maximum reachable weighted task coverage: 100.00%
+Maximum reachable technique coverage: 100.00%
+Roles selected: 31
+Covered tasks: 267/267
+Covered techniques: 86/86
+Cost per covered task: $17,153.82
+Cost per covered technique: $53,256.63
+Unmapped scenario tasks: 0
+Unreachable techniques: 0
+Roles without cost data: 0
+
+Candidate roles: 39
+['DD-WRL-001', 'DD-WRL-002', 'DD-WRL-003', 'DD-WRL-004', 'DD-WRL-005', 'DD-WRL-006', 'DD-WRL-007', 'DD-WRL-008', 'DD-WRL-009', 'IN-WRL-001', 'IN-WRL-002', 'IO-WRL-001', 'IO-WRL-004', 'IO-WRL-005', 'IO-WRL-006', 'IO-WRL-007', 'OG-WRL-001', 'OG-WRL-002', 'OG-WRL-003', 'OG-WRL-004', 'OG-WRL-005', 'OG-WRL-007', 'OG-WRL-008', 'OG-WRL-009', 'OG-WRL-010', 'OG-WRL-011', 'OG-WRL-012', 'OG-WRL-013', 'OG-WRL-014', 'OG-WRL-015', 'OG-WRL-016', 'OG-WRL-017', 'PD-WRL-001', 'PD-WRL-002', 'PD-WRL-003', 'PD-WRL-004', 'PD-WRL-005', 'PD-WRL-006', 'PD-WRL-007']
+
+Selected roles:
+PD-WRL-001 cost=149674 new_tasks=14 new_techniques=32
+OG-WRL-014 cost=187266 new_tasks=14 new_techniques=10
+IN-WRL-002 cost=112268 new_tasks=16 new_techniques=0
+DD-WRL-003 cost=157018 new_tasks=10 new_techniques=0
+OG-WRL-012 cost=165851 new_tasks=9 new_techniques=0
+IO-WRL-005 cost=127271 new_tasks=9 new_techniques=0
+PD-WRL-005 cost=134987 new_tasks=8 new_techniques=0
+OG-WRL-008 cost=103647 new_tasks=10 new_techniques=0
+DD-WRL-008 cost=172103 new_tasks=8 new_techniques=0
+IO-WRL-006 cost=142786 new_tasks=6 new_techniques=0
+PD-WRL-006 cost=134987 new_tasks=5 new_techniques=0
+OG-WRL-009 cost=187266 new_tasks=5 new_techniques=0
+DD-WRL-009 cost=165851 new_tasks=5 new_techniques=0
+PD-WRL-002 cost=126898 new_tasks=3 new_techniques=0
+PD-WRL-007 cost=157763 new_tasks=3 new_techniques=0
+OG-WRL-001 cost=224858 new_tasks=3 new_techniques=0
+IN-WRL-001 cost=112268 new_tasks=3 new_techniques=0
+PD-WRL-004 cost=187266 new_tasks=3 new_techniques=0
+IO-WRL-007 cost=88639 new_tasks=3 new_techniques=0
+PD-WRL-003 cost=149674 new_tasks=3 new_techniques=0
+OG-WRL-017 cost=105689 new_tasks=2 new_techniques=0
+DD-WRL-001 cost=165851 new_tasks=2 new_techniques=0
+DD-WRL-007 cost=149880 new_tasks=2 new_techniques=0
+IO-WRL-004 cost=131584 new_tasks=2 new_techniques=0
+OG-WRL-002 cost=187266 new_tasks=1 new_techniques=0
+Scenario: Ransomware
+Algorithm: milp
+Available annual budget: $5,000,000.00
+Initial workforce cost: $318,388.19
+Additional optimization budget: $4,681,611.81
+Additional spent: $3,728,610.89
+Total spent: $4,046,999.08
+Additional-budget utilization: 79.64%
+Runtime: 0.049 s
+Task coverage: 100.00%
+Weighted task coverage: 100.00%
+Technique coverage: 100.00%
+Hybrid coverage: 100.00%
+Objective coverage: 100.00%
+Maximum reachable task coverage: 100.00%
+Maximum reachable weighted task coverage: 100.00%
+Maximum reachable technique coverage: 100.00%
+Roles selected: 25
+Covered tasks: 163/163
+Covered techniques: 86/86
+Cost per covered task: $22,874.91
+Cost per covered technique: $43,355.94
+Unmapped scenario tasks: 0
+Unreachable techniques: 0
+Roles without cost data: 0
+
+Candidate roles: 42
+['DD-WRL-001', 'DD-WRL-002', 'DD-WRL-003', 'DD-WRL-004', 'DD-WRL-005', 'DD-WRL-006', 'DD-WRL-007', 'DD-WRL-008', 'DD-WRL-009', 'IN-WRL-001', 'IN-WRL-002', 'IO-WRL-001', 'IO-WRL-002', 'IO-WRL-003', 'IO-WRL-004', 'IO-WRL-005', 'IO-WRL-006', 'IO-WRL-007', 'OG-WRL-001', 'OG-WRL-002', 'OG-WRL-003', 'OG-WRL-004', 'OG-WRL-005', 'OG-WRL-006', 'OG-WRL-007', 'OG-WRL-008', 'OG-WRL-009', 'OG-WRL-010', 'OG-WRL-011', 'OG-WRL-012', 'OG-WRL-013', 'OG-WRL-014', 'OG-WRL-015', 'OG-WRL-016', 'OG-WRL-017', 'PD-WRL-001', 'PD-WRL-002', 'PD-WRL-003', 'PD-WRL-004', 'PD-WRL-005', 'PD-WRL-006', 'PD-WRL-007']
+
+Selected roles:
+IN-WRL-002 cost=112268 new_tasks=31 new_techniques=14
+PD-WRL-005 cost=134987 new_tasks=20 new_techniques=14
+IO-WRL-005 cost=127271 new_tasks=18 new_techniques=2
+OG-WRL-008 cost=103647 new_tasks=20 new_techniques=2
+PD-WRL-001 cost=149674 new_tasks=16 new_techniques=0
+DD-WRL-003 cost=157018 new_tasks=14 new_techniques=1
+OG-WRL-014 cost=187266 new_tasks=13 new_techniques=0
+DD-WRL-008 cost=172103 new_tasks=10 new_techniques=0
+IO-WRL-004 cost=131584 new_tasks=10 new_techniques=0
+IO-WRL-006 cost=142786 new_tasks=9 new_techniques=0
+OG-WRL-012 cost=165851 new_tasks=8 new_techniques=0
+DD-WRL-002 cost=160889 new_tasks=7 new_techniques=0
+OG-WRL-017 cost=105689 new_tasks=8 new_techniques=0
+DD-WRL-009 cost=165851 new_tasks=6 new_techniques=0
+IO-WRL-007 cost=88639 new_tasks=5 new_techniques=0
+PD-WRL-002 cost=126898 new_tasks=5 new_techniques=0
+PD-WRL-006 cost=134987 new_tasks=4 new_techniques=0
+IO-WRL-002 cost=135898 new_tasks=4 new_techniques=0
+PD-WRL-004 cost=187266 new_tasks=4 new_techniques=0
+DD-WRL-007 cost=149880 new_tasks=4 new_techniques=0
+PD-WRL-003 cost=149674 new_tasks=3 new_techniques=0
+OG-WRL-003 cost=191657 new_tasks=5 new_techniques=0
+OG-WRL-009 cost=187266 new_tasks=3 new_techniques=0
+IN-WRL-001 cost=112268 new_tasks=3 new_techniques=0
+OG-WRL-001 cost=224858 new_tasks=2 new_techniques=0
+OG-WRL-005 cost=88947 new_tasks=2 new_techniques=0
+DD-WRL-005 cost=141791 new_tasks=2 new_techniques=0
+DD-WRL-001 cost=165851 new_tasks=1 new_techniques=0
+PD-WRL-007 cost=157763 new_tasks=1 new_techniques=0
+OG-WRL-006 cost=204996 new_tasks=1 new_techniques=0
+IO-WRL-003 cost=114547 new_tasks=1 new_techniques=0
+Scenario: Ransomware
+Algorithm: milp
+Available annual budget: $5,000,000.00
+Initial workforce cost: $318,388.19
+Additional optimization budget: $4,681,611.81
+Additional spent: $4,580,070.45
+Total spent: $4,898,458.64
+Additional-budget utilization: 97.83%
+Runtime: 0.059 s
+Task coverage: 100.00%
+Weighted task coverage: 100.00%
+Technique coverage: 100.00%
+Hybrid coverage: 100.00%
+Objective coverage: 100.00%
+Maximum reachable task coverage: 100.00%
+Maximum reachable weighted task coverage: 100.00%
+Maximum reachable technique coverage: 100.00%
+Roles selected: 31
+Covered tasks: 270/270
+Covered techniques: 86/86
+Cost per covered task: $16,963.22
+Cost per covered technique: $53,256.63
+Unmapped scenario tasks: 0
+Unreachable techniques: 0
+Roles without cost data: 0
+
+Candidate roles: 39
+['DD-WRL-001', 'DD-WRL-002', 'DD-WRL-003', 'DD-WRL-004', 'DD-WRL-005', 'DD-WRL-006', 'DD-WRL-007', 'DD-WRL-008', 'DD-WRL-009', 'IN-WRL-001', 'IN-WRL-002', 'IO-WRL-001', 'IO-WRL-004', 'IO-WRL-005', 'IO-WRL-006', 'IO-WRL-007', 'OG-WRL-001', 'OG-WRL-002', 'OG-WRL-003', 'OG-WRL-004', 'OG-WRL-005', 'OG-WRL-007', 'OG-WRL-008', 'OG-WRL-009', 'OG-WRL-010', 'OG-WRL-011', 'OG-WRL-012', 'OG-WRL-013', 'OG-WRL-014', 'OG-WRL-015', 'OG-WRL-016', 'OG-WRL-017', 'PD-WRL-001', 'PD-WRL-002', 'PD-WRL-003', 'PD-WRL-004', 'PD-WRL-005', 'PD-WRL-006', 'PD-WRL-007']
+
+Selected roles:
+OG-WRL-014 cost=187266 new_tasks=14 new_techniques=42
+PD-WRL-001 cost=149674 new_tasks=13 new_techniques=8
+IN-WRL-002 cost=112268 new_tasks=14 new_techniques=1
+OG-WRL-012 cost=165851 new_tasks=10 new_techniques=0
+DD-WRL-003 cost=157018 new_tasks=9 new_techniques=0
+PD-WRL-005 cost=134987 new_tasks=8 new_techniques=0
+OG-WRL-008 cost=103647 new_tasks=10 new_techniques=0
+DD-WRL-008 cost=172103 new_tasks=8 new_techniques=0
+IO-WRL-005 cost=127271 new_tasks=6 new_techniques=0
+PD-WRL-006 cost=134987 new_tasks=5 new_techniques=0
+DD-WRL-009 cost=165851 new_tasks=5 new_techniques=0
+OG-WRL-002 cost=187266 new_tasks=4 new_techniques=0
+IO-WRL-006 cost=142786 new_tasks=4 new_techniques=0
+PD-WRL-002 cost=126898 new_tasks=3 new_techniques=0
+PD-WRL-007 cost=157763 new_tasks=3 new_techniques=0
+OG-WRL-001 cost=224858 new_tasks=3 new_techniques=0
+IN-WRL-001 cost=112268 new_tasks=3 new_techniques=0
+DD-WRL-007 cost=149880 new_tasks=3 new_techniques=0
+PD-WRL-003 cost=149674 new_tasks=3 new_techniques=0
+PD-WRL-004 cost=187266 new_tasks=2 new_techniques=0
+OG-WRL-017 cost=105689 new_tasks=2 new_techniques=0
+DD-WRL-001 cost=165851 new_tasks=2 new_techniques=0
+IO-WRL-004 cost=131584 new_tasks=2 new_techniques=0
+IO-WRL-007 cost=88639 new_tasks=1 new_techniques=0
+OG-WRL-009 cost=187266 new_tasks=1 new_techniques=0
+Scenario: Ransomware
+Algorithm: milp
+Available annual budget: $5,000,000.00
+Initial workforce cost: $318,388.19
+Additional optimization budget: $4,681,611.81
+Additional spent: $3,728,610.89
+Total spent: $4,046,999.08
+Additional-budget utilization: 79.64%
+Runtime: 0.053 s
+Task coverage: 100.00%
+Weighted task coverage: 100.00%
+Technique coverage: 100.00%
+Hybrid coverage: 100.00%
+Objective coverage: 100.00%
+Maximum reachable task coverage: 100.00%
+Maximum reachable weighted task coverage: 100.00%
+Maximum reachable technique coverage: 100.00%
+Roles selected: 25
+Covered tasks: 148/148
+Covered techniques: 86/86
+Cost per covered task: $25,193.32
+Cost per covered technique: $43,355.94
+Unmapped scenario tasks: 0
+Unreachable techniques: 0
+Roles without cost data: 0
+
+Candidate roles: 40
+['DD-WRL-001', 'DD-WRL-002', 'DD-WRL-003', 'DD-WRL-004', 'DD-WRL-005', 'DD-WRL-006', 'DD-WRL-007', 'DD-WRL-008', 'DD-WRL-009', 'IN-WRL-001', 'IN-WRL-002', 'IO-WRL-001', 'IO-WRL-002', 'IO-WRL-003', 'IO-WRL-004', 'IO-WRL-005', 'IO-WRL-006', 'IO-WRL-007', 'OG-WRL-001', 'OG-WRL-002', 'OG-WRL-003', 'OG-WRL-004', 'OG-WRL-005', 'OG-WRL-007', 'OG-WRL-008', 'OG-WRL-009', 'OG-WRL-010', 'OG-WRL-011', 'OG-WRL-012', 'OG-WRL-014', 'OG-WRL-015', 'OG-WRL-016', 'OG-WRL-017', 'PD-WRL-001', 'PD-WRL-002', 'PD-WRL-003', 'PD-WRL-004', 'PD-WRL-005', 'PD-WRL-006', 'PD-WRL-007']
+
+Selected roles:
+IN-WRL-002 cost=112268 new_tasks=29 new_techniques=13
+PD-WRL-005 cost=134987 new_tasks=18 new_techniques=12
+IO-WRL-005 cost=127271 new_tasks=18 new_techniques=2
+DD-WRL-003 cost=157018 new_tasks=15 new_techniques=3
+OG-WRL-008 cost=103647 new_tasks=19 new_techniques=1
+PD-WRL-001 cost=149674 new_tasks=15 new_techniques=0
+OG-WRL-014 cost=187266 new_tasks=13 new_techniques=0
+DD-WRL-008 cost=172103 new_tasks=10 new_techniques=0
+IO-WRL-004 cost=131584 new_tasks=10 new_techniques=0
+IO-WRL-006 cost=142786 new_tasks=10 new_techniques=0
+DD-WRL-002 cost=160889 new_tasks=7 new_techniques=0
+OG-WRL-017 cost=105689 new_tasks=7 new_techniques=0
+OG-WRL-012 cost=165851 new_tasks=7 new_techniques=0
+IO-WRL-007 cost=88639 new_tasks=5 new_techniques=0
+DD-WRL-009 cost=165851 new_tasks=6 new_techniques=0
+PD-WRL-002 cost=126898 new_tasks=5 new_techniques=0
+PD-WRL-006 cost=134987 new_tasks=4 new_techniques=0
+IO-WRL-002 cost=135898 new_tasks=4 new_techniques=0
+PD-WRL-004 cost=187266 new_tasks=4 new_techniques=0
+PD-WRL-003 cost=149674 new_tasks=3 new_techniques=0
+DD-WRL-007 cost=149880 new_tasks=4 new_techniques=0
+OG-WRL-003 cost=191657 new_tasks=5 new_techniques=0
+OG-WRL-009 cost=187266 new_tasks=3 new_techniques=0
+IN-WRL-001 cost=112268 new_tasks=3 new_techniques=0
+DD-WRL-001 cost=165851 new_tasks=2 new_techniques=0
+OG-WRL-001 cost=224858 new_tasks=2 new_techniques=0
+OG-WRL-005 cost=88947 new_tasks=2 new_techniques=0
+DD-WRL-005 cost=141791 new_tasks=2 new_techniques=0
+PD-WRL-007 cost=157763 new_tasks=1 new_techniques=0
+IO-WRL-003 cost=114547 new_tasks=1 new_techniques=0
+Scenario: Ransomware
+Algorithm: milp
+Available annual budget: $5,000,000.00
+Initial workforce cost: $318,388.19
+Additional optimization budget: $4,681,611.81
+Additional spent: $4,375,074.11
+Total spent: $4,693,462.30
+Additional-budget utilization: 93.45%
+Runtime: 0.056 s
+Task coverage: 100.00%
+Weighted task coverage: 100.00%
+Technique coverage: 100.00%
+Hybrid coverage: 100.00%
+Objective coverage: 100.00%
+Maximum reachable task coverage: 100.00%
+Maximum reachable weighted task coverage: 100.00%
+Maximum reachable technique coverage: 100.00%
+Roles selected: 30
+Covered tasks: 267/267
+Covered techniques: 86/86
+Cost per covered task: $16,386.05
+Cost per covered technique: $50,872.95
+Unmapped scenario tasks: 0
+Unreachable techniques: 0
+Roles without cost data: 0
+
+Candidate roles: 38
+['DD-WRL-001', 'DD-WRL-002', 'DD-WRL-003', 'DD-WRL-004', 'DD-WRL-005', 'DD-WRL-006', 'DD-WRL-007', 'DD-WRL-008', 'DD-WRL-009', 'IN-WRL-001', 'IN-WRL-002', 'IO-WRL-004', 'IO-WRL-005', 'IO-WRL-006', 'IO-WRL-007', 'OG-WRL-001', 'OG-WRL-002', 'OG-WRL-003', 'OG-WRL-004', 'OG-WRL-005', 'OG-WRL-007', 'OG-WRL-008', 'OG-WRL-009', 'OG-WRL-010', 'OG-WRL-011', 'OG-WRL-012', 'OG-WRL-013', 'OG-WRL-014', 'OG-WRL-015', 'OG-WRL-016', 'OG-WRL-017', 'PD-WRL-001', 'PD-WRL-002', 'PD-WRL-003', 'PD-WRL-004', 'PD-WRL-005', 'PD-WRL-006', 'PD-WRL-007']
+
+Selected roles:
+OG-WRL-014 cost=187266 new_tasks=14 new_techniques=39
+PD-WRL-001 cost=149674 new_tasks=13 new_techniques=6
+PD-WRL-002 cost=126898 new_tasks=13 new_techniques=0
+OG-WRL-012 cost=165851 new_tasks=9 new_techniques=0
+DD-WRL-003 cost=157018 new_tasks=9 new_techniques=0
+OG-WRL-008 cost=103647 new_tasks=9 new_techniques=0
+PD-WRL-005 cost=134987 new_tasks=7 new_techniques=0
+DD-WRL-009 cost=165851 new_tasks=6 new_techniques=0
+PD-WRL-006 cost=134987 new_tasks=5 new_techniques=0
+OG-WRL-003 cost=191657 new_tasks=5 new_techniques=0
+IO-WRL-005 cost=127271 new_tasks=5 new_techniques=0
+DD-WRL-008 cost=172103 new_tasks=5 new_techniques=0
+IO-WRL-006 cost=142786 new_tasks=4 new_techniques=0
+PD-WRL-007 cost=157763 new_tasks=3 new_techniques=0
+DD-WRL-007 cost=149880 new_tasks=3 new_techniques=0
+IN-WRL-002 cost=112268 new_tasks=3 new_techniques=0
+OG-WRL-001 cost=224858 new_tasks=3 new_techniques=0
+PD-WRL-003 cost=149674 new_tasks=3 new_techniques=0
+PD-WRL-004 cost=187266 new_tasks=2 new_techniques=0
+DD-WRL-001 cost=165851 new_tasks=2 new_techniques=0
+OG-WRL-017 cost=105689 new_tasks=2 new_techniques=0
+IO-WRL-004 cost=131584 new_tasks=2 new_techniques=0
+IN-WRL-001 cost=112268 new_tasks=1 new_techniques=0
+IO-WRL-007 cost=88639 new_tasks=1 new_techniques=0
+OG-WRL-009 cost=187266 new_tasks=1 new_techniques=0
+Scenario: Ransomware
+Algorithm: milp
+Available annual budget: $5,000,000.00
+Initial workforce cost: $318,388.19
+Additional optimization budget: $4,681,611.81
+Additional spent: $3,733,001.74
+Total spent: $4,051,389.93
+Additional-budget utilization: 79.74%
+Runtime: 0.053 s
+Task coverage: 100.00%
+Weighted task coverage: 100.00%
+Technique coverage: 100.00%
+Hybrid coverage: 100.00%
+Objective coverage: 100.00%
+Maximum reachable task coverage: 100.00%
+Maximum reachable weighted task coverage: 100.00%
+Maximum reachable technique coverage: 100.00%
+Roles selected: 25
+Covered tasks: 142/142
+Covered techniques: 86/86
+Cost per covered task: $26,288.74
+Cost per covered technique: $43,407.00
+Unmapped scenario tasks: 0
+Unreachable techniques: 0
+Roles without cost data: 0
+official_costs_v2/work/scenario/../plot_usd.py:606: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+official_costs_v2/work/scenario/../plot_usd.py:606: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+official_costs_v2/work/scenario/../plot_usd.py:606: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+official_costs_v2/work/scenario/../plot_usd.py:606: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+official_costs_v2/work/scenario/../plot_usd.py:606: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+official_costs_v2/work/scenario/../plot_usd.py:606: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+Experiments used:
+model        year  variant
+attack_bert  2025  A          24
+                   B          24
+                   C          24
+minilm       2025  A          24
+                   B          24
+                   C          24
+Kneedle diminishing-returns point for MiniLM: USD 1.75M budget, 79.66% coverage
+Kneedle diminishing-returns point for AttackBERT: USD 1.75M budget, 82.38% coverage
+Experiments used:
+model        year  variant
+attack_bert  2024  A          24
+                   B          24
+                   C          24
+minilm       2024  A          24
+                   B          24
+                   C          24
+Kneedle diminishing-returns point for MiniLM: USD 1.75M budget, 81.75% coverage
+Kneedle diminishing-returns point for AttackBERT: USD 1.50M budget, 77.18% coverage
+Experiments used:
+model        year  variant
+attack_bert  2024  A          24
+                   B          24
+                   C          24
+             2025  A          24
+                   B          24
+                   C          24
+minilm       2024  A          24
+                   B          24
+                   C          24
+             2025  A          24
+                   B          24
+                   C          24
+Kneedle diminishing-returns point for MiniLM: USD 1.75M budget, 80.71% coverage
+Kneedle diminishing-returns point for AttackBERT: USD 1.75M budget, 81.50% coverage

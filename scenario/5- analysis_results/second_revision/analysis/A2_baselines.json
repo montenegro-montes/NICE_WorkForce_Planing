@@ -1,0 +1,756 @@
+{
+ "published plan": {
+  "n": 7,
+  "shared": 7,
+  "HC": 73.32049725707803,
+  "TC": 100.0,
+  "WTC": 61.88642465296862,
+  "cost": 1225160.0,
+  "roles": [
+   "PD-WRL-005",
+   "IN-WRL-002",
+   "OG-WRL-008",
+   "IO-WRL-005",
+   "PD-WRL-001",
+   "IO-WRL-006",
+   "IO-WRL-004"
+  ]
+ },
+ "size-only static, top 7": {
+  "n": 7,
+  "shared": 3,
+  "HC": 64.86796322458017,
+  "TC": 100.0,
+  "WTC": 49.811376035114534,
+  "cost": 1294080.0,
+  "roles": [
+   "PD-WRL-005",
+   "OG-WRL-008",
+   "OG-WRL-003",
+   "OG-WRL-012",
+   "OG-WRL-005",
+   "OG-WRL-014",
+   "IN-WRL-002"
+  ]
+ },
+ "size-only static, same budget": {
+  "n": 7,
+  "shared": 2,
+  "HC": 55.3971601774114,
+  "TC": 91.66666666666667,
+  "WTC": 39.853085967730564,
+  "cost": 1218040.0,
+  "roles": [
+   "PD-WRL-005",
+   "OG-WRL-008",
+   "OG-WRL-003",
+   "OG-WRL-012",
+   "OG-WRL-005",
+   "OG-WRL-014",
+   "IO-WRL-007"
+  ]
+ },
+ "size-only marginal, same budget": {
+  "n": 7,
+  "shared": 4,
+  "HC": 69.2864825517051,
+  "TC": 100.0,
+  "WTC": 56.12354650243587,
+  "cost": 1206160.0,
+  "roles": [
+   "PD-WRL-005",
+   "OG-WRL-008",
+   "OG-WRL-003",
+   "IN-WRL-002",
+   "PD-WRL-001",
+   "IO-WRL-007",
+   "DD-WRL-003"
+  ]
+ },
+ "cheapest first, same budget": {
+  "n": 8,
+  "shared": 2,
+  "HC": 51.65221115548378,
+  "TC": 89.58333333333333,
+  "WTC": 35.396015936405405,
+  "cost": 1150000.0,
+  "roles": [
+   "IO-WRL-007",
+   "OG-WRL-001",
+   "OG-WRL-005",
+   "PD-WRL-005",
+   "IO-WRL-005",
+   "IO-WRL-003",
+   "OG-WRL-003",
+   "OG-WRL-004"
+  ]
+ },
+ "random (2024, 'A')": {
+  "mean": 3.716,
+  "p7": 0.0,
+  "p6": 0.001,
+  "freq": {
+   "PD-WRL-005": 0.997,
+   "OG-WRL-003": 0.926,
+   "OG-WRL-008": 0.979,
+   "IO-WRL-007": 0.618,
+   "IN-WRL-002": 0.837,
+   "OG-WRL-014": 0.247,
+   "OG-WRL-005": 0.428,
+   "PD-WRL-001": 0.508,
+   "DD-WRL-005": 0.304,
+   "OG-WRL-012": 0.057,
+   "DD-WRL-003": 0.344,
+   "IO-WRL-006": 0.307,
+   "IO-WRL-005": 0.087,
+   "OG-WRL-001": 0.082,
+   "OG-WRL-017": 0.123,
+   "PD-WRL-006": 0.066,
+   "IN-WRL-001": 0.021,
+   "PD-WRL-002": 0.041,
+   "IO-WRL-004": 0.001,
+   "DD-WRL-009": 0.007,
+   "IO-WRL-003": 0.005,
+   "IO-WRL-001": 0.002
+  }
+ },
+ "random (2024, 'B')": {
+  "mean": 3.721,
+  "p7": 0.0,
+  "p6": 0.0,
+  "freq": {
+   "OG-WRL-003": 0.93,
+   "PD-WRL-001": 0.482,
+   "PD-WRL-005": 0.994,
+   "OG-WRL-005": 0.419,
+   "DD-WRL-003": 0.33,
+   "OG-WRL-014": 0.248,
+   "IO-WRL-007": 0.624,
+   "IN-WRL-002": 0.841,
+   "OG-WRL-008": 0.983,
+   "DD-WRL-005": 0.329,
+   "PD-WRL-006": 0.066,
+   "IO-WRL-006": 0.32,
+   "IO-WRL-005": 0.096,
+   "OG-WRL-001": 0.088,
+   "OG-WRL-017": 0.119,
+   "OG-WRL-012": 0.058,
+   "IN-WRL-001": 0.011,
+   "OG-WRL-004": 0.001,
+   "PD-WRL-002": 0.03,
+   "IO-WRL-004": 0.005,
+   "IO-WRL-003": 0.007,
+   "DD-WRL-009": 0.005,
+   "PD-WRL-003": 0.001,
+   "OG-WRL-011": 0.001
+  }
+ },
+ "random (2024, 'C')": {
+  "mean": 3.716,
+  "p7": 0.0,
+  "p6": 0.0,
+  "freq": {
+   "PD-WRL-005": 0.999,
+   "OG-WRL-003": 0.945,
+   "OG-WRL-008": 0.978,
+   "DD-WRL-005": 0.308,
+   "IN-WRL-002": 0.84,
+   "PD-WRL-001": 0.482,
+   "OG-WRL-005": 0.445,
+   "OG-WRL-014": 0.24,
+   "IO-WRL-007": 0.601,
+   "OG-WRL-001": 0.09,
+   "DD-WRL-003": 0.356,
+   "IO-WRL-006": 0.32,
+   "IO-WRL-005": 0.097,
+   "IN-WRL-001": 0.009,
+   "PD-WRL-002": 0.036,
+   "PD-WRL-006": 0.079,
+   "OG-WRL-017": 0.104,
+   "OG-WRL-012": 0.067,
+   "IO-WRL-003": 0.001,
+   "DD-WRL-009": 0.004
+  }
+ },
+ "CISA-derived team (9)": {
+  "n": 9,
+  "shared": 4,
+  "HC": 68.34546573322653,
+  "TC": 100.0,
+  "WTC": 54.77923676175217,
+  "cost": 1689290.0,
+  "roles": [
+   "PD-WRL-003",
+   "PD-WRL-001",
+   "PD-WRL-002",
+   "PD-WRL-006",
+   "PD-WRL-007",
+   "IO-WRL-005",
+   "IO-WRL-004",
+   "OG-WRL-008",
+   "OG-WRL-014"
+  ]
+ },
+ "CISA-derived team limited to 1.25M (greedy order)": {
+  "n": 6,
+  "shared": 4,
+  "HC": 64.36798299925461,
+  "TC": 100.0,
+  "WTC": 49.097118570363726,
+  "cost": 1164210.0,
+  "roles": [
+   "PD-WRL-002",
+   "OG-WRL-008",
+   "IO-WRL-005",
+   "PD-WRL-001",
+   "IO-WRL-004",
+   "PD-WRL-006"
+  ]
+ },
+ "rolefirst projected 2024": {
+  "knee": 1500000.0,
+  "roles": [
+   "IN-WRL-002",
+   "PD-WRL-001",
+   "IO-WRL-005",
+   "DD-WRL-005",
+   "OG-WRL-012",
+   "IN-WRL-001",
+   "PD-WRL-003",
+   "DD-WRL-001"
+  ],
+  "fix": [
+   "IN-WRL-002",
+   "PD-WRL-001",
+   "IO-WRL-005",
+   "DD-WRL-005",
+   "OG-WRL-012",
+   "IN-WRL-001",
+   "OG-WRL-005"
+  ]
+ },
+ "rolefirst direct 2024": {
+  "knee": 1750000.0,
+  "roles": [
+   "PD-WRL-003",
+   "PD-WRL-001",
+   "IN-WRL-002",
+   "DD-WRL-005",
+   "IO-WRL-005",
+   "IN-WRL-001",
+   "OG-WRL-012",
+   "IO-WRL-001",
+   "DD-WRL-001",
+   "OG-WRL-004"
+  ],
+  "fix": [
+   "PD-WRL-003",
+   "PD-WRL-001",
+   "IN-WRL-002",
+   "DD-WRL-005",
+   "IO-WRL-005",
+   "IN-WRL-001",
+   "OG-WRL-004"
+  ]
+ },
+ "rolefirst projected 2025": {
+  "knee": 1500000.0,
+  "roles": [
+   "IN-WRL-002",
+   "PD-WRL-001",
+   "DD-WRL-005",
+   "IO-WRL-007",
+   "IO-WRL-005",
+   "IO-WRL-006",
+   "IN-WRL-001",
+   "PD-WRL-003",
+   "OG-WRL-005"
+  ],
+  "fix": [
+   "IN-WRL-002",
+   "PD-WRL-001",
+   "DD-WRL-005",
+   "IO-WRL-007",
+   "IO-WRL-005",
+   "IO-WRL-006",
+   "IN-WRL-001",
+   "PD-WRL-003",
+   "OG-WRL-005",
+   "PD-WRL-006",
+   "OG-WRL-001"
+  ]
+ },
+ "rolefirst direct 2025": {
+  "knee": 1500000.0,
+  "roles": [
+   "PD-WRL-001",
+   "PD-WRL-003",
+   "IN-WRL-002",
+   "IO-WRL-005",
+   "DD-WRL-005",
+   "IN-WRL-001",
+   "IO-WRL-006",
+   "OG-WRL-005",
+   "IO-WRL-007"
+  ],
+  "fix": [
+   "PD-WRL-001",
+   "PD-WRL-003",
+   "IN-WRL-002",
+   "IO-WRL-005",
+   "DD-WRL-005",
+   "IN-WRL-001",
+   "IO-WRL-006",
+   "OG-WRL-005",
+   "DD-WRL-003",
+   "OG-WRL-012",
+   "IO-WRL-007"
+  ]
+ },
+ "no estimated (2024, 'A')": {
+  "knee": 1250000.0,
+  "roles": [
+   "PD-WRL-005",
+   "IN-WRL-002",
+   "OG-WRL-008",
+   "IO-WRL-005",
+   "PD-WRL-001",
+   "IO-WRL-006",
+   "IO-WRL-004"
+  ],
+  "HC": 73.32049725707803
+ },
+ "no mapped (2024, 'A')": {
+  "knee": 1500000.0,
+  "roles": [
+   "PD-WRL-005",
+   "PD-WRL-002",
+   "OG-WRL-008",
+   "IO-WRL-005",
+   "PD-WRL-001",
+   "IO-WRL-006",
+   "IO-WRL-004",
+   "DD-WRL-003",
+   "OG-WRL-001"
+  ],
+  "HC": 74.9148627113731
+ },
+ "direct only (2024, 'A')": {
+  "knee": 1500000.0,
+  "roles": [
+   "PD-WRL-005",
+   "PD-WRL-002",
+   "OG-WRL-008",
+   "IO-WRL-005",
+   "PD-WRL-001",
+   "IO-WRL-006",
+   "IO-WRL-004",
+   "DD-WRL-003",
+   "OG-WRL-001"
+  ],
+  "HC": 74.9148627113731
+ },
+ "high confidence only (2024, 'A')": {
+  "knee": 1500000.0,
+  "roles": [
+   "PD-WRL-005",
+   "IN-WRL-002",
+   "OG-WRL-008",
+   "IO-WRL-005",
+   "PD-WRL-001",
+   "IO-WRL-006",
+   "IO-WRL-004",
+   "DD-WRL-003",
+   "OG-WRL-001"
+  ],
+  "HC": 77.13402009503359
+ },
+ "plus25 (2024, 'A')": {
+  "knee": 1500000.0,
+  "roles": [
+   "PD-WRL-005",
+   "PD-WRL-002",
+   "OG-WRL-008",
+   "IO-WRL-005",
+   "PD-WRL-001",
+   "IO-WRL-006",
+   "IO-WRL-004",
+   "IN-WRL-002",
+   "IO-WRL-007"
+  ],
+  "HC": 75.77172908714911
+ },
+ "no estimated (2024, 'B')": {
+  "knee": 1250000.0,
+  "roles": [
+   "PD-WRL-005",
+   "IN-WRL-002",
+   "OG-WRL-008",
+   "IO-WRL-005",
+   "IO-WRL-006",
+   "IO-WRL-004",
+   "PD-WRL-001"
+  ],
+  "HC": 72.35077260152664
+ },
+ "no mapped (2024, 'B')": {
+  "knee": 1250000.0,
+  "roles": [
+   "PD-WRL-005",
+   "PD-WRL-002",
+   "OG-WRL-008",
+   "IO-WRL-005",
+   "IO-WRL-006",
+   "IO-WRL-004",
+   "PD-WRL-001"
+  ],
+  "HC": 70.32730500694234
+ },
+ "direct only (2024, 'B')": {
+  "knee": 1500000.0,
+  "roles": [
+   "PD-WRL-005",
+   "PD-WRL-002",
+   "OG-WRL-008",
+   "IO-WRL-005",
+   "IO-WRL-006",
+   "IO-WRL-004",
+   "PD-WRL-001",
+   "IN-WRL-001",
+   "OG-WRL-001"
+  ],
+  "HC": 73.7277667532641
+ },
+ "high confidence only (2024, 'B')": {
+  "knee": 1500000.0,
+  "roles": [
+   "PD-WRL-005",
+   "IN-WRL-002",
+   "OG-WRL-008",
+   "IO-WRL-005",
+   "IO-WRL-006",
+   "IO-WRL-004",
+   "PD-WRL-001",
+   "OG-WRL-003",
+   "IN-WRL-001"
+  ],
+  "HC": 76.18301484668926
+ },
+ "plus25 (2024, 'B')": {
+  "knee": 1500000.0,
+  "roles": [
+   "PD-WRL-005",
+   "PD-WRL-002",
+   "OG-WRL-008",
+   "IO-WRL-005",
+   "IO-WRL-006",
+   "IO-WRL-004",
+   "IN-WRL-002",
+   "PD-WRL-001",
+   "IO-WRL-007"
+  ],
+  "HC": 74.81219664646241
+ },
+ "no estimated (2024, 'C')": {
+  "knee": 1500000.0,
+  "roles": [
+   "PD-WRL-005",
+   "IN-WRL-002",
+   "OG-WRL-008",
+   "IO-WRL-005",
+   "PD-WRL-001",
+   "IO-WRL-006",
+   "IO-WRL-004",
+   "OG-WRL-001",
+   "DD-WRL-003"
+  ],
+  "HC": 76.81728958085002
+ },
+ "no mapped (2024, 'C')": {
+  "knee": 1250000.0,
+  "roles": [
+   "PD-WRL-005",
+   "PD-WRL-002",
+   "OG-WRL-008",
+   "IO-WRL-005",
+   "IO-WRL-006",
+   "PD-WRL-001",
+   "IO-WRL-004"
+  ],
+  "HC": 70.90014421883836
+ },
+ "direct only (2024, 'C')": {
+  "knee": 1750000.0,
+  "roles": [
+   "PD-WRL-005",
+   "PD-WRL-002",
+   "OG-WRL-008",
+   "IO-WRL-005",
+   "IO-WRL-006",
+   "PD-WRL-001",
+   "IO-WRL-004",
+   "OG-WRL-001",
+   "IN-WRL-001",
+   "DD-WRL-003",
+   "IO-WRL-007"
+  ],
+  "HC": 77.84945404321277
+ },
+ "high confidence only (2024, 'C')": {
+  "knee": 1500000.0,
+  "roles": [
+   "PD-WRL-005",
+   "IN-WRL-002",
+   "OG-WRL-008",
+   "IO-WRL-005",
+   "PD-WRL-001",
+   "IO-WRL-006",
+   "IO-WRL-004",
+   "OG-WRL-001",
+   "DD-WRL-003"
+  ],
+  "HC": 76.81728958085002
+ },
+ "plus25 (2024, 'C')": {
+  "knee": 1500000.0,
+  "roles": [
+   "PD-WRL-005",
+   "PD-WRL-002",
+   "OG-WRL-008",
+   "IO-WRL-005",
+   "IO-WRL-006",
+   "PD-WRL-001",
+   "IO-WRL-004",
+   "IN-WRL-002",
+   "IO-WRL-007"
+  ],
+  "HC": 75.44929558556103
+ },
+ "no estimated (2025, 'A')": {
+  "knee": 1500000.0,
+  "roles": [
+   "PD-WRL-005",
+   "IO-WRL-005",
+   "IN-WRL-002",
+   "PD-WRL-001",
+   "OG-WRL-008",
+   "IO-WRL-007",
+   "DD-WRL-003",
+   "IO-WRL-004",
+   "IO-WRL-006"
+  ],
+  "HC": 77.44131426647702
+ },
+ "no mapped (2025, 'A')": {
+  "knee": 1500000.0,
+  "roles": [
+   "PD-WRL-005",
+   "IO-WRL-005",
+   "PD-WRL-002",
+   "PD-WRL-001",
+   "OG-WRL-008",
+   "IO-WRL-007",
+   "DD-WRL-003",
+   "IO-WRL-004",
+   "IO-WRL-006"
+  ],
+  "HC": 74.5381377102523
+ },
+ "direct only (2025, 'A')": {
+  "knee": 1500000.0,
+  "roles": [
+   "PD-WRL-005",
+   "IO-WRL-005",
+   "PD-WRL-002",
+   "PD-WRL-001",
+   "OG-WRL-008",
+   "IO-WRL-007",
+   "DD-WRL-003",
+   "IO-WRL-004",
+   "IO-WRL-006"
+  ],
+  "HC": 74.5381377102523
+ },
+ "high confidence only (2025, 'A')": {
+  "knee": 1500000.0,
+  "roles": [
+   "PD-WRL-005",
+   "IO-WRL-005",
+   "IN-WRL-002",
+   "PD-WRL-001",
+   "OG-WRL-008",
+   "IO-WRL-007",
+   "DD-WRL-003",
+   "IO-WRL-004",
+   "IO-WRL-006"
+  ],
+  "HC": 77.44131426647702
+ },
+ "plus25 (2025, 'A')": {
+  "knee": 1750000.0,
+  "roles": [
+   "PD-WRL-005",
+   "IO-WRL-005",
+   "IN-WRL-002",
+   "PD-WRL-001",
+   "OG-WRL-008",
+   "IO-WRL-007",
+   "DD-WRL-003",
+   "IO-WRL-004",
+   "IO-WRL-006",
+   "OG-WRL-001",
+   "DD-WRL-002"
+  ],
+  "HC": 80.34154958268924
+ },
+ "no estimated (2025, 'B')": {
+  "knee": 1500000.0,
+  "roles": [
+   "PD-WRL-005",
+   "IN-WRL-002",
+   "IO-WRL-005",
+   "OG-WRL-008",
+   "PD-WRL-001",
+   "IO-WRL-007",
+   "DD-WRL-003",
+   "IO-WRL-006",
+   "IO-WRL-004"
+  ],
+  "HC": 76.99133063391253
+ },
+ "no mapped (2025, 'B')": {
+  "knee": 1500000.0,
+  "roles": [
+   "PD-WRL-005",
+   "IO-WRL-005",
+   "PD-WRL-002",
+   "OG-WRL-008",
+   "PD-WRL-001",
+   "IO-WRL-007",
+   "DD-WRL-003",
+   "IO-WRL-006",
+   "IO-WRL-004"
+  ],
+  "HC": 74.30837215396353
+ },
+ "direct only (2025, 'B')": {
+  "knee": 1500000.0,
+  "roles": [
+   "PD-WRL-005",
+   "IO-WRL-005",
+   "PD-WRL-002",
+   "OG-WRL-008",
+   "PD-WRL-001",
+   "IO-WRL-007",
+   "DD-WRL-003",
+   "IO-WRL-006",
+   "IO-WRL-004"
+  ],
+  "HC": 74.30837215396353
+ },
+ "high confidence only (2025, 'B')": {
+  "knee": 1500000.0,
+  "roles": [
+   "PD-WRL-005",
+   "IN-WRL-002",
+   "IO-WRL-005",
+   "OG-WRL-008",
+   "PD-WRL-001",
+   "IO-WRL-007",
+   "DD-WRL-003",
+   "IO-WRL-006",
+   "IO-WRL-004"
+  ],
+  "HC": 76.99133063391253
+ },
+ "plus25 (2025, 'B')": {
+  "knee": 1250000.0,
+  "roles": [
+   "PD-WRL-005",
+   "IO-WRL-005",
+   "IN-WRL-002",
+   "OG-WRL-008",
+   "PD-WRL-001",
+   "IO-WRL-007",
+   "DD-WRL-003"
+  ],
+  "HC": 72.44252446624377
+ },
+ "no estimated (2025, 'C')": {
+  "knee": 1500000.0,
+  "roles": [
+   "PD-WRL-005",
+   "IN-WRL-002",
+   "IO-WRL-005",
+   "PD-WRL-001",
+   "OG-WRL-008",
+   "IO-WRL-007",
+   "DD-WRL-003",
+   "IO-WRL-006",
+   "IO-WRL-004"
+  ],
+  "HC": 77.43890926232396
+ },
+ "no mapped (2025, 'C')": {
+  "knee": 1500000.0,
+  "roles": [
+   "PD-WRL-005",
+   "IO-WRL-005",
+   "PD-WRL-002",
+   "PD-WRL-001",
+   "OG-WRL-008",
+   "IO-WRL-007",
+   "DD-WRL-003",
+   "IO-WRL-006",
+   "IO-WRL-004"
+  ],
+  "HC": 74.77344726124431
+ },
+ "direct only (2025, 'C')": {
+  "knee": 1750000.0,
+  "roles": [
+   "PD-WRL-005",
+   "IO-WRL-005",
+   "PD-WRL-002",
+   "PD-WRL-001",
+   "OG-WRL-008",
+   "IO-WRL-007",
+   "DD-WRL-003",
+   "IO-WRL-006",
+   "IO-WRL-004",
+   "OG-WRL-014"
+  ],
+  "HC": 77.80909683027647
+ },
+ "high confidence only (2025, 'C')": {
+  "knee": 1500000.0,
+  "roles": [
+   "PD-WRL-005",
+   "IN-WRL-002",
+   "IO-WRL-005",
+   "PD-WRL-001",
+   "OG-WRL-008",
+   "IO-WRL-007",
+   "DD-WRL-003",
+   "IO-WRL-006",
+   "IO-WRL-004"
+  ],
+  "HC": 77.43890926232396
+ },
+ "plus25 (2025, 'C')": {
+  "knee": 1750000.0,
+  "roles": [
+   "PD-WRL-005",
+   "IO-WRL-005",
+   "IN-WRL-002",
+   "PD-WRL-001",
+   "OG-WRL-008",
+   "IO-WRL-007",
+   "DD-WRL-003",
+   "IO-WRL-006",
+   "IO-WRL-004",
+   "OG-WRL-014"
+  ],
+  "HC": 80.47455883135612
+ }
+}

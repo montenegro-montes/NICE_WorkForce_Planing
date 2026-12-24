@@ -33,7 +33,7 @@ llm-annotation/
 | `run_ransomware.sh` | Driver used for the 42-role extension: retries techniques with no roles, then runs the other 30 roles in blocks. One model per call. |
 | `judge_sample.py` | Builds blind samples (proposed vs. not proposed pairs, shuffled, no origin shown), writes the secret key, and scores returned labels. |
 | `rebuild_consensus_42roles.sh` | Rebuilds the final consensus from the raw runs in `03_model_runs/` and checks it is byte-identical to `04_consensus/consensus_42roles/`. |
-| `null_bridge.py` | Random-mapping baseline for the bridge (1,000 draws, seed 7, deterministic: techniques and Tasks are iterated in sorted order, and roles are the 42 `work_role` elements) used for Table 10. |
+| `null_bridge.py` | Random-mapping baseline for the bridge (1,000 draws, seed 7, deterministic: techniques and Tasks are iterated in sorted order, and roles are the 42 `work_role` elements) reported in the Supplementary Material. |
 | `recompute_judge_analyses.py` | Recalculates agreement, retrieval, bridge-judge and test--retest statistics from the archived labels; it does not call any model. |
 
 `bridge_roles.py` and `judge_sample.py` import `bridge_map.py`, so keep the three together. Input data are looked up by walking up the directory tree for `data/v2-2-0_nf_components.json` (NICE v2.2.0 components) and `scenario/data/enterprise-attack.json` (MITRE ATT&CK), which are **not** included here.
@@ -65,9 +65,9 @@ Blind rating by three LLM judges (GPT-6.2 Astra, Claude Sonnet 5.5, Gemini 4 Neo
 |---|---|
 | `judge_pilot_32roles/` | Pilot judging of the 32-role bridge: main, comparison-with-embeddings and extended-tier samples. |
 | `judge_42roles/` | Final 160-pair sample (80 technique–role, 80 technique–Task; half proposed, half not), labels `chatgpt.csv`, `claude.csv`, `gemini.csv`, and test–retest repeats `rep_*.csv`. |
-| `judge_1048_pairs_embedding/` | Second-judge labels on the 1,048 embedding pairs used in the paper (`second_judge_labels.csv`, `chatgpt_pares_paper.csv`, `gemini_pares_paper.csv`) and stability repeats on 200 and on all 1,048 pairs (`repeat_200/`, `repeat_1048/`). |
+| `judge_1048_pairs_embedding/` | Second-judge labels on the 1,048 embedding pairs used in the paper (`second_judge_labels.csv`, `chatgpt_pares_paper.csv`, `gemini_pares_paper.csv`) and stability repeats on 200 and on all 1,048 pairs (`repeat_200/`, `repeat_1048/`). `prompt_variation/` holds the second instructions (`prompt_variant_2.txt`), the batches sent to the judges, and the labels of GPT-6.2 Astra (`astra_*.csv`) and Claude Sonnet 5.5 (`claude_*.csv`): batch A is the same 1,048 pairs, and batch B the 305 further ATTACK-BERT pairs that complete the 2024 ransomware scenario. |
 
-`for_judges/` folders contain exactly what a judge received (shuffled sample and instructions). Files named `*_NO_ENVIAR*` (Spanish for "do not send") are the **secret keys** that map sample ids back to their origin. Never give them to a judge, because that would unblind the evaluation.
+`for_judges/` folders contain exactly what a judge received (shuffled sample and instructions). The first instructions, in Spanish, are in `judge_1048_pairs_embedding/for_judges/instrucciones_pares_paper.txt`; the Supplementary Material of the paper gives an English translation. The labels of the original screening (GPT-5.6 Sol) are in `scenario/output/analysis_results/attack_nice_embedding_variant_comparison/`, and its label definitions are in Section 6.1.1 of the paper. The exact prompt of that screening was not preserved. Files named `*_NO_ENVIAR*` (Spanish for "do not send") are the **secret keys** that map sample ids back to their origin. Never give them to a judge, because that would unblind the evaluation.
 
 ## Pipeline
 
